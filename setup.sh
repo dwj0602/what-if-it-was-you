@@ -24,12 +24,12 @@ ls -la "$MODELS"
 echo "== Fonts"
 mkdir -p fonts
 need() { fc-list | grep -qi "$1" ; }
-GF=https://github.com/google/fonts/raw/main/ofl
+GF=https://raw.githubusercontent.com/google/fonts/main/ofl
 if ! need "Anton"; then [ -s fonts/Anton-Regular.ttf ] || curl -fsL -o fonts/Anton-Regular.ttf "$GF/anton/Anton-Regular.ttf"; fi
 for w in Black ExtraBold Bold Regular; do
   if ! fc-list | grep -qi "FiraSans-$w"; then [ -s "fonts/FiraSans-$w.ttf" ] || curl -fsL -o "fonts/FiraSans-$w.ttf" "$GF/firasans/FiraSans-$w.ttf"; fi
 done
-if ! need "DejaVuSans-Bold"; then [ -s fonts/DejaVuSans-Bold.ttf ] || curl -fsL -o fonts/DejaVuSans-Bold.ttf "https://github.com/dejavu-fonts/dejavu-fonts/raw/master/ttf/DejaVuSans-Bold.ttf" || true; fi
+if ! need "DejaVuSans-Bold"; then [ -s fonts/DejaVuSans-Bold.ttf ] || curl -fsL -o fonts/DejaVuSans-Bold.ttf "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/master/ttf/DejaVuSans-Bold.ttf" || true; fi
 python3 -c "import sys; sys.path.insert(0,'engine'); import engine; print('fonts ok')"
 
 echo "== ffmpeg"
