@@ -1,0 +1,27 @@
+{
+ "channel": "What If It Was You",
+ "handle": "@WhatIfItWasYouChannel",
+ "accent": "#E0332F",
+ "remote": "https://github.com/dwj0602/what-if-it-was-you",
+ "raw": "https://raw.githubusercontent.com/dwj0602/what-if-it-was-you/media",
+ "publish_weekday": 6,
+ "publish_hour": 15,
+ "short_slots": [
+  [
+   2,
+   15
+  ],
+  [
+   4,
+   15
+  ],
+  [
+   6,
+   12
+  ]
+ ],
+ "comment_prompt": "Would you make it out? Tell me in the comments.",
+ "close_chapter": "Would you make it out?",
+ "min_chapters": 6,
+ "max_chapters": 10
+}

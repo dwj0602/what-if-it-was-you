@@ -1,0 +1,152 @@
+[
+ {
+  "slug": "kidnapped-by-a-cartel",
+  "topic": "Kidnapped by a Cartel",
+  "angle": "the moment you're taken -> the first hours -> ransom calls -> weeks in captivity -> release, rescue or escape, with real kidnapping statistics",
+  "status": "todo"
+ },
+ {
+  "slug": "most-dangerous-block",
+  "topic": "Grew Up on the Most Dangerous Block in America",
+  "angle": "age 6 to 25 on a real high-crime block, told through public statistics and the systems behind them; the people who get out and how (no real people or gangs named)",
+  "status": "todo"
+ },
+ {
+  "slug": "life-in-prison",
+  "topic": "Sentenced to Life in Prison",
+  "angle": "the verdict -> intake -> first year -> decade ten; how life sentences actually work",
+  "status": "todo"
+ },
+ {
+  "slug": "locked-up-abroad",
+  "topic": "Arrested in a Foreign Country",
+  "angle": "airport arrest -> foreign jail -> trial in another language -> embassy help -> the way home",
+  "status": "todo"
+ },
+ {
+  "slug": "wrongfully-convicted",
+  "topic": "Wrongfully Convicted of Murder",
+  "angle": "arrest for something you didn't do -> trial -> years inside -> DNA exoneration; real exoneration data",
+  "status": "todo"
+ },
+ {
+  "slug": "witness-protection",
+  "topic": "Put in Witness Protection",
+  "angle": "testifying -> new name -> new city -> never contacting family again; how the program really works",
+  "status": "todo"
+ },
+ {
+  "slug": "stranded-at-sea",
+  "topic": "Stranded at Sea",
+  "angle": "boat sinks -> life raft -> day 1 to day 70; real survival cases and odds",
+  "status": "todo"
+ },
+ {
+  "slug": "solitary-confinement",
+  "topic": "Put in Solitary Confinement for a Year",
+  "angle": "day 1 to day 365 in a 7x12 cell; what isolation does to the mind (research-based)",
+  "status": "todo"
+ },
+ {
+  "slug": "plane-hijacked",
+  "topic": "On a Hijacked Plane",
+  "angle": "takeoff -> takeover -> negotiation -> the ending; how hijackings have actually played out",
+  "status": "todo"
+ },
+ {
+  "slug": "death-row",
+  "topic": "Sentenced to Death",
+  "angle": "verdict -> death row -> appeals -> the last day; real timelines and outcomes",
+  "status": "todo"
+ },
+ {
+  "slug": "joined-a-gang",
+  "topic": "Joined a Gang at 13",
+  "angle": "recruitment -> rules -> pressure -> the cost -> getting out through intervention programs (documentary, no glorifying)",
+  "status": "todo"
+ },
+ {
+  "slug": "lost-in-the-amazon",
+  "topic": "Lost in the Amazon",
+  "angle": "separated from the group -> day 1 to day 40; real survival stories",
+  "status": "todo"
+ },
+ {
+  "slug": "drug-mule-caught",
+  "topic": "Caught as a Drug Mule at the Airport",
+  "angle": "the arrest, the charges, the sentence, and the people who recruit mules (no how-to)",
+  "status": "todo"
+ },
+ {
+  "slug": "north-korea-escape",
+  "topic": "Escaped North Korea",
+  "angle": "the river crossing -> China -> the underground route -> freedom; real defector data",
+  "status": "todo"
+ },
+ {
+  "slug": "buried-in-avalanche",
+  "topic": "Buried in an Avalanche",
+  "angle": "the slide -> buried -> the 15-minute window -> rescue; real survival curves",
+  "status": "todo"
+ },
+ {
+  "slug": "cult-member",
+  "topic": "Raised in a Cult",
+  "angle": "birth -> rules -> doubt -> escape -> life after (no real group named)",
+  "status": "todo"
+ },
+ {
+  "slug": "trapped-in-mine",
+  "topic": "Trapped in a Collapsed Mine",
+  "angle": "collapse -> darkness -> day 17 -> the drill breaks through; based on real rescues",
+  "status": "todo"
+ },
+ {
+  "slug": "war-zone-civilian",
+  "topic": "A Civilian in a War Zone",
+  "angle": "the first night of shelling -> shortages -> evacuation -> refugee",
+  "status": "todo"
+ },
+ {
+  "slug": "mob-informant",
+  "topic": "Became a Mafia Informant",
+  "angle": "the deal -> wearing a wire -> the trial -> a new identity",
+  "status": "todo"
+ },
+ {
+  "slug": "hostage-negotiation",
+  "topic": "Taken Hostage in a Bank",
+  "angle": "the first minute -> negotiators -> hours -> the resolution; how standoffs really end",
+  "status": "todo"
+ },
+ {
+  "slug": "prison-riot",
+  "topic": "Inside a Prison Riot",
+  "angle": "the spark -> hours of chaos -> the retake -> aftermath (nothing graphic)",
+  "status": "todo"
+ },
+ {
+  "slug": "identity-stolen",
+  "topic": "Had Your Identity Stolen",
+  "angle": "one data breach -> drained accounts -> years of cleanup; real fraud numbers",
+  "status": "todo"
+ },
+ {
+  "slug": "stranded-in-desert",
+  "topic": "Stranded in the Desert",
+  "angle": "car breaks down -> no water -> day 3 -> rescue; real survival limits",
+  "status": "todo"
+ },
+ {
+  "slug": "homeless-at-18",
+  "topic": "Homeless at 18",
+  "angle": "aging out -> shelters -> working while homeless -> housing; real data",
+  "status": "todo"
+ },
+ {
+  "slug": "shipwreck-island",
+  "topic": "Shipwrecked on an Island",
+  "angle": "the wreck -> water -> shelter -> signal -> rescue",
+  "status": "todo"
+ }
+]

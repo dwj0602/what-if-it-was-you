@@ -1,0 +1,475 @@
+{
+ "episode": 1,
+ "slug": "astronaut",
+ "topic": "Astronaut",
+ "title": "You Live Every Level of Being an Astronaut",
+ "next_topic": "Deep-Sea Diver",
+ "highlight": [
+  "Ever",
+  "EVER",
+  "Earth"
+ ],
+ "voice": "af_heart",
+ "speed": 0.94,
+ "thumb": {
+  "left": [
+   "dreamer",
+   9.0
+  ],
+  "right": [
+   "mars",
+   8.0
+  ],
+  "word": "ASTRONAUT"
+ },
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "lines": [
+    [
+     "You're standing on Mars."
+    ],
+    [
+     "The sun just set, and on Mars, sunsets are blue."
+    ],
+    [
+     "One of the brightest stars above you is home.",
+     "One of the brightest stars above you is home."
+    ],
+    [
+     "Earth."
+    ],
+    [
+     "Everyone you've ever met is on that dot."
+    ],
+    [
+     "But thirty years ago, you were nine, staring up at a different dot.",
+     "But 30 years ago, you were 9, staring up at a different dot."
+    ],
+    [
+     "This is your life, at every level of being an astronaut."
+    ]
+   ],
+   "fact_at": null
+  },
+  {
+   "id": "dreamer",
+   "level": 1,
+   "name": "The Dreamer",
+   "fact": "Only ~370 people have ever been selected as NASA astronauts",
+   "lines": [
+    [
+     "You're nine.",
+     "You're 9."
+    ],
+    [
+     "You've got a forty-dollar telescope, and a bedtime you ignore.",
+     "You've got a $40 telescope, and a bedtime you ignore."
+    ],
+    [
+     "Every night, you track the same moving star."
+    ],
+    [
+     "It's the International Space Station, and there are people living on it."
+    ],
+    [
+     "Right now."
+    ],
+    [
+     "You decide you're going to be one of them."
+    ],
+    [
+     "Problem: only about three hundred and seventy people have ever been selected as NASA astronauts.",
+     "Problem: only about 370 people have ever been selected as NASA astronauts."
+    ],
+    [
+     "Ever."
+    ],
+    [
+     "So you start doing the boring stuff."
+    ],
+    [
+     "Math. Science. Swimming lessons."
+    ],
+    [
+     "You don't know it yet, but every one of those matters."
+    ]
+   ],
+   "fact_at": 6
+  },
+  {
+   "id": "applicant",
+   "level": 2,
+   "name": "The Applicant",
+   "fact": "2025 class: 8,000+ applicants. 10 selected.",
+   "lines": [
+    [
+     "Twenty years later, you've done everything right.",
+     "20 years later, you've done everything right."
+    ],
+    [
+     "A master's in engineering. Years of real work."
+    ],
+    [
+     "You hit submit, and close the laptop like it might bite."
+    ],
+    [
+     "The last time NASA opened applications, more than eight thousand people applied.",
+     "The last time NASA opened applications, more than 8,000 people applied."
+    ],
+    [
+     "Ten got in.",
+     "10 got in."
+    ],
+    [
+     "That's about one in eight hundred.",
+     "That's about 1 in 800."
+    ],
+    [
+     "Months later, you get a call. Not an offer. An interview."
+    ],
+    [
+     "Then a week of medical tests, where doctors check parts of you that you didn't know had names."
+    ],
+    [
+     "Then silence."
+    ],
+    [
+     "Then your phone lights up with a Houston number."
+    ]
+   ],
+   "fact_at": null
+  },
+  {
+   "id": "candidate",
+   "level": 3,
+   "name": "The Candidate",
+   "fact": "Neutral Buoyancy Lab: 6.2 million gallons, 40 ft deep",
+   "lines": [
+    [
+     "Congratulations. You're not an astronaut yet."
+    ],
+    [
+     "You're an astronaut candidate, and you've got about two years of training before anyone puts you on a mission.",
+     "You're an astronaut candidate, and you've got about 2 years of training before anyone puts you on a mission."
+    ],
+    [
+     "You learn to fly T thirty-eight jets.",
+     "You learn to fly T-38 jets."
+    ],
+    [
+     "You learn Russian, because part of the space station is Russian."
+    ],
+    [
+     "You spend long days underwater, in a pool that holds six point two million gallons, rehearsing spacewalks in a full suit.",
+     "You spend long days underwater, in a pool that holds 6.2 million gallons, rehearsing spacewalks in a full suit."
+    ],
+    [
+     "You do wilderness survival, in case your capsule lands somewhere nobody planned."
+    ],
+    [
+     "Then you graduate."
+    ],
+    [
+     "And you wait."
+    ],
+    [
+     "Some astronauts wait years for a seat."
+    ]
+   ],
+   "fact_at": 4
+  },
+  {
+   "id": "launch",
+   "level": 4,
+   "name": "Launch Day",
+   "fact": "Pad to orbit: under 10 minutes",
+   "lines": [
+    [
+     "It's four in the morning.",
+     "It's 4 a.m."
+    ],
+    [
+     "You've spent two weeks in quarantine, so you don't bring a cold to space.",
+     "You've spent 2 weeks in quarantine, so you don't bring a cold to space."
+    ],
+    [
+     "You suit up, wave at the cameras, and ride an elevator to the top of what is basically a controlled explosion, pointed at the sky."
+    ],
+    [
+     "Hatch closes."
+    ],
+    [
+     "Three. Two. One.",
+     "3. 2. 1."
+    ],
+    [
+     "The capsule shakes like a car on a gravel road at a hundred miles an hour, and your body sinks into the seat.",
+     "The capsule shakes like a car on a gravel road at 100 miles an hour, and your body sinks into the seat."
+    ],
+    [
+     "Then, less than ten minutes after liftoff, the engines cut out.",
+     "Then, less than 10 minutes after liftoff, the engines cut out."
+    ],
+    [
+     "Your checklist floats off your knee."
+    ],
+    [
+     "You're in orbit."
+    ]
+   ],
+   "fact_at": 6
+  },
+  {
+   "id": "station",
+   "level": 5,
+   "name": "Space Station Resident",
+   "fact": "17,500 mph · 16 sunrises a day · ~98% of water recycled",
+   "lines": [
+    [
+     "Home is now bigger than a six-bedroom house, flying at seventeen thousand five hundred miles an hour.",
+     "Home is now bigger than a six-bedroom house, flying at 17,500 miles an hour."
+    ],
+    [
+     "You circle Earth every ninety minutes, so you see sixteen sunrises a day.",
+     "You circle Earth every 90 minutes, so you see 16 sunrises a day."
+    ],
+    [
+     "You sleep in a bag, tied to the wall."
+    ],
+    [
+     "You exercise two hours a day, because without gravity, your bones lose one to one and a half percent of their density every month.",
+     "You exercise 2 hours a day, because without gravity, your bones lose 1 to 1.5% of their density every month."
+    ],
+    [
+     "The water you're drinking used to be your crewmate's sweat and urine."
+    ],
+    [
+     "The station recycles about ninety-eight percent of it.",
+     "The station recycles about 98% of it."
+    ],
+    [
+     "You get used to it. Mostly."
+    ],
+    [
+     "Oh, and you're taller. Your spine stretches out, and you can grow up to three percent.",
+     "Oh, and you're taller. Your spine stretches out, and you can grow up to 3%."
+    ]
+   ],
+   "fact_at": 1
+  },
+  {
+   "id": "spacewalk",
+   "level": 6,
+   "name": "Spacewalker",
+   "fact": "Spacewalk temps: +250°F in sun, −250°F in shade",
+   "lines": [
+    [
+     "Today, you go outside."
+    ],
+    [
+     "You spend hours prepping, breathing pure oxygen to flush nitrogen from your blood."
+    ],
+    [
+     "Then the hatch opens, and there's nothing under your boots for two hundred and fifty miles, but Earth.",
+     "Then the hatch opens, and there's nothing under your boots for 250 miles, but Earth."
+    ],
+    [
+     "In sunlight, it can hit two hundred and fifty degrees Fahrenheit.",
+     "In sunlight, it can hit 250°F."
+    ],
+    [
+     "In shadow, minus two hundred and fifty.",
+     "In shadow, minus 250."
+    ],
+    [
+     "Every forty-five minutes, it flips.",
+     "Every 45 minutes, it flips."
+    ],
+    [
+     "You're tethered by a steel cable, doing repairs in gloves so stiff, it feels like squeezing a tennis ball for hours straight."
+    ],
+    [
+     "You don't look down much."
+    ],
+    [
+     "When you do, you never forget it."
+    ]
+   ],
+   "fact_at": null
+  },
+  {
+   "id": "year",
+   "level": 7,
+   "name": "A Year in Space",
+   "fact": "US record: Frank Rubio, 371 days (2023) · World record: Valeri Polyakov, 437 days (1995)",
+   "lines": [
+    [
+     "Your next mission gets extended. Then extended again."
+    ],
+    [
+     "Day one hundred. Day two hundred.",
+     "Day 100. Day 200."
+    ],
+    [
+     "Birthdays and holidays happen over video calls."
+    ],
+    [
+     "You pass day three hundred. Then three hundred and fifty-five.",
+     "You pass day 300. Then 355."
+    ],
+    [
+     "The American record for a single flight is three hundred and seventy-one days, and you want it.",
+     "The American record for a single flight is 371 days, and you want it."
+    ],
+    [
+     "When you finally land, gravity hits like a truck."
+    ],
+    [
+     "Your inner ear forgets which way is down."
+    ],
+    [
+     "Your legs walk about as well as a newborn giraffe's."
+    ],
+    [
+     "The world record, by the way, is four hundred and thirty-seven days, set in the nineteen nineties.",
+     "The world record, by the way, is 437 days, set in the 1990s."
+    ]
+   ],
+   "fact_at": null
+  },
+  {
+   "id": "moonfarer",
+   "level": 8,
+   "name": "Moonfarer",
+   "fact": "Artemis II, April 2026: 252,756 miles from Earth",
+   "lines": [
+    [
+     "You've been picked for the deep-space crew."
+    ],
+    [
+     "The rocket is bigger now. Eight point eight million pounds of thrust.",
+     "The rocket is bigger now. 8.8 million pounds of thrust."
+    ],
+    [
+     "Low Earth orbit was two hundred and fifty miles up.",
+     "Low Earth orbit was 250 miles up."
+    ],
+    [
+     "You're going a thousand times farther.",
+     "You're going 1,000 times farther."
+    ],
+    [
+     "Days later, you can hide the whole Earth behind your thumb."
+    ],
+    [
+     "You swing around the far side of the Moon, where the radio goes silent, and you're the most isolated people alive."
+    ],
+    [
+     "This isn't sci-fi."
+    ],
+    [
+     "In April twenty twenty-six, four real astronauts flew this exact loop, and traveled two hundred fifty-two thousand, seven hundred fifty-six miles from Earth.",
+     "In April 2026, four real astronauts flew this exact loop, and traveled 252,756 miles from Earth."
+    ],
+    [
+     "Farther than any humans in history."
+    ]
+   ],
+   "fact_at": null
+  },
+  {
+   "id": "moonwalker",
+   "level": 9,
+   "name": "Moonwalker",
+   "fact": "Last moonwalk: Dec 1972 · Next landing target: 2028",
+   "lines": [
+    [
+     "You step off the ladder at the Moon's south pole."
+    ],
+    [
+     "Some craters here haven't seen sunlight in billions of years, and may hide frozen water."
+    ],
+    [
+     "The dust is as sharp as broken glass, and it clings to everything."
+    ],
+    [
+     "You weigh one sixth of what you did on Earth, so you bounce more than you walk.",
+     "You weigh 1/6 of what you did on Earth, so you bounce more than you walk."
+    ],
+    [
+     "Nobody has stood on the Moon since nineteen seventy-two.",
+     "Nobody has stood on the Moon since 1972."
+    ],
+    [
+     "NASA is aiming to land the next crew in twenty twenty-eight.",
+     "NASA is aiming to land the next crew in 2028."
+    ],
+    [
+     "This level is still locked."
+    ],
+    [
+     "You could be the one who opens it."
+    ]
+   ],
+   "fact_at": null
+  },
+  {
+   "id": "mars",
+   "level": 10,
+   "name": "First on Mars",
+   "fact": "Earth to Mars: ~7 months · Radio delay: up to 20 min one way",
+   "lines": [
+    [
+     "The final level."
+    ],
+    [
+     "Seven months, in a ship the size of a small apartment.",
+     "7 months, in a ship the size of a small apartment."
+    ],
+    [
+     "Messages home take up to twenty minutes to arrive, so every conversation is a voicemail.",
+     "Messages home take up to 20 minutes to arrive, so every conversation is a voicemail."
+    ],
+    [
+     "You land on a world where the air is mostly carbon dioxide, and far too thin to breathe."
+    ],
+    [
+     "You build. You grow food. You fix everything twice."
+    ],
+    [
+     "Then one evening, the sun sets blue, and you find a bright star, low in the sky."
+    ],
+    [
+     "It's Earth."
+    ],
+    [
+     "And somewhere on that dot, a nine-year-old is staring up at a little red light, deciding they're going to be you.",
+     "And somewhere on that dot, a 9-year-old is staring up at a little red light, deciding they're going to be you."
+    ]
+   ],
+   "fact_at": null
+  },
+  {
+   "id": "close",
+   "level": 11,
+   "name": "Close",
+   "fact": null,
+   "lines": [
+    [
+     "Which level would you stop at?"
+    ],
+    [
+     "Tell me in the comments."
+    ],
+    [
+     "Next time, you live every level of a deep-sea diver."
+    ]
+   ],
+   "fact_at": null
+  }
+ ]
+}
