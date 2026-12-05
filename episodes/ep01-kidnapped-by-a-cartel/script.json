@@ -1,0 +1,452 @@
+{
+ "episode": 1,
+ "slug": "kidnapped-by-a-cartel",
+ "topic": "Kidnapped by a Cartel",
+ "title": "What If You Were Kidnapped by a Cartel?",
+ "next_topic": "Grew Up on the Most Dangerous Block in America",
+ "short_kicker": "WHAT IF YOU WERE KIDNAPPED BY A CARTEL?",
+ "highlight": [
+  "never",
+  "alive",
+  "home"
+ ],
+ "voice": "am_michael",
+ "speed": 0.95,
+ "thumb": {
+  "left": [
+   "c1",
+   12.0
+  ],
+  "right": [
+   "c7",
+   16.22
+  ],
+  "word": "KIDNAPPED"
+ },
+ "shorts": [
+  "c1",
+  "c5",
+  "c7"
+ ],
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "You're sitting on a thin mattress, in a room you've never seen."
+    ],
+    [
+     "The window is covered. A radio in the next room plays the same station, all day, loud."
+    ],
+    [
+     "You haven't seen the sun in four days.",
+     "You haven't seen the sun in 4 days."
+    ],
+    [
+     "Somewhere, a stranger is calling your family, from your own phone."
+    ],
+    [
+     "They're arguing about one number."
+    ],
+    [
+     "The number is you."
+    ],
+    [
+     "This is what it would be like, if it was you."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "MINUTE 1",
+   "name": "Taken",
+   "fact": "Est. 94,679 kidnappings in Mexico in 2024 (INEGI)",
+   "fact_at": 7,
+   "lines": [
+    [
+     "You're driving home from a work trip, on a two-lane highway in northern Mexico."
+    ],
+    [
+     "It's almost dark. You're tired. You've made this drive a hundred times.",
+     "It's almost dark. You're tired. You've made this drive 100 times."
+    ],
+    [
+     "A pickup ahead of you slows down. Another one fills your mirror."
+    ],
+    [
+     "Then both of them stop."
+    ],
+    [
+     "You grip the wheel. There's nowhere to go."
+    ],
+    [
+     "Men walk toward your car. Nobody is in a hurry. That's what scares you most."
+    ],
+    [
+     "Less than a minute later, your car sits empty on the shoulder, engine still running.",
+     "Less than a minute later, your car sits empty on the shoulder, engine still running."
+    ],
+    [
+     "A government survey estimated almost ninety-five thousand kidnappings in Mexico in twenty twenty-four.",
+     "A government survey estimated almost 95,000 kidnappings in Mexico in 2024."
+    ],
+    [
+     "That's in a country of more than a hundred and twenty-six million people, that welcomed forty-five million foreign tourists the same year.",
+     "That's in a country of more than 126 million people, that welcomed 45 million foreign tourists the same year."
+    ],
+    [
+     "For almost everyone who lives in Mexico or visits, this never happens."
+    ],
+    [
+     "Tonight, it happened to you."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "HOUR 1",
+   "name": "The Phone",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "You're on the floor of a moving car, with a hood over your head."
+    ],
+    [
+     "You try to count the turns. Left. Left. Right. After ten minutes, you lose track.",
+     "You try to count the turns. Left. Left. Right. After 10 minutes, you lose track."
+    ],
+    [
+     "Up front, someone is going through your phone."
+    ],
+    [
+     "Your photos. Your contacts. Your banking app."
+    ],
+    [
+     "They're not looking for secrets. They're doing math."
+    ],
+    [
+     "What is your house worth? Who loves you? Who can pay?"
+    ],
+    [
+     "Your whole life, priced in a few minutes."
+    ],
+    [
+     "To them, this isn't personal. It's a business."
+    ],
+    [
+     "In the Americas, one security firm found criminal groups behind ninety-seven percent of kidnappings for ransom.",
+     "In the Americas, one security firm found criminal groups behind 97% of kidnappings for ransom."
+    ],
+    [
+     "And worldwide, ninety-three percent of victims aren't foreigners. They're locals.",
+     "And worldwide, 93% of victims aren't foreigners. They're locals."
+    ],
+    [
+     "The car stops. A metal gate rolls shut behind you."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "HOUR 8",
+   "name": "The Safe House",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "The hood comes off in a small room with one bare bulb."
+    ],
+    [
+     "A mattress. A bottle of water. A bucket in the corner."
+    ],
+    [
+     "The rules are simple. Don't look at their faces. Don't ask questions."
+    ],
+    [
+     "The guards change every few hours. You start to learn their footsteps."
+    ],
+    [
+     "Someone leaves a radio on, loud, so nobody outside can hear you."
+    ],
+    [
+     "You wonder if anyone has called the police."
+    ],
+    [
+     "In Mexico, ninety-three percent of crimes are never reported, or never investigated.",
+     "In Mexico, 93% of crimes are never reported, or never investigated."
+    ],
+    [
+     "For kidnapping, the gap is even bigger."
+    ],
+    [
+     "In the first eleven months of twenty twenty-four, officials recorded eight hundred and twenty-nine kidnapping victims.",
+     "In the first 11 months of 2024, officials recorded 829 kidnapping victims."
+    ],
+    [
+     "The survey estimate for that year was more than a hundred times higher.",
+     "The survey estimate for that year was more than 100 times higher."
+    ],
+    [
+     "Officially, you might never exist."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 2",
+   "name": "The Call",
+   "fact": "Negotiators often settle for a fraction of the first demand",
+   "fact_at": 8,
+   "lines": [
+    [
+     "On day two, your sister's phone rings. It's your number.",
+     "On day 2, your sister's phone rings. It's your number."
+    ],
+    [
+     "But it's not your voice."
+    ],
+    [
+     "The man is calm. He knows everyone's names. He read them in your phone."
+    ],
+    [
+     "Then he says a number. More than your family could raise if they sold everything."
+    ],
+    [
+     "He says they have forty-eight hours.",
+     "He says they have 48 hours."
+    ],
+    [
+     "Your sister wants to pay anything. Right now. Tonight."
+    ],
+    [
+     "The FBI's advice to families who get ransom calls: slow it down. Ask to speak to the person. Ask something only they would know."
+    ],
+    [
+     "People who handle these cases say the first number is almost never the real one."
+    ],
+    [
+     "Professional negotiators often win a release for a small fraction of the first demand."
+    ],
+    [
+     "So your family does the hardest thing in the world."
+    ],
+    [
+     "They say: we can't pay that. We need time."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DAY 5",
+   "name": "Proof of Life",
+   "fact": "85% of kidnaps end in under a week (Control Risks)",
+   "fact_at": 8,
+   "lines": [
+    [
+     "Day five. A guard walks in with your phone, and a question written on a scrap of paper.",
+     "Day 5. A guard walks in with your phone, and a question written on a scrap of paper."
+    ],
+    [
+     "What was the name of your first dog?"
+    ],
+    [
+     "It's from your family. They need proof that you're still alive."
+    ],
+    [
+     "You say the name out loud, and your voice cracks."
+    ],
+    [
+     "The guard writes your answer down, and leaves without a word."
+    ],
+    [
+     "Somewhere, the people who love you are fighting for you, one phone call at a time."
+    ],
+    [
+     "The calls go on. The numbers come down. Then everything stalls."
+    ],
+    [
+     "Most kidnappings for ransom end fast."
+    ],
+    [
+     "One global study found eighty-five percent were over in less than a week.",
+     "One global study found 85% were over in less than a week."
+    ],
+    [
+     "But you're still here."
+    ],
+    [
+     "You're not in the eighty-five percent.",
+     "You're not in the 85%."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 12",
+   "name": "The Wait",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Day twelve.",
+     "Day 12."
+    ],
+    [
+     "You count the days by meals. Bread and a cup of soup, twice a day."
+    ],
+    [
+     "Boredom becomes its own kind of fear. Nothing happens for hours, and you can't stop listening."
+    ],
+    [
+     "One night they wake you, put the hood back on, and move you to another house."
+    ],
+    [
+     "A new room. A new bulb. The same radio station."
+    ],
+    [
+     "You think about running."
+    ],
+    [
+     "Experts say escape attempts are one of the main reasons kidnappings go wrong."
+    ],
+    [
+     "So you keep a routine. You stretch. You eat everything they give you."
+    ],
+    [
+     "Only about one kidnapping in twenty lasts longer than four weeks.",
+     "Only about 1 kidnapping in 20 lasts longer than 4 weeks."
+    ],
+    [
+     "You don't know it yet, but outside, money is being counted."
+    ],
+    [
+     "Then one morning, the radio goes quiet."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DAY 14",
+   "name": "The Release",
+   "fact": "Pro-handled cases: over 97% of victims come home",
+   "fact_at": 9,
+   "lines": [
+    [
+     "Day fourteen. A deal has been made.",
+     "Day 14. A deal has been made."
+    ],
+    [
+     "You'll never know exactly what your family paid, or who they borrowed it from."
+    ],
+    [
+     "Before dawn, you're put back in a car, with the hood on."
+    ],
+    [
+     "The ride is long. Nobody talks."
+    ],
+    [
+     "The car stops. A voice says: count to one hundred, then take it off.",
+     "The car stops. A voice says: count to 100, then take it off."
+    ],
+    [
+     "You count to one hundred twice.",
+     "You count to 100 twice."
+    ],
+    [
+     "When you finally pull the hood off, you're alone on the side of a road, and the sky is turning gray."
+    ],
+    [
+     "You walk two miles to a gas station, and borrow a phone.",
+     "You walk 2 miles to a gas station, and borrow a phone."
+    ],
+    [
+     "Your sister answers on the first ring."
+    ],
+    [
+     "In cases handled by professional negotiators, more than ninety-seven percent of victims come home alive.",
+     "In cases handled by professional negotiators, more than 97% of victims come home alive."
+    ],
+    [
+     "Rescues happen too. But a RAND study found nearly four in five hostages who died in kidnappings were killed during rescue attempts.",
+     "Rescues happen too. But a RAND study found nearly 4 in 5 hostages who died in kidnappings were killed during rescue attempts."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "YEAR 1",
+   "name": "After",
+   "fact": "Study: 46% of kidnap survivors developed PTSD",
+   "fact_at": 2,
+   "lines": [
+    [
+     "A year later, you're home. But part of you never left that room."
+    ],
+    [
+     "A car door slamming makes you flinch. You sleep with the light on."
+    ],
+    [
+     "In one study of kidnapping survivors, almost half developed post-traumatic stress disorder.",
+     "In one study of kidnapping survivors, almost half developed PTSD."
+    ],
+    [
+     "More than one in three went through major depression.",
+     "More than 1 in 3 went through major depression."
+    ],
+    [
+     "Therapy helps. So does time."
+    ],
+    [
+     "The hardest part might not be the room. It's coming back to a life that kept going without you."
+    ],
+    [
+     "The men who took you could face forty to eighty years in a Mexican prison.",
+     "The men who took you could face 40 to 80 years in a Mexican prison."
+    ],
+    [
+     "If they're ever caught."
+    ],
+    [
+     "So here are the real odds."
+    ],
+    [
+     "Most people kidnapped for ransom come home. Usually within a week. Usually because someone paid."
+    ],
+    [
+     "Escapes and rescues are the most dangerous ways out. And almost nobody comes back the same."
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "level": 99,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Would you make it out?"
+    ],
+    [
+     "Tell me in the comments what you would do in the first hour."
+    ],
+    [
+     "Next time: what if you grew up on the most dangerous block in America?"
+    ]
+   ]
+  }
+ ]
+}
