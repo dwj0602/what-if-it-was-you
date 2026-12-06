@@ -115,6 +115,9 @@ shutil.copy(os.path.join(BUILD, 'thumbnail.jpg'), os.path.join(tmp, 'thumbnail.j
 shutil.copy(os.path.join(BUILD, 'episode.json'), os.path.join(tmp, 'episode.json'))
 for sh in shorts:
     shutil.copy(os.path.join(BUILD, sh['file']), os.path.join(tmp, sh['file']))
+    # vertical cover frame for Pinterest video Pins (1.2 s in: title card and Short overlay are on screen)
+    run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '1.2', '-i', os.path.join(BUILD, sh['file']), '-frames:v', '1',
+         '-q:v', '3', os.path.join(tmp, sh['file'].replace('.mp4', '_cover.jpg'))])
 import social  # noqa: E402
 queue = social.build(info, shorts, RAW, CHANNEL['handle'], M.get('hashtags', []), tmp)
 json.dump(queue, open(os.path.join(tmp, 'social.json'), 'w'), indent=1, ensure_ascii=False)

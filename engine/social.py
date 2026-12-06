@@ -1,9 +1,10 @@
-"""social.json: the queue of Shorts for Instagram, Facebook and TikTok.
+"""social.json: the queue of Shorts for Instagram, Facebook, Pinterest and TikTok.
 
 YouTube gets every Short at once (scheduled). The other platforms can't schedule through their APIs, so a Make
 scenario reads social.json from the media branch every hour and posts each entry once its post_at has passed.
 The media branch is replaced every week, so build() carries over the previous video's Shorts that are not
-posted yet (their files are copied in as ep<N>_short<k>.mp4).
+posted yet (their files are copied in as ep<N>_short<k>.mp4). Each Short has a vertical cover frame
+<file>_cover.jpg (Pinterest needs a cover image for video Pins).
 """
 import datetime as dt
 import json
@@ -26,6 +27,7 @@ def entry(episode, k, file, sh, handle, hashtags):
             'caption_instagram': _caption(sh['title'], handle, hashtags, 'instagram'),
             'caption_facebook': _caption(sh['title'], handle, hashtags, 'facebook'),
             'caption_tiktok': _caption(sh['title'], handle, hashtags, 'tiktok'),
+            'cover': file.replace('.mp4', '_cover.jpg'),
             'key': 'ep%d-short%d' % (episode, k)}
 
 
@@ -47,6 +49,11 @@ def build(info, shorts, raw, handle, hashtags, tmpdir):
         except Exception as ex:  # noqa: BLE001
             print('could not carry over', e['file'], ex)
             continue
-        out.append(dict(e, file=name))
+        cover = name.replace('.mp4', '_cover.jpg')
+        try:
+            urllib.request.urlretrieve(raw + '/' + e['cover'], os.path.join(tmpdir, cover))
+        except Exception:  # noqa: BLE001  (older queues have no cover; Make falls back to thumbnail.jpg)
+            cover = ''
+        out.append(dict(e, file=name, cover=cover))
     out.sort(key=lambda e: e['post_at'])
     return out
