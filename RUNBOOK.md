@@ -164,6 +164,13 @@ first; they post Sunday evening, then Monday through Saturday). Each must be 16-
 high-stakes wording people would search for, stay under 60 characters, and never promise something the video
 doesn't deliver. Write 3 candidate titles in your notes, pick the strongest and say why in the final message.
 
+**Title + thumbnail checks (added Dec 6, 2026, from YouTube title research):**
+- Front-load the searchable phrase. The first 40 characters must make sense on their own, because mobile cuts titles off.
+- Thumbnail words add to the title and never repeat it: 1 to 3 words of emotion or stakes (e.g. title "What If You Were Drafted?", thumbnail "YOUR BIRTHDAY").
+- Curiosity is fine only when the video pays it off in the first 30 seconds. YouTube's title tests pick winners by watch time share, not clicks, so a title that over-promises loses.
+- Write 3 titles into meta.json as "title_tests": [...] (best first). Once the channel has advanced features, Studio's "Test & compare" can use them.
+
+
 ```json
 {"title": "What If You Were Kidnapped by a Cartel?",
  "description": "Two or three sentences that hook with a real number and where the story goes.",
