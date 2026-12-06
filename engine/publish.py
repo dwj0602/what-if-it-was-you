@@ -115,6 +115,10 @@ shutil.copy(os.path.join(BUILD, 'thumbnail.jpg'), os.path.join(tmp, 'thumbnail.j
 shutil.copy(os.path.join(BUILD, 'episode.json'), os.path.join(tmp, 'episode.json'))
 for sh in shorts:
     shutil.copy(os.path.join(BUILD, sh['file']), os.path.join(tmp, sh['file']))
+import social  # noqa: E402
+queue = social.build(info, shorts, RAW, CHANNEL['handle'], M.get('hashtags', []), tmp)
+json.dump(queue, open(os.path.join(tmp, 'social.json'), 'w'), indent=1, ensure_ascii=False)
+print('social.json: %d Shorts queued for Instagram/Facebook/TikTok' % len(queue))
 g = ['git', '-C', tmp]
 run(g + ['init', '-q'])
 run(g + ['checkout', '-q', '--orphan', 'media'])

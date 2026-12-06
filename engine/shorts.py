@@ -87,7 +87,7 @@ for k, sid in enumerate(pick[:N], 1):
     run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '%.3f' % start, '-t', '%.3f' % dur, '-i', final, '-i', ov,
          '-filter_complex', fc, '-map', '[v]', '-map', '0:a',
          '-af', 'afade=t=in:st=0:d=0.2,afade=t=out:st=%.2f:d=0.35' % (dur - 0.35),
-         '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-r', '30', '-c:a', 'aac', '-b:a', '160k',
+         '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-r', '30', '-c:a', 'aac', '-b:a', '128k', '-ar', '48000',
          '-movflags', '+faststart', out])
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '%.2f' % min(dur / 2, 6), '-i', out, '-frames:v', '1',
                     '-vf', 'scale=540:-2', os.path.join(BUILD, 'check', 'short%d.jpg' % k)])
