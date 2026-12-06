@@ -173,6 +173,16 @@ doesn't deliver. Write 3 candidate titles in your notes, pick the strongest and 
 ```
 Chapters, the comment question and the AI-voice note are added automatically.
 
+### 10b. `translations.json` (translated title + description, 5 languages)
+
+Write `translations.json` in the episode folder so viewers searching in other languages find the video. Make applies it to the video after upload (the "Apply translations" scenario). Translate accurately and naturally (not word for word), keep every number exactly right, and keep titles under 70 characters.
+
+```json
+{"es": {"title": "...", "intro": "the description's opening paragraph(s) + the comment question, translated", "chapters": ["one translated name per chapter, same order and count as the chapter list"]},
+ "pt": {...}, "hi": {...}, "fr": {...}, "de": {...}}
+```
+Chapter times, sources and hashtags are copied automatically. publish.py prints `localize: de, es, fr, hi, pt` when it worked; if it prints `skipped`, fix the count or text it names, then publish.
+
 ## 11. Validate and look one last time
 
 ```bash

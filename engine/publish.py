@@ -113,6 +113,12 @@ tmp = tempfile.mkdtemp(prefix='tlu-media-')
 shutil.copy(os.path.join(BUILD, 'final.mp4'), os.path.join(tmp, 'episode.mp4'))
 shutil.copy(os.path.join(BUILD, 'thumbnail.jpg'), os.path.join(tmp, 'thumbnail.jpg'))
 shutil.copy(os.path.join(BUILD, 'episode.json'), os.path.join(tmp, 'episode.json'))
+tr_path = os.path.join(EP, 'translations.json')
+if os.path.exists(tr_path):
+    import localize
+    loc = localize.build(info, json.load(open(tr_path)))
+    if loc:
+        json.dump(loc, open(os.path.join(tmp, 'localizations.json'), 'w'), ensure_ascii=False)
 for sh in shorts:
     shutil.copy(os.path.join(BUILD, sh['file']), os.path.join(tmp, sh['file']))
     # vertical cover frame for Pinterest video Pins (1.2 s in: title card and Short overlay are on screen)
