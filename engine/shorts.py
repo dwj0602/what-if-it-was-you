@@ -1,4 +1,4 @@
-"""Shorts: 5 vertical clips (1080x1920, under 60 s) cut from build/final.mp4 -> build/short1.mp4 .. short5.mp4
+"""Shorts: 7 vertical clips (1080x1920, under 60 s) cut from build/final.mp4 -> build/short1.mp4 .. short7.mp4
 
 Usage: python engine/shorts.py EP
 Each Short is one full level scene: the 16:9 video in the middle, a blurred copy behind it, the level title on top
@@ -26,7 +26,7 @@ by_level = {s['level']: s for s in T['scenes']}
 from common import CHANNEL  # noqa: E402
 E.YEL = CHANNEL.get('accent', E.YEL)
 chap = [s for s in T['scenes'] if s['level'] >= 1 and not s.get('close')]
-N = int(S.get('shorts_count', 5))
+N = int(S.get('shorts_count', 7))
 long_enough = [s for s in chap if s['end'] - s['start'] >= 16]
 n = len(long_enough)
 order = [n - 1, n * 2 // 3 - 1, n // 3 - 1, n * 5 // 6 - 1, n // 2 - 1] + list(range(n))

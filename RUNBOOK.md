@@ -5,9 +5,9 @@ The viewer ("you") lives through a real worst-case scenario, step by step, built
 Nobody reviews the video before it goes public, so the quality bar is yours. If you cannot reach it, **do not
 publish**: end with a clear message saying what went wrong.
 
-How it reaches YouTube: `engine/publish.py` force-pushes `episode.mp4`, `thumbnail.jpg`, `short1-5.mp4` and
+How it reaches YouTube: `engine/publish.py` force-pushes `episode.mp4`, `thumbnail.jpg`, `short1-7.mp4` and
 `episode.json` to the `media` branch. A Make.com scenario polls `media/episode.json` daily; for a new episode number
-it uploads the video scheduled for **Sunday 3:00 PM New York time** and the 5 Shorts for Monday through Thursday and Saturday.
+it uploads the video scheduled for **Sunday 3:00 PM New York time** and the 7 Shorts one a day: Sunday evening, then Monday through Saturday.
 Schedule and labels live in `channel.json`.
 
 Budget: about 2-4 hours. Rendering alone takes 20-45 minutes on 2 CPUs.
@@ -153,10 +153,10 @@ Poll with `sleep 300; tail -3 build/render.log` (shell calls time out after 10 m
 python3 engine/mix.py episodes/epNN-slug        # add 8-15 cues in episodes/epNN-slug/sfx.py (see reference)
 python3 engine/assemble.py episodes/epNN-slug   # -> build/final.mp4
 python3 engine/thumb.py episodes/epNN-slug      # -> build/thumbnail.jpg (Read it)
-python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..5.mp4 (default: 5 chapters spread across the video, last first)
+python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..7.mp4 (default: 7 chapters spread across the video, last first)
 ```
-Set `"shorts": ["c8", "c5", "c2", "c7", "c4"]` in script.json to choose the 5 most gripping chapters (strongest first;
-they post Monday, Tuesday, Wednesday, Thursday and Saturday). Each must be 16-60 s. Read the 5 previews.
+Set `"shorts": ["c8", "c5", "c2", "c7", "c4", "c6", "c3"]` in script.json to choose the 7 most gripping chapters (strongest
+first; they post Sunday evening, then Monday through Saturday). Each must be 16-60 s. Read the 7 previews.
 
 ## 10. `meta.json`
 
