@@ -1,0 +1,102 @@
+{
+ "episode": 901,
+ "slug": "drafted-short",
+ "topic": "Drafted",
+ "title": "What If You Got Drafted?",
+ "next_topic": "Drafted Into the Military",
+ "short_kicker": "WHAT IF YOU GOT DRAFTED?",
+ "short_cta": "FULL VIDEO SOON - SUBSCRIBE",
+ "highlight": [
+  "first",
+  "lottery"
+ ],
+ "voice": "am_michael",
+ "speed": 0.95,
+ "shorts": [
+  "c1"
+ ],
+ "shorts_count": 1,
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "What if you got drafted?"
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "THE LOTTERY",
+   "name": "Drafted",
+   "fact": "Last US draft: 1973",
+   "fact_at": 1,
+   "lines": [
+    [
+     "This month, America is set to start registering young men for the draft automatically."
+    ],
+    [
+     "Nobody has been drafted since nineteen seventy-three.",
+     "Nobody has been drafted since 1973."
+    ],
+    [
+     "A draft would take Congress and the President to approve it."
+    ],
+    [
+     "But if they did, it starts with a lottery. Live on TV."
+    ],
+    [
+     "Every birthday of the year is drawn, one by one."
+    ],
+    [
+     "Men turning twenty that year are called first.",
+     "Men turning 20 that year are called first."
+    ],
+    [
+     "The earlier your birthday is drawn, the sooner your letter comes."
+    ],
+    [
+     "You report for a physical, mental, and moral exam."
+    ],
+    [
+     "You can file a claim. Hardship. Ministry. Conscientious objector."
+    ],
+    [
+     "The first draftees would have to report within one hundred and ninety-three days.",
+     "The first draftees would have to report within 193 days."
+    ],
+    [
+     "Your birthday just got drawn first. What do you do?"
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "level": 99,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Would you go? Tell me in the comments."
+    ]
+   ]
+  }
+ ],
+ "extra_title": "What If You Got Drafted? How the Draft Lottery Works",
+ "extra_description": "Automatic draft registration is set to start this month. Here is how a US draft would actually work, step by step.\n\nWould you go? Tell me in the comments.",
+ "hashtags": [
+  "#whatif",
+  "#draft",
+  "#military"
+ ],
+ "sources": [
+  "Selective Service System, Return to the Draft: https://www.sss.gov/about/return-to-draft/",
+  "Military Times, Apr 8 2026: https://www.militarytimes.com/news/your-military/2026/04/08/automatic-registration-for-us-military-draft-eligible-men-to-begin-in-december/"
+ ]
+}
