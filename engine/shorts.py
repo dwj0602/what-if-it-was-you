@@ -62,9 +62,10 @@ def overlay(path, sc):
     while E.tw(name, size, 'black') > VW - 120 and size > 40:
         size -= 4
     E.text(c, name, VW / 2, 530, size, 'black', '#ffffff', stroke=8, stroke_col='#05070d')
-    w = E.tw('FULL VIDEO ON THE CHANNEL', 48, 'black')
+    cta = (S.get('short_cta') or 'FULL VIDEO ON THE CHANNEL').upper()
+    w = E.tw(cta, 48, 'black')
     E.rrect(c, VW / 2 - w / 2 - 34, 1440, VW / 2 + w / 2 + 34, 1530, 45, E.P('#e0463d'))
-    E.text(c, 'FULL VIDEO ON THE CHANNEL', VW / 2, 1503, 48, 'black', '#ffffff')
+    E.text(c, cta, VW / 2, 1503, 48, 'black', '#ffffff')
     E.text(c, CHANNEL['handle'], VW / 2, 1620, 44, 'bold', '#d7dce6')
     surf.makeImageSnapshot().save(path, skia.kPNG)
 
