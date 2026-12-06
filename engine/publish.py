@@ -119,6 +119,9 @@ if os.path.exists(tr_path):
     loc = localize.build(info, json.load(open(tr_path)))
     if loc:
         json.dump(loc, open(os.path.join(tmp, 'localizations.json'), 'w'), ensure_ascii=False)
+import captions
+if captions.write_srt(T, os.path.join(tmp, 'captions.srt')):
+    print('captions.srt added (upload in Studio > Subtitles)')
 for sh in shorts:
     shutil.copy(os.path.join(BUILD, sh['file']), os.path.join(tmp, sh['file']))
     # vertical cover frame for Pinterest video Pins (1.2 s in: title card and Short overlay are on screen)
