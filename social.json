@@ -8,7 +8,20 @@
   "caption_instagram": "What If You Were Kidnapped by a Cartel? Minute 1: Taken\n\nFull video on YouTube: @WhatIfItWasYouChannel\n\n#whatif #cartel #survival #reels",
   "caption_facebook": "What If You Were Kidnapped by a Cartel? Minute 1: Taken\n\nFull video on YouTube: @WhatIfItWasYouChannel\n\n#whatif #cartel #survival #reels",
   "caption_tiktok": "What If You Were Kidnapped by a Cartel? Minute 1: Taken #whatif #cartel #survival",
-  "key": "ep1-short1"
+  "key": "ep1-short1",
+  "cover": "short1_cover.jpg"
+ },
+ {
+  "episode": 0,
+  "k": 1,
+  "file": "extra_drafted_short.mp4",
+  "post_at": "2026-12-06T22:00:00Z",
+  "title": "What If You Got Drafted? How the Draft Lottery Works",
+  "caption_instagram": "What If You Got Drafted? How the Draft Lottery Works\n\nFull video on YouTube: @WhatIfItWasYouChannel\n\n#whatif #draft #military #reels",
+  "caption_facebook": "What If You Got Drafted? How the Draft Lottery Works\n\nFull video on YouTube: @WhatIfItWasYouChannel\n\n#whatif #draft #military #reels",
+  "caption_tiktok": "What If You Got Drafted? How the Draft Lottery Works #whatif #draft #military",
+  "cover": "extra_drafted_short_cover.jpg",
+  "key": "extra-drafted"
  },
  {
   "episode": 1,
@@ -19,7 +32,8 @@
   "caption_instagram": "What If You Were Kidnapped by a Cartel? Day 5: Proof of Life\n\nFull video on YouTube: @WhatIfItWasYouChannel\n\n#whatif #cartel #survival #reels",
   "caption_facebook": "What If You Were Kidnapped by a Cartel? Day 5: Proof of Life\n\nFull video on YouTube: @WhatIfItWasYouChannel\n\n#whatif #cartel #survival #reels",
   "caption_tiktok": "What If You Were Kidnapped by a Cartel? Day 5: Proof of Life #whatif #cartel #survival",
-  "key": "ep1-short2"
+  "key": "ep1-short2",
+  "cover": "short2_cover.jpg"
  },
  {
   "episode": 1,
@@ -30,6 +44,7 @@
   "caption_instagram": "What If You Were Kidnapped by a Cartel? Day 14: The Release\n\nFull video on YouTube: @WhatIfItWasYouChannel\n\n#whatif #cartel #survival #reels",
   "caption_facebook": "What If You Were Kidnapped by a Cartel? Day 14: The Release\n\nFull video on YouTube: @WhatIfItWasYouChannel\n\n#whatif #cartel #survival #reels",
   "caption_tiktok": "What If You Were Kidnapped by a Cartel? Day 14: The Release #whatif #cartel #survival",
-  "key": "ep1-short3"
+  "key": "ep1-short3",
+  "cover": "short3_cover.jpg"
  }
 ]
