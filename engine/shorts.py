@@ -1,4 +1,4 @@
-"""Shorts: 3 vertical clips (1080x1920, under 60 s) cut from build/final.mp4 -> build/short1.mp4 .. short3.mp4
+"""Shorts: 5 vertical clips (1080x1920, under 60 s) cut from build/final.mp4 -> build/short1.mp4 .. short5.mp4
 
 Usage: python engine/shorts.py EP
 Each Short is one full level scene: the 16:9 video in the middle, a blurred copy behind it, the level title on top
@@ -26,7 +26,15 @@ by_level = {s['level']: s for s in T['scenes']}
 from common import CHANNEL  # noqa: E402
 E.YEL = CHANNEL.get('accent', E.YEL)
 chap = [s for s in T['scenes'] if s['level'] >= 1 and not s.get('close')]
-pick = S.get('shorts') or [chap[-1]['id'], chap[len(chap) * 2 // 3 - 1]['id'], chap[len(chap) // 3 - 1]['id']]
+N = int(S.get('shorts_count', 5))
+long_enough = [s for s in chap if s['end'] - s['start'] >= 16]
+n = len(long_enough)
+order = [n - 1, n * 2 // 3 - 1, n // 3 - 1, n * 5 // 6 - 1, n // 2 - 1] + list(range(n))
+pick = []
+for i in order:
+    if 0 <= i < n and long_enough[i]['id'] not in pick:
+        pick.append(long_enough[i]['id'])
+pick = S.get('shorts') or pick
 topic = S.get('topic', '')
 art = S.get('article') or ('an' if topic[:1].lower() in 'aeiou' else 'a')
 os.makedirs(os.path.join(BUILD, 'check'), exist_ok=True)
@@ -62,7 +70,7 @@ def overlay(path, sc):
 
 
 shorts = []
-for k, sid in enumerate(pick[:3], 1):
+for k, sid in enumerate(pick[:N], 1):
     sc = by_id[sid]
     start = sc['start']
     end = sc['end'] - 0.25
@@ -92,4 +100,4 @@ for k, sid in enumerate(pick[:3], 1):
                    'tags': ['shorts', 'what if', topic.lower()]})
     print(out, '%.1fs' % dur)
 json.dump(shorts, open(os.path.join(BUILD, 'shorts.json'), 'w'), indent=1, ensure_ascii=False)
-print('Look at build/check/short1.jpg .. short3.jpg')
+print('Look at build/check/short1.jpg .. short%d.jpg' % len(shorts))

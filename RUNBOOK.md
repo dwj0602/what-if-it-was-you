@@ -5,9 +5,9 @@ The viewer ("you") lives through a real worst-case scenario, step by step, built
 Nobody reviews the video before it goes public, so the quality bar is yours. If you cannot reach it, **do not
 publish**: end with a clear message saying what went wrong.
 
-How it reaches YouTube: `engine/publish.py` force-pushes `episode.mp4`, `thumbnail.jpg`, `short1-3.mp4` and
+How it reaches YouTube: `engine/publish.py` force-pushes `episode.mp4`, `thumbnail.jpg`, `short1-5.mp4` and
 `episode.json` to the `media` branch. A Make.com scenario polls `media/episode.json` daily; for a new episode number
-it uploads the video scheduled for **Sunday 3:00 PM New York time** and the 3 Shorts for Tuesday, Thursday, Saturday.
+it uploads the video scheduled for **Sunday 3:00 PM New York time** and the 5 Shorts for Monday through Thursday and Saturday.
 Schedule and labels live in `channel.json`.
 
 Budget: about 2-4 hours. Rendering alone takes 20-45 minutes on 2 CPUs.
@@ -47,6 +47,12 @@ First entry in `topics.json` with `"status": "todo"`. The next `todo` after it i
 WHAT IF YOU WERE ___"). If fewer than 5 `todo` remain, append 10 new ones in the same format that obey the content
 rules. Video number = last in `episodes.json` + 1 (1 if empty). Folder: `episodes/epNN-<slug>/`.
 
+**Timely topics first.** Before taking the first `todo`, spend 3-5 WebSearches on what people are watching and
+searching this week (news, viral stories, new films or shows, anniversaries, seasons) that touches any `todo` topic
+or a new topic that fits this channel's format and rules. If one is clearly timely, move it to the front (or add it)
+and write one line in its `"why"` field saying why now. Otherwise keep the order. Never pick a topic only because it
+is trending if it breaks the content rules.
+
 ## 3. Research (WebSearch, 10-20 searches)
 
 15-25 real, checkable facts: statistics (how many cases a year, survival or release rates, sentence lengths, ransom
@@ -71,6 +77,13 @@ Keep every URL. If a number can't be confirmed, say it without the number. Never
 ```
 - `tag` is the big chapter label shown in the HUD, the title card and the Shorts: a moment in time ("MINUTE 1",
   "HOUR 6", "DAY 3", "WEEK 2", "YEAR 5", "DAY 160") or a stage ("THE ARREST", "THE TRIAL"). Under 14 characters.
+**Hook rules (the first 30 seconds decide whether YouTube shows the video to more people):**
+- Line 1 is a concrete, high-stakes image or a surprising real number, spoken within the first 3 seconds. No
+  greeting, no channel name, no "in this video".
+- By line 3 the viewer knows what they will get by the end (an open question the video answers).
+- Keep cold-open lines under 12 words; no line in the first 30 seconds explains background.
+- Pay off the opening question in the last chapter, so the hook is honest.
+
 - Second person, present tense, short punchy lines, one idea per line. Calm, serious narrator, not hype.
 - Cold open: 6-8 lines that drop the viewer into the most tense moment, then: "This is what it would be like, if it
   was you."
@@ -140,11 +153,16 @@ Poll with `sleep 300; tail -3 build/render.log` (shell calls time out after 10 m
 python3 engine/mix.py episodes/epNN-slug        # add 8-15 cues in episodes/epNN-slug/sfx.py (see reference)
 python3 engine/assemble.py episodes/epNN-slug   # -> build/final.mp4
 python3 engine/thumb.py episodes/epNN-slug      # -> build/thumbnail.jpg (Read it)
-python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..3.mp4 (default: last, 2/3 and 1/3 chapters)
+python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..5.mp4 (default: 5 chapters spread across the video, last first)
 ```
-Set `"shorts": ["c8", "c5", "c2"]` in script.json to choose the most gripping chapters. Read the 3 previews.
+Set `"shorts": ["c8", "c5", "c2", "c7", "c4"]` in script.json to choose the 5 most gripping chapters (strongest first;
+they post Monday, Tuesday, Wednesday, Thursday and Saturday). Each must be 16-60 s. Read the 5 previews.
 
 ## 10. `meta.json`
+
+**Title rules:** keep the channel's title format so the series is recognizable, choose the most specific and
+high-stakes wording people would search for, stay under 60 characters, and never promise something the video
+doesn't deliver. Write 3 candidate titles in your notes, pick the strongest and say why in the final message.
 
 ```json
 {"title": "What If You Were Kidnapped by a Cartel?",
