@@ -66,7 +66,7 @@ Keep every URL. If a number can't be confirmed, say it without the number. Never
 {"episode": 1, "slug": "kidnapped-by-a-cartel", "topic": "Kidnapped by a Cartel",
  "title": "What If You Were Kidnapped by a Cartel?", "next_topic": "Grew Up on the Most Dangerous Block in America",
  "short_kicker": "WHAT IF YOU WERE KIDNAPPED BY A CARTEL?",
- "highlight": ["Ever"], "voice": "am_michael", "speed": 0.95,
+ "highlight": ["Ever"], "voice": "am_michael", "speed": 1.0,
  "thumb": {"left": ["c1", 5.0], "right": ["c8", 6.0], "word": "KIDNAPPED"},
  "scenes": [
   {"id": "open", "level": 0, "name": "Cold open", "fact": null, "fact_at": null, "lines": [["...", "..."]]},
@@ -94,6 +94,39 @@ Keep every URL. If a number can't be confirmed, say it without the number. Never
 - `fact` + `fact_at` on 3-5 chapters, under 60 characters. Runtime target 7-9 minutes.
 - Voices: `am_michael` (deep, serious; default for this channel) or `af_heart`. Keep one voice across videos.
 
+**Engagement rules (added Dec 7, 2026: Daniel asked for more engaging, more entertaining videos).**
+Video 1's hook and tension were strong. It lacked pull between chapters and had stretches of stacked statistics.
+On this channel "entertaining" means gripping, not jokey. The content rules above still win over every rule here.
+- **End every chapter on a pull, never on a statistic.** The last line of each chapter except the final one is a
+  cliffhanger, a turn or a question the next chapter answers (Video 1's best: "The car stops. A metal gate rolls shut
+  behind you."). If a chapter ends on a number, add one more line.
+- **Plant one open loop early and pay it off late.** In the cold open or chapter 1, promise something specific the
+  viewer only learns near the end ("By day fourteen, one phone call decides everything."). It must be true, and the
+  video must pay it off.
+- **Re-hook at the halfway point.** One line around the middle chapter says the worst or most surprising part is
+  still coming and why. Only if it is true.
+- **Turn 1-2 surprising numbers into a guess.** Ask, pause on a short line, then reveal: "How many are released
+  alive? Guess." / "Higher than you think." / the real number. Use it on the most surprising odds, not every number.
+- **Never stack numbers.** No two lines in a row that each carry a statistic, and no line with more than one number
+  (Video 1's "a country of more than 126 million people, that welcomed 45 million foreign tourists" was too much in
+  one breath). Every big number gets a plain-language reaction right after it.
+- **Personality through small human details, not jokes.** No humor about the danger, the crime or victims. Instead,
+  one specific, human detail per chapter that makes it feel real (Video 1's best: "A radio in the next room plays the
+  same station, all day, loud."; "Nobody is in a hurry. That's what scares you most.").
+- **One choice moment.** Midway through, put the viewer in an emotional or moral dilemma ("They let you send your
+  family one sentence. What do you say?"). Never a tactic for committing, hiding or escaping a crime. The close's
+  comment question refers back to it.
+- **Vary the rhythm.** Mix 2-4 word punches with longer lines. At most one one-word line per chapter.
+- **Cut anything that only explains.** A line that repeats what's on screen, hedges twice, or gives background nobody
+  asked for goes. Never pad to reach the runtime; add a better real detail instead.
+- **Every chapter must work as a Short** (7 become Shorts, watched by people who never saw the video). Line 1 of
+  each chapter is a vivid, tense image or a surprising number, under 12 words, that makes sense with no context
+  ("You're on the floor of a moving car, with a hood over your head." works). The chapter's last line also lands on
+  its own, so the Short ends on a punch, not mid-thought.
+- **Close:** the comment question names the choice moment ("What would your one sentence be?"), then the
+  next-topic tease with one concrete hook detail.
+- **Voice speed 1.0** (was 0.95) for a brisker read. If the total falls under 6:00, add a real detail, not filler.
+
 ## 5. Voice
 
 ```bash
@@ -107,7 +140,9 @@ Code reference: `reference/ep01-astronaut/scenes.py` (from the sister channel; r
 Look and mood for this channel: dark, desaturated backgrounds (night, concrete, desert, interiors), harsh single light
 sources, the faceless gray character (`person()`, its wristband takes the channel's red accent), red accent for
 danger. Silhouettes and shadows instead of gore. Visualise facts: counters, calendars ticking, maps with routes,
-odds bars, money stacks as simple shapes. Every chapter needs at least 2 shots with motion.
+odds bars, money stacks as simple shapes. Every chapter needs at least 3 shots with motion, and something new on
+screen every 4-6 seconds: a cut, a slow camera push, a counter, a label. No static hold longer than 6 seconds. Give
+the guess beats and the choice moment their own shot (big counter, or the two options on screen).
 
 ```python
 from engine import *
@@ -150,7 +185,7 @@ Poll with `sleep 300; tail -3 build/render.log` (shell calls time out after 10 m
 ## 9. Sound, assembly, thumbnail, Shorts
 
 ```bash
-python3 engine/mix.py episodes/epNN-slug        # add 8-15 cues in episodes/epNN-slug/sfx.py (see reference)
+python3 engine/mix.py episodes/epNN-slug        # add 15-25 cues in episodes/epNN-slug/sfx.py (see reference): most cuts, every reveal; never louder than the voice
 python3 engine/assemble.py episodes/epNN-slug   # -> build/final.mp4
 python3 engine/thumb.py episodes/epNN-slug      # -> build/thumbnail.jpg (Read it)
 python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..7.mp4 (default: 7 chapters spread across the video, last first)
