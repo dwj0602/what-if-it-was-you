@@ -1,0 +1,46 @@
+{
+ "episode": 902,
+ "slug": "draft-lottery",
+ "topic": "Drafted",
+ "title": "What If You Got Drafted?",
+ "next_topic": "Drafted Into the Military",
+ "short_kicker": "WHAT IF YOU GOT DRAFTED?",
+ "short_cta": "FULL VIDEO SOON - SUBSCRIBE",
+ "highlight": ["first", "lottery"],
+ "voice": "am_michael",
+ "speed": 1.0,
+ "shorts": ["c1"],
+ "shorts_count": 1,
+ "scenes": [
+  {"id": "open", "level": 0, "name": "Cold open", "fact": null, "fact_at": null,
+   "lines": [["What if you got drafted?"]]},
+  {"id": "c1", "level": 1, "tag": "THE LOTTERY", "name": "Your Birthday", "fact": "Women are not included", "fact_at": 1,
+   "lines": [
+    ["A new law says you'll be signed up for the draft automatically."],
+    ["The deadline is this month, for men eighteen to twenty-five.", "The deadline is this month, for men 18 to 25."],
+    ["But being signed up isn't being drafted."],
+    ["America hasn't drafted anyone since nineteen seventy-three.", "America hasn't drafted anyone since 1973."],
+    ["A draft would need Congress and the President."],
+    ["If it ever happened, it starts with a lottery. Live on TV."],
+    ["Every birthday of the year gets a number."],
+    ["Men turning twenty that year go first.", "Men turning 20 that year go first."],
+    ["Your order to report arrives. You can file a claim, like hardship, or conscientious objector."],
+    ["If not, a physical, mental and moral exam."],
+    ["The first draftees must report within one hundred ninety-three days.", "The first draftees must report within 193 days."],
+    ["Your birthday just got drawn first. What do you do?"]
+   ]},
+  {"id": "close", "level": 99, "name": "Close", "fact": null, "fact_at": null,
+   "lines": [["Would you go? Tell me in the comments."]]}
+ ],
+ "extra_title": "What If You Got Drafted? How the Draft Lottery Works",
+ "extra_description": "A new US law says young men must be signed up for the draft automatically, with a deadline in December 2026. Selective Service withdrew its proposed rule in July and has not said how it will meet that deadline. Being registered is not being drafted: the US has not drafted anyone since 1973, and a draft would need Congress and the President. Here is how one would work, step by step, according to the Selective Service System.\n\nYour birthday just got drawn first. What do you do? Tell me in the comments.\n\nFull video soon.",
+ "hashtags": ["#whatif", "#draft", "#selectiveservice"],
+ "tags": ["what if", "draft", "military draft", "selective service", "automatic draft registration", "draft lottery", "what if you got drafted", "shorts"],
+ "sources": [
+  "Selective Service System, Return to the Draft: https://www.sss.gov/about/return-to-draft",
+  "Selective Service System, The Lottery: https://www.sss.gov/about/return-to-draft/lottery",
+  "Military.com, Sep 14 2026: https://www.military.com/automatic-military-draft-registration-questions-arise-following-federal-rule-withdrawal",
+  "CNN via ABC7, Apr 10 2026: https://abc7.com/post/us-draft-2026-automatic-military-registration-takes-effect-december-trump-administration-heres-how-would-work/18863198/",
+  "Military Times, Apr 8 2026: https://www.militarytimes.com/news/your-military/2026/04/08/automatic-registration-for-us-military-draft-eligible-men-to-begin-in-december/"
+ ]
+}
