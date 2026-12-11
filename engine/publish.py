@@ -6,7 +6,7 @@ Usage: python engine/publish.py EP [--dry-run]
 The Make scenario "Ten Levels Up - Weekly YouTube Upload" reads
   https://raw.githubusercontent.com/dwj0602/ten-levels-up/media/episode.json
 once a day. When the episode number is new, it downloads episode.mp4 and uploads it to YouTube as a
-scheduled video that goes public at publish_at (next Thursday 3:00 PM New York time, unless meta.json sets publish_at).
+scheduled video that goes public at publish_at (the next free channel.json publish slot, unless meta.json sets publish_at).
 """
 import argparse
 import datetime as dt
@@ -37,12 +37,21 @@ if subprocess.run([sys.executable, os.path.join(ENGINE, 'validate.py'), EP]).ret
 
 
 def next_slot(now=None):
+    """Next free publish slot: a publish weekday at publish_hour, at least 3 h from now and after the last
+    episode already queued in episodes.json (2 videos a week since Dec 11, 2026: channel.json publish_weekdays)."""
     now = now or dt.datetime.now(NY)
+    days = CHANNEL.get('publish_weekdays') or [CHANNEL['publish_weekday']]
+    after = now + dt.timedelta(hours=3)
+    epj = os.path.join(REPO, 'episodes.json')
+    log = [e for e in (json.load(open(epj)) if os.path.exists(epj) else []) if e.get('episode') != S.get('episode')]
+    if log:
+        last = dt.datetime.fromisoformat(log[-1]['publish_at'].replace('Z', '+00:00'))
+        after = max(after, last + dt.timedelta(hours=12))
     d = now.date()
-    for i in range(0, 8):
+    for i in range(0, 15):
         day = d + dt.timedelta(days=i)
         cand = dt.datetime(day.year, day.month, day.day, CHANNEL['publish_hour'], 0, tzinfo=NY)
-        if day.weekday() == CHANNEL['publish_weekday'] and cand > now + dt.timedelta(hours=3):
+        if day.weekday() in days and cand > after:
             return cand
     return now + dt.timedelta(days=7)
 
@@ -71,7 +80,7 @@ if len(desc) > 4900:
     desc = desc[:4900].rsplit('\n', 1)[0]
 title = M['title'].replace('<', '').replace('>', '')[:100]
 
-# Shorts: Saturday 12 PM, Monday 3 PM, Wednesday 3 PM after the episode (never in the past)
+# Shorts: channel.json short_slots, (days after the video, hour) in New York time (never in the past)
 shorts = []
 sj = os.path.join(BUILD, 'shorts.json')
 if os.path.exists(sj):

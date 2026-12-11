@@ -43,7 +43,7 @@ def build(info, shorts, raw, handle, hashtags, tmpdir):
             continue
         if dt.datetime.fromisoformat(e['post_at'].replace('Z', '+00:00')) < cutoff:
             continue
-        name = 'ep%d_short%d.mp4' % (e['episode'], e['k'])
+        name = e['file'] if str(e.get('key', '')).startswith('extra-') else 'ep%d_short%d.mp4' % (e['episode'], e['k'])
         try:
             urllib.request.urlretrieve(raw + '/' + e['file'], os.path.join(tmpdir, name))
         except Exception as ex:  # noqa: BLE001

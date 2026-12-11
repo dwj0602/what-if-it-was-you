@@ -13,11 +13,31 @@
   ],
   [
    1,
-   15
+   9
+  ],
+  [
+   1,
+   13
+  ],
+  [
+   1,
+   19
   ],
   [
    2,
-   15
+   9
+  ],
+  [
+   2,
+   13
+  ],
+  [
+   2,
+   19
+  ],
+  [
+   3,
+   9
   ],
   [
    3,
@@ -25,19 +45,15 @@
   ],
   [
    4,
-   15
-  ],
-  [
-   5,
-   15
-  ],
-  [
-   6,
    12
   ]
  ],
  "comment_prompt": "Would you make it out? Tell me in the comments.",
  "close_chapter": "Would you make it out?",
  "min_chapters": 6,
- "max_chapters": 10
+ "max_chapters": 10,
+ "publish_weekdays": [
+  6,
+  2
+ ]
 }
