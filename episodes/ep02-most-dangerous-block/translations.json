@@ -1,0 +1,27 @@
+{
+ "es": {
+  "title": "¿Y si la cuadra más peligrosa de Estados Unidos fuera la tuya?",
+  "intro": "En una ciudad tras otra, cerca de la mitad de todos los delitos ocurre en el 6% de las calles o menos. Crece en una de esas cuadras, de los 7 a los 25 años: el día del examen después de un tiroteo cerca de casa, el mapa de los años 1930 que todavía marca el barrio, el vale de vivienda que podría sacar a tu familia de ahí y el trabajo de verano que cambia tus probabilidades. La historia es ficticia; cada cifra tiene su fuente abajo.\n\n¿Lograrías salir? Dímelo en los comentarios.",
+  "chapters": ["Introducción", "Edad 7: La cuadra", "Edad 9: El examen", "Edad 11: El mapa", "Edad 12: La carta", "Edad 13: Quedarse", "Edad 14: La esquina", "Edad 15: Las velas", "Edad 16: El trabajo de verano", "Edad 17: Los antecedentes", "Edad 25: La salida", "¿Lograrías salir?"]
+ },
+ "pt": {
+  "title": "E se o quarteirão mais perigoso dos EUA fosse o seu?",
+  "intro": "Em uma cidade após a outra, cerca de metade de todos os crimes acontece em 6% das ruas ou menos. Cresça em um desses quarteirões, dos 7 aos 25 anos: o dia da prova depois de um tiroteio perto de casa, o mapa dos anos 1930 que ainda marca o bairro, o vale-moradia que poderia tirar sua família dali e o emprego de verão que muda suas chances. A história é fictícia; cada número tem a fonte abaixo.\n\nVocê conseguiria sair? Conte nos comentários.",
+  "chapters": ["Abertura", "7 anos: O quarteirão", "9 anos: A prova", "11 anos: O mapa", "12 anos: A carta", "13 anos: Ficar", "14 anos: A esquina", "15 anos: As velas", "16 anos: O emprego de verão", "17 anos: A ficha", "25 anos: A saída", "Você conseguiria sair?"]
+ },
+ "hi": {
+  "title": "अगर अमेरिका का सबसे खतरनाक ब्लॉक आपका होता तो?",
+  "intro": "एक के बाद एक शहर में, लगभग आधे अपराध सिर्फ 6% या उससे भी कम सड़कों पर होते हैं। ऐसे ही एक ब्लॉक पर 7 से 25 साल की उम्र तक बड़े होइए: पास में गोली चलने के बाद टेस्ट का दिन, 1930 के दशक का वह नक्शा जो आज भी मोहल्ले पर असर डालता है, हाउसिंग वाउचर जो आपके परिवार को वहां से निकाल सकता है, और गर्मियों की नौकरी जो आपकी संभावनाएं बदल देती है। कहानी काल्पनिक है; हर आंकड़े का स्रोत नीचे दिया गया है।\n\nक्या आप वहां से निकल पाएंगे? कमेंट में बताएं।",
+  "chapters": ["शुरुआत", "उम्र 7: ब्लॉक", "उम्र 9: टेस्ट", "उम्र 11: नक्शा", "उम्र 12: चिट्ठी", "उम्र 13: रुक जाना", "उम्र 14: नुक्कड़", "उम्र 15: मोमबत्तियां", "उम्र 16: गर्मियों की नौकरी", "उम्र 17: रिकॉर्ड", "उम्र 25: बाहर", "क्या आप निकल पाएंगे?"]
+ },
+ "fr": {
+  "title": "Et si la rue la plus dangereuse des États-Unis était la vôtre ?",
+  "intro": "Dans une ville après l’autre, près de la moitié des crimes et délits se concentre sur 6 % des rues ou moins. Grandissez dans l’une de ces rues, de 7 à 25 ans : le jour de l’examen après une fusillade près de chez vous, la carte des années 1930 qui marque encore le quartier, l’aide au logement qui pourrait sortir votre famille de là, et le job d’été qui change vos chances. L’histoire est fictive ; chaque chiffre est sourcé ci-dessous.\n\nVous en sortiriez-vous ? Dites-le en commentaire.",
+  "chapters": ["Introduction", "7 ans : La rue", "9 ans : L’examen", "11 ans : La carte", "12 ans : La lettre", "13 ans : Rester", "14 ans : Le coin de rue", "15 ans : Les bougies", "16 ans : Le job d’été", "17 ans : Le casier", "25 ans : Sorti", "Vous en sortiriez-vous ?"]
+ },
+ "de": {
+  "title": "Was wäre, wenn der gefährlichste Häuserblock der USA deiner wäre?",
+  "intro": "In einer Stadt nach der anderen passiert etwa die Hälfte aller Straftaten auf 6 % der Straßen oder weniger. Wachse in einem dieser Blocks auf, von 7 bis 25: der Testtag nach Schüssen in der Nähe, die Karte aus den 1930er-Jahren, die das Viertel bis heute prägt, der Wohngutschein, der deine Familie dort herausholen könnte, und der Sommerjob, der deine Chancen verändert. Die Geschichte ist erfunden; jede Zahl ist unten belegt.\n\nWürdest du es rausschaffen? Schreib es in die Kommentare.",
+  "chapters": ["Einstieg", "Alter 7: Der Block", "Alter 9: Der Test", "Alter 11: Die Karte", "Alter 12: Der Brief", "Alter 13: Bleiben", "Alter 14: Die Ecke", "Alter 15: Die Kerzen", "Alter 16: Der Sommerjob", "Alter 17: Die Akte", "Alter 25: Raus", "Würdest du es rausschaffen?"]
+ }
+}
