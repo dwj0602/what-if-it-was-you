@@ -1,4 +1,4 @@
-# Weekly video runbook: What If It Was You
+# Video runbook: What If It Was You
 
 You are making the next video for **What If It Was You**, a faceless YouTube channel: "What If You Were ___?"
 The viewer ("you") lives through a real worst-case scenario, step by step, built on real facts and real odds.
@@ -7,8 +7,11 @@ publish**: end with a clear message saying what went wrong.
 
 How it reaches YouTube: `engine/publish.py` force-pushes `episode.mp4`, `thumbnail.jpg`, `short1-N.mp4` and
 `episode.json` to the `media` branch. A Make.com scenario polls `media/episode.json` daily; for a new episode number
-it uploads the video scheduled for the next free slot, **Sunday or Wednesday 3:00 PM New York time** (2 videos a week since
-Dec 11, 2026; `publish_weekdays` in channel.json), and one Short per chapter, about 3 a day (7 PM the day the video goes public, then 9 AM, 1 PM and 7 PM) until the next video, set by `short_slots` in channel.json.
+it uploads the video scheduled for its `publish_at`: one video every other day at **3:00 PM New York time** since
+Dec 13, 2026 (Dec 13, 15, 17 ..., shared with Inside Out; the other two channels post on the days in between; `cycle_anchor` in
+channel.json, see `engine/schedule.py`), and one Short per chapter, spread evenly from 8 AM to 9 PM over the two days until
+the next video, so the channel posts Shorts every day. This task runs every night; step 0 makes it a no-op while the
+last video is still queued, so it builds on the evening a video goes public.
 Schedule and labels live in `channel.json`.
 
 Budget: about 2-4 hours. Rendering alone takes 20-45 minutes on 2 CPUs.
@@ -222,7 +225,7 @@ python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..N.mp4, one pe
 Music (changed Dec 13, 2026, Daniel found the old ambient pad sleepy): `engine/score.py` generates a beat-driven score in the style set by channel.json `"music"`. It builds in the cold open, drops on the title line and on every chapter, breaks down under each chapter's last line, and stops under punch lines of 3 words or fewer. In sfx.py, `STOPS(L, D)` adds extra silent beats before a big reveal and `DRIVE(L, D)` adds double-time hats for climaxes. Never go back to slow ambient music.
 
 Set `"shorts"` in script.json to EVERY chapter, strongest first (e.g. `["c8", "c5", "c2", "c7", "c4", "c6", "c3", "c1"]`); they post
-about 3 a day in that order. Each must be 16-60 s. Read every preview.
+in that order, spread over the two days until the next video. Each must be 16-60 s. Read every preview.
 
 ## 10. `meta.json`
 

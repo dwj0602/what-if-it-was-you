@@ -1,12 +1,13 @@
 """Hand the finished episode to Make: force-push episode.mp4 + thumbnail.jpg + episode.json to the `media` branch,
 then record the episode on `main`.
 
-Usage: python engine/publish.py EP [--dry-run]
+Usage: python engine/publish.py EP [--dry-run] [--force]
 
 The Make scenario "Ten Levels Up - Weekly YouTube Upload" reads
   https://raw.githubusercontent.com/dwj0602/ten-levels-up/media/episode.json
 once a day. When the episode number is new, it downloads episode.mp4 and uploads it to YouTube as a
-scheduled video that goes public at publish_at (the next free channel.json publish slot, unless meta.json sets publish_at).
+scheduled video that goes public at publish_at: since Dec 13, 2026 one video every other day at 3:00 PM New York
+on this channel's posting days (channel.json cycle_anchor, engine/schedule.py), unless meta.json sets publish_at.
 """
 import argparse
 import datetime as dt
@@ -25,6 +26,7 @@ from common import CHANNEL, ENGINE, RAW, REMOTE, REPO, episode, fmt_ts, run, tim
 ap = argparse.ArgumentParser()
 ap.add_argument('ep')
 ap.add_argument('--dry-run', action='store_true')
+ap.add_argument('--force', action='store_true', help='replace the media branch even if Make has not checked it yet')
 A = ap.parse_args()
 EP, BUILD, S = episode(A.ep)
 T = timeline(BUILD)
@@ -36,28 +38,39 @@ if subprocess.run([sys.executable, os.path.join(ENGINE, 'validate.py'), EP]).ret
     sys.exit('Not publishing: validation failed.')
 
 
-def next_slot(now=None):
-    """Next free publish slot: a publish weekday at publish_hour, at least 3 h from now and after the last
-    episode already queued in episodes.json (2 videos a week since Dec 11, 2026: channel.json publish_weekdays)."""
-    now = now or dt.datetime.now(NY)
-    days = CHANNEL.get('publish_weekdays') or [CHANNEL['publish_weekday']]
-    after = now + dt.timedelta(hours=3)
-    epj = os.path.join(REPO, 'episodes.json')
-    log = [e for e in (json.load(open(epj)) if os.path.exists(epj) else []) if e.get('episode') != S.get('episode')]
-    if log:
-        last = dt.datetime.fromisoformat(log[-1]['publish_at'].replace('Z', '+00:00'))
-        after = max(after, last + dt.timedelta(hours=12))
-    d = now.date()
-    for i in range(0, 15):
-        day = d + dt.timedelta(days=i)
-        cand = dt.datetime(day.year, day.month, day.day, CHANNEL['publish_hour'], 0, tzinfo=NY)
-        if day.weekday() in days and cand > after:
-            return cand
-    return now + dt.timedelta(days=7)
+import schedule  # noqa: E402
+
+UTC = dt.timezone.utc
+NOW = dt.datetime.now(NY)
+epj = os.path.join(REPO, 'episodes.json')
+LOG = json.load(open(epj)) if os.path.exists(epj) else []
 
 
-publish_at = dt.datetime.fromisoformat(M['publish_at']) if M.get('publish_at') else next_slot()
-publish_utc = publish_at.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+def next_check(after):
+    return schedule.next_check(after, CHANNEL['make_check'])
+
+
+# every other day at 3 PM on this channel's posting days, after Make's next check (engine/schedule.py)
+publish_at = (dt.datetime.fromisoformat(M['publish_at']).astimezone(NY) if M.get('publish_at')
+              else schedule.next_slot(NOW, LOG, S['episode'], CHANNEL['cycle_anchor'], CHANNEL['make_check'],
+                                      CHANNEL['publish_hour']))
+publish_utc = publish_at.astimezone(UTC).strftime('%Y-%m-%dT%H:%M:%SZ')
+if publish_at < next_check(NOW + dt.timedelta(minutes=20)):
+    sys.exit('Not publishing: publish_at %s is before Make\'s next check, so Make could not upload it in time.' % publish_at)
+
+# never replace a video Make has not picked up yet (it would never reach YouTube)
+live = None
+try:
+    req = urllib.request.Request(RAW + '/episode.json?nocache=%d' % time.time(), headers={'Cache-Control': 'no-cache'})
+    live = json.loads(urllib.request.urlopen(req, timeout=30).read())
+except Exception as e:  # noqa: BLE001  (first video: no media branch yet)
+    print('media branch: no episode.json yet (%s)' % e)
+if live and int(live.get('episode', -1)) != int(S['episode']) and live.get('created_at'):
+    seen_at = next_check(schedule.parse_utc(live['created_at']))
+    if seen_at > NOW and not A.force:
+        sys.exit('Not publishing: episode %s on the media branch was pushed after Make\'s last check (next check %s). '
+                 'Replacing it now would mean it never reaches YouTube.'
+                 % (live.get('episode'), seen_at.strftime('%a %b %d %I:%M %p ET')))
 
 # 2. description with chapters built from the real timings
 chap = []
@@ -80,18 +93,13 @@ if len(desc) > 4900:
     desc = desc[:4900].rsplit('\n', 1)[0]
 title = M['title'].replace('<', '').replace('>', '')[:100]
 
-# Shorts: channel.json short_slots, (days after the video, hour) in New York time (never in the past)
+# Shorts: spread evenly over the two days until this channel's next video, 8 AM-9 PM New York (engine/schedule.py)
 shorts = []
 sj = os.path.join(BUILD, 'shorts.json')
 if os.path.exists(sj):
-    slots = [tuple(x) for x in CHANNEL['short_slots']]
-    floor = dt.datetime.now(NY) + dt.timedelta(hours=3)
-    for sh, (days, hour) in zip(json.load(open(sj)), slots):
-        d = (publish_at + dt.timedelta(days=days)).date()
-        when = dt.datetime(d.year, d.month, d.day, hour, 0, tzinfo=NY)
-        while when < floor:
-            when += dt.timedelta(days=1)
-        sh['publish_at'] = when.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    have = json.load(open(sj))
+    for sh, when in zip(have, schedule.short_times(publish_at, len(have), NOW)):
+        sh['publish_at'] = when.astimezone(UTC).strftime('%Y-%m-%dT%H:%M:%SZ')
         sh['publish_at_local'] = when.strftime('%a %b %d %I:%M %p ET')
         sh['description'] = sh['description'].replace('<', '').replace('>', '')
         sh['title'] = sh['title'].replace('<', '').replace('>', '')[:100]
@@ -113,6 +121,7 @@ json.dump(info, open(os.path.join(BUILD, 'episode.json'), 'w'), indent=1, ensure
 print(json.dumps({k: v for k, v in info.items() if k not in ('description', 'shorts')}, indent=1))
 for sh in shorts:
     print('Short:', sh['publish_at_local'], '|', sh['title'])
+print('Make picks it up at its check on', next_check(NOW + dt.timedelta(minutes=20)).strftime('%a %b %d %I:%M %p ET'))
 print('--- description ---\n' + desc)
 if A.dry_run:
     sys.exit('Dry run: nothing pushed.')
