@@ -1,0 +1,485 @@
+{
+ "episode": 3,
+ "slug": "next-door-to-king-von",
+ "topic": "Lived Next Door to King Von",
+ "title": "What If You Lived Next Door to King Von?",
+ "next_topic": "Drafted Into the Military",
+ "short_kicker": "WHAT IF YOU LIVED NEXT DOOR TO KING VON?",
+ "highlight": [
+  "Guess",
+  "First",
+  "No",
+  "Not guilty"
+ ],
+ "voice": "am_michael",
+ "speed": 1.05,
+ "thumb": {
+  "left": [
+   "c2",
+   6.0
+  ],
+  "right": [
+   "c7",
+   4.0
+  ],
+  "word": "HIS CREW"
+ },
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "November sixth, twenty twenty. Six A M. Your phone won't stop buzzing.",
+     "Nov 6, 2020. 6 AM. Your phone won't stop buzzing."
+    ],
+    [
+     "Your little brother Dre is in your doorway, holding his phone."
+    ],
+    [
+     "The man who lived on the other side of your wall is gone."
+    ],
+    [
+     "You knew him before the world did. King Von."
+    ],
+    [
+     "Three years next door. The cameras, the cops, the crew that never left."
+    ],
+    [
+     "And one afternoon that decides who your brother becomes."
+    ],
+    [
+     "Rewind three years."
+    ],
+    [
+     "This is what it would be like, if it was you."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "DEC 2017",
+   "name": "Home",
+   "fact": "Parkway Gardens: 35 buildings on King Drive",
+   "fact_at": 5,
+   "lines": [
+    [
+     "Through the thin wall, a woman is laughing and crying at the same time."
+    ],
+    [
+     "Her son just came home. He spent more than three years in Cook County Jail.",
+     "Her son just came home. He spent more than 3 years in Cook County Jail."
+    ],
+    [
+     "The charge was murder. The jury said: not guilty."
+    ],
+    [
+     "His name is Dayvon Bennett. The whole hallway already calls him Von."
+    ],
+    [
+     "You live in Parkway Gardens, on Chicago's South Side."
+    ],
+    [
+     "Thirty-five brick buildings, stretched along King Drive.",
+     "35 brick buildings, stretched along King Drive."
+    ],
+    [
+     "Michelle Obama lived here as a toddler. Your mom tells everybody that."
+    ],
+    [
+     "Your little brother Dre is twelve. He's already got his ear on the wall.",
+     "Your little brother Dre is 12. He's already got his ear on the wall."
+    ],
+    [
+     "Von came home with stacks of paper. He'd later say fifty, eighty sheets of songs.",
+     "Von came home with stacks of paper. He'd later say 50, 80 sheets of songs."
+    ],
+    [
+     "Dre whispers: what do you think he wrote?"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DEC 2018",
+   "name": "Crazy Story",
+   "fact": "'Crazy Story' came out Dec 6, 2018",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Dre plays the same song nine times in a row.",
+     "Dre plays the same song 9 times in a row."
+    ],
+    [
+     "It's Von. The song is called Crazy Story."
+    ],
+    [
+     "It doesn't sound like a song. It sounds like a confession, told right next to you."
+    ],
+    [
+     "It becomes his breakout hit. Now strangers stand in your courtyard, filming."
+    ],
+    [
+     "And there's his crew. Five, six guys. Always with him.",
+     "And there's his crew. 5, 6 guys. Always with him."
+    ],
+    [
+     "They hold down the stairwell like it's a checkpoint."
+    ],
+    [
+     "Nobody walks up without being looked at. Including you."
+    ],
+    [
+     "One of them nods at you every morning. You never learn his real name."
+    ],
+    [
+     "Your mom makes one new rule: nobody hangs in that hallway."
+    ],
+    [
+     "Dre breaks it the first week."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "MAY 2019",
+   "name": "The Arrest",
+   "fact": "2019: arrested in Atlanta, $300,000 bond",
+   "fact_at": 4,
+   "lines": [
+    [
+     "The TV in your kitchen says Von's name before your mom can change the channel."
+    ],
+    [
+     "He's been arrested in Atlanta, over a robbery and shooting that February."
+    ],
+    [
+     "Bond is set at three hundred thousand dollars. He's out.",
+     "Bond is set at $300,000. He's out."
+    ],
+    [
+     "Years later, prosecutors will say that if he'd lived, he would have been indicted."
+    ],
+    [
+     "On the block, nobody says anything. Not out loud."
+    ],
+    [
+     "People here work double shifts, ride the bus, raise kids. They just want quiet."
+    ],
+    [
+     "Your block has a nickname the whole internet knows: O Block."
+    ],
+    [
+     "Since twenty-ten, where does it rank for shootings in Chicago? Guess.",
+     "Since 2010, where does it rank for shootings in Chicago? Guess."
+    ],
+    [
+     "First."
+    ],
+    [
+     "More people have been shot here than on any other block in the city."
+    ],
+    [
+     "That night, Dre asks you if Von would ever put him in a video."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "FEB 2020",
+   "name": "The O",
+   "fact": "First solo Billboard Hot 100 hit: Feb 2020",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Von drops a song with your block in the title. Took Her to the O."
+    ],
+    [
+     "It's his first solo song on the Billboard Hot 100."
+    ],
+    [
+     "Now cars with out-of-state plates idle by the gate, just to take a picture."
+    ],
+    [
+     "The more famous he gets, the bigger the crew gets."
+    ],
+    [
+     "More cars. More eyes. More squad cars parked across the street."
+    ],
+    [
+     "Your mom stops letting Dre take the trash out after dark."
+    ],
+    [
+     "Then the hallway goes quiet. Von has moved to Atlanta."
+    ],
+    [
+     "He tells an interviewer he loves it there, because he can live with no problems."
+    ],
+    [
+     "You get it. You'd leave too, if you could."
+    ],
+    [
+     "But his crew still comes around. And Dre still waits by the window."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "JUNE 2020",
+   "name": "The Shoot",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "A black SUV pulls into the lot. Then three more.",
+     "A black SUV pulls into the lot. Then 3 more."
+    ],
+    [
+     "Von is back for one day. A music video, right here on your block."
+    ],
+    [
+     "That same month, he tells an interviewer he just wants to take care of his people."
+    ],
+    [
+     "The courtyard spills out. Phones up. Kids running."
+    ],
+    [
+     "Then one of the crew points at Dre. Little man. You want to be in it?"
+    ],
+    [
+     "Dre turns to you. His whole face is asking."
+    ],
+    [
+     "Your mom's at work. It's your call."
+    ],
+    [
+     "Say yes, and he's in a video with the biggest name on the block. Forever."
+    ],
+    [
+     "Say no, and he might not forgive you for a long time."
+    ],
+    [
+     "What do you say?"
+    ],
+    [
+     "You look at the crew. Every one of them is watching the street, not the camera."
+    ],
+    [
+     "You say no. And the hardest part of this story is still coming."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "OCT 30, 2020",
+   "name": "The Album",
+   "fact": "Chicago 2020: 769 homicides. 2019: 495",
+   "fact_at": 5,
+   "lines": [
+    [
+     "Dre hasn't really talked to you since June."
+    ],
+    [
+     "The whole city feels wrong this year. Sirens every night."
+    ],
+    [
+     "By New Year's Eve, seven hundred sixty-nine people will be killed in Chicago.",
+     "By New Year's Eve, 769 people will be killed in Chicago."
+    ],
+    [
+     "That's hundreds more than last year. The worst in over two decades."
+    ],
+    [
+     "Then, October thirtieth, Von's first album drops. Welcome to O'Block.",
+     "Then, October 30, Von's first album drops. Welcome to O'Block."
+    ],
+    [
+     "Your block's name is on every streaming app in the country."
+    ],
+    [
+     "Dre plays it front to back. Then he plays it for you. He's talking to you again."
+    ],
+    [
+     "Through the wall, you hear Von's mom's TV. Someone on it says her son's name."
+    ],
+    [
+     "For one week, it feels like somebody from here made it."
+    ],
+    [
+     "Seven days later, your phone starts buzzing.",
+     "7 days later, your phone starts buzzing."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "NOV 6, 2020",
+   "name": "The News",
+   "fact": "Atlanta, about 3:20 AM. He was 26.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Six A M. This is the morning you started on.",
+     "6 AM. This is the morning you started on."
+    ],
+    [
+     "Around three twenty, outside a hookah lounge in Atlanta, two groups got into an argument.",
+     "Around 3:20, outside a hookah lounge in Atlanta, 2 groups got into an argument."
+    ],
+    [
+     "Police say it quickly turned into gunfire."
+    ],
+    [
+     "Von was shot. He was twenty-six.",
+     "Von was shot. He was 26."
+    ],
+    [
+     "All those people around him, all the time. It still took seconds."
+    ],
+    [
+     "On your block, people come out into the cold. Nobody says much."
+    ],
+    [
+     "Someone lights candles by the gate. Dre stands at the window."
+    ],
+    [
+     "Days later, the album he played on repeat climbs to number five in the country.",
+     "Days later, the album he played on repeat climbs to No. 5 in the country."
+    ],
+    [
+     "Dre asks you a question you can't answer. Was it worth it?"
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "SUMMER 2021",
+   "name": "The Files",
+   "fact": "2021: 22 people shot on the block, its worst year",
+   "fact_at": 8,
+   "lines": [
+    [
+     "Police documents come out, after his death."
+    ],
+    [
+     "They name Von as the suspect in a twenty-fourteen killing of a seventeen-year-old girl.",
+     "They name Von as the suspect in a 2014 killing of a 17-year-old girl."
+    ],
+    [
+     "According to the documents, witnesses named him."
+    ],
+    [
+     "Back then, police questioned him. The witness stories didn't line up."
+    ],
+    [
+     "He was never charged in it."
+    ],
+    [
+     "Across the street, a giant mural of him goes up anyway."
+    ],
+    [
+     "People drive in from all over the country to stand under it."
+    ],
+    [
+     "A local pastor calls it a great advertisement for gang activity."
+    ],
+    [
+     "Other neighbors say it's just a kid from here who made it out, then didn't."
+    ],
+    [
+     "That same year, your block has its worst year on record."
+    ],
+    [
+     "Twenty-two people shot.",
+     "22 people shot."
+    ],
+    [
+     "Dre walks past the mural every day. One day he stops, and opens a notebook."
+    ]
+   ]
+  },
+  {
+   "id": "c9",
+   "level": 9,
+   "tag": "2025",
+   "name": "The Gate",
+   "fact": "2025: 2 people shot on the block by late August",
+   "fact_at": 6,
+   "lines": [
+    [
+     "You're twenty-three now. Dre is twenty.",
+     "You're 23 now. Dre is 20."
+    ],
+    [
+     "The mural is gone. It came down in twenty twenty-four.",
+     "The mural is gone. It came down in 2024."
+    ],
+    [
+     "There's a security gate now. Kids play outside. Old men hold the benches."
+    ],
+    [
+     "By late summer this year, two people have been shot on the block.",
+     "By late summer this year, 2 people have been shot on the block."
+    ],
+    [
+     "Still too many. But people remember shootings every day of the week."
+    ],
+    [
+     "One resident puts it simply. This isn't a jail. It's a home."
+    ],
+    [
+     "Dre was never in that video."
+    ],
+    [
+     "He makes beats now, for kids at a program down King Drive."
+    ],
+    [
+     "Sometimes he plays one for you. It's a story, told right next to you."
+    ],
+    [
+     "He learned that from the guy through the wall. He just picked a different ending."
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "level": 99,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Would you make it out?"
+    ],
+    [
+     "Would you have let your little brother be in that video? Yes or no, in the comments."
+    ],
+    [
+     "Next time: what if you were drafted into the military, and the letter comes on your birthday?"
+    ]
+   ]
+  }
+ ],
+ "shorts": [
+  "c7",
+  "c5",
+  "c3",
+  "c8",
+  "c1",
+  "c2",
+  "c6",
+  "c4",
+  "c9"
+ ]
+}
