@@ -13,7 +13,7 @@ Short can promise "full video soon".
 ## 2. Build it with the normal engine
 - Make `episodes/xNN-<slug>/` (xNN = next free number; these folders are never published by publish.py).
 - Copy `reference/standalone-short/script.json` and `scenes.py` and rewrite them. Structure: `open` (1 line),
-  `c1` (the Short: 9-12 lines, 40-52 s total, first line is the hook), `close` (1 line). Keep `"shorts": ["c1"]`,
+  `c1` (the Short: 9-12 lines, 40-52 s total, told as a micro-story per RUNBOOK.md "Story rules": hook in line 1, a problem by line 3, a turn, a last line that pays off), `close` (1 line). Keep `"shorts": ["c1"]`,
   `"shorts_count": 1`, set `short_kicker`, `short_cta` ("FULL VIDEO SOON - SUBSCRIBE" or "FULL VIDEO ON THE CHANNEL"),
   `extra_title` (under 70 characters, a question or a sharp claim), `extra_description`, `hashtags`, `sources`.
 - Draw `c1` in this channel's own look (see this repo's episodes/ and reference/); the reference scenes.py is in What

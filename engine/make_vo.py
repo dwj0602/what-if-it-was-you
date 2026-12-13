@@ -48,7 +48,7 @@ def dramatic(ln):
 tl = {'sr': SR, 'title': S.get('title', ''), 'scenes': []}
 t = 0.0
 for si, sc in enumerate(S['scenes']):
-    lead = 0.6 if sc['id'] == S['scenes'][0]['id'] else (1.0 if sc['id'] == S['scenes'][-1]['id'] else 1.5)
+    lead = 0.6 if sc['id'] == S['scenes'][0]['id'] else (1.0 if sc['id'] == S['scenes'][-1]['id'] else 1.2)  # was 1.5: voice starts sooner after the chapter slam (Dec 13, 2026)
     start = t
     cur = t + lead
     lines = []
@@ -62,7 +62,7 @@ for si, sc in enumerate(S['scenes']):
         d = len(s) / SR
         lines.append({'file': fn, 'start': round(cur, 3), 'dur': round(d, 3), 'cap': cap})
         nxt = sc['lines'][li + 1] if li + 1 < len(sc['lines']) else None
-        gap = 0.7 if (dramatic(ln) or (nxt is not None and dramatic(nxt))) else 0.38
+        gap = 0.6 if (dramatic(ln) or (nxt is not None and dramatic(nxt))) else 0.26  # tighter pacing, Dec 13, 2026 (was 0.7 / 0.38)
         cur += d + gap
         print(si, li, round(d, 2), cap[:60], flush=True)
     default_tail = 1.6 if (si == 0 or sc['level'] == last_level) else 0.9
