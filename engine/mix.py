@@ -2,7 +2,8 @@
 
 Usage: python engine/mix.py EP
 
-Generated beat-driven music (engine/score.py; style from channel.json "music") ducks under the voice. Standard effects are automatic:
+Music: real tracks from the private channel-music repo (engine/tracks.py) when it is cloned next to this repo;
+otherwise generated beat-driven music (engine/score.py; style from channel.json "music"). Music ducks under the voice. Standard effects are automatic:
 whoosh + boom on every level change and on the title line, a ding on every fact card.
 Episode-specific effects go in EP/sfx.py (optional), see episodes/ep01-astronaut/sfx.py:
     DRIVE(L, D) -> [(start, end), ...]   kick/hat "drive" spans for big moments (liftoffs, races, chases)
@@ -135,9 +136,7 @@ if CUES is not None and hasattr(CUES, 'ARP_QUIET'):
     qs, qi = CUES.ARP_QUIET
     quiet.append((L(qs, qi), closing[0]['start'] if closing else TOTAL))
 drive_spans = CUES.DRIVE(L, D) if CUES is not None and hasattr(CUES, 'DRIVE') else []
-stems, STY = score.render(STYLE, N, SR, bounds, ttl + 0.25, breaks=True, stops=stops, quiet=quiet,
-                          drive=drive_spans, rng=rng, end_t=TOTAL)
-print('music style', STYLE, STY['bpm'], 'bpm')
+import tracks  # noqa: E402
 
 
 def gate(on_spans, fade=1.5):
@@ -150,21 +149,37 @@ def gate(on_spans, fade=1.5):
 
 
 end_g = gate([(0, TOTAL - 1.0)], fade=1.2)
-music = (stems['drums'] * 1.0 + stems['bass'] * 0.9 + stems['top'] * 0.8 + stems['pad'] * 0.55 + stems['fx'] * 0.6)
-ir_t = tt(1.4)
-ir = rng.standard_normal(len(ir_t)) * np.exp(-ir_t / 0.35)
-ir = lp(ir, 6000)
-ir /= np.sqrt(np.sum(ir ** 2))
-melodic = stems['top'] * 0.8 + stems['pad'] * 0.55
-wet = oaconvolve(melodic, ir.astype(np.float32))[:N] * 0.25
-music = (music + wet).astype(np.float32) * end_g
-# lighter ducking than before so the beat keeps moving under the voice
-duck = 1.0 - 0.42 * np.clip(env_s * 1.6, 0, 1)
+BED, USED = tracks.bed(EP, N, SR)
+if BED is not None:
+    # real tracks (YouTube Audio Library, Dec 13, 2026): dip under punch lines so they land
+    print('music tracks', ', '.join(USED))
+    dip = np.ones(N, np.float32)
+    for a, b in stops:
+        dip[max(0, int(a * SR)):max(0, int(b * SR))] = 0.35
+    dip = movavg(dip, int(0.08 * SR))
+    music = (BED * dip * end_g).astype(np.float32)
+    duck = 1.0 - 0.5 * np.clip(env_s * 1.6, 0, 1)
+    MUSIC_LEVEL = 0.22
+else:
+    stems, STY = score.render(STYLE, N, SR, bounds, ttl + 0.25, breaks=True, stops=stops, quiet=quiet,
+                              drive=drive_spans, rng=rng, end_t=TOTAL)
+    print('music style', STYLE, STY['bpm'], 'bpm (no tracks found, generated score)')
+    music = (stems['drums'] * 1.0 + stems['bass'] * 0.9 + stems['top'] * 0.8 + stems['pad'] * 0.55 + stems['fx'] * 0.6)
+    ir_t = tt(1.4)
+    ir = rng.standard_normal(len(ir_t)) * np.exp(-ir_t / 0.35)
+    ir = lp(ir, 6000)
+    ir /= np.sqrt(np.sum(ir ** 2))
+    melodic = stems['top'] * 0.8 + stems['pad'] * 0.55
+    wet = oaconvolve(melodic, ir.astype(np.float32))[:N] * 0.25
+    music = (music + wet).astype(np.float32) * end_g
+    # lighter ducking than before so the beat keeps moving under the voice
+    duck = 1.0 - 0.42 * np.clip(env_s * 1.6, 0, 1)
+    MUSIC_LEVEL = 0.26
 music *= duck.astype(np.float32)
 act = env_s > 0.3
 v_rms = float(np.sqrt(np.mean(voice[act] ** 2)))
 m_rms = float(np.sqrt(np.mean(music[act] ** 2)))
-music *= (0.26 * v_rms) / (m_rms + 1e-9)
+music *= (MUSIC_LEVEL * v_rms) / (m_rms + 1e-9)
 print('voice active rms', v_rms, 'music active rms before', m_rms)
 
 # ---------------- sfx ----------------

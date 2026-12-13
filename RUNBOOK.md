@@ -231,6 +231,12 @@ python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..N.mp4, one pe
 
 Music (changed Dec 13, 2026, Daniel found the old ambient pad sleepy): `engine/score.py` generates a beat-driven score in the style set by channel.json `"music"`. It builds in the cold open, drops on the title line and on every chapter, breaks down under each chapter's last line, and stops under punch lines of 3 words or fewer. In sfx.py, `STOPS(L, D)` adds extra silent beats before a big reveal and `DRIVE(L, D)` adds double-time hats for climaxes. Never go back to slow ambient music.
 
+**Music tracks (added Dec 13, 2026, Daniel's choice).** Real tracks now replace the generated score. Before
+`engine/mix.py`, attach the private repo `dwj0602/channel-music` (add_repo, read access) and clone it next to this repo,
+so it sits at `../channel-music`. mix.py prints `music tracks ...` when it uses them; if it prints
+`no tracks found, generated score`, the episode fell back to the generated music: say so in your end summary. Never copy
+tracks into this public repo, and never add or remove tracks yourself.
+
 Set `"shorts"` in script.json to EVERY chapter, strongest first (e.g. `["c8", "c5", "c2", "c7", "c4", "c6", "c3", "c1"]`); they post
 in that order, spread over the two days until the next video. Each must be 16-60 s. Read every preview.
 
