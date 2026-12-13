@@ -1,4 +1,4 @@
-"""Voiceover: one Kokoro TTS clip per script line, then build/timeline.json with exact timings.
+"""Voiceover: one TTS clip per script line (Kokoro, or Qwen TTS when set up: see engine/tts.py), then build/timeline.json with exact timings.
 
 Usage: python engine/make_vo.py episodes/epNN-slug
 
@@ -16,13 +16,15 @@ import soundfile as sf
 from common import MODELS, episode
 
 ep, build, S = episode(sys.argv[1])
-from kokoro_onnx import Kokoro  # noqa: E402
+import tts  # noqa: E402
 
 SR = 24000
-k = Kokoro(os.path.join(MODELS, 'kokoro-v1.0.onnx'), os.path.join(MODELS, 'voices-v1.0.bin'))
 voice = S.get('voice', 'af_heart')
 speed = float(S.get('speed', 0.94))
 os.makedirs(os.path.join(build, 'vo'), exist_ok=True)
+engine, clips = tts.synth_all([ln[0] for sc in S['scenes'] for ln in sc['lines']], S, MODELS)
+print('VOICE ENGINE:', engine, flush=True)
+clips = iter(clips)
 chapters = [sc for sc in S['scenes'] if sc['level'] >= 1 and sc['id'] != S['scenes'][-1]['id']]
 last_level = max(sc['level'] for sc in chapters)
 
@@ -55,8 +57,7 @@ for si, sc in enumerate(S['scenes']):
     for li, ln in enumerate(sc['lines']):
         say = ln[0]
         cap = cap_of(ln)
-        s, sr = k.create(say, voice=voice, speed=speed, lang='en-us')
-        s = trim(np.asarray(s, dtype=np.float32))
+        s = trim(next(clips))
         fn = os.path.join(build, 'vo', '%02d_%02d.wav' % (si, li))
         sf.write(fn, s, SR)
         d = len(s) / SR
