@@ -34,10 +34,12 @@ Budget: about 2-4 hours. Rendering alone takes 20-45 minutes on 2 CPUs.
 ## 0. Should this run do anything?
 
 ```bash
-python3 -c "import json;e=json.load(open('episodes.json'));print(e[-1] if e else 'no episodes yet')"
+python3 -c "import json;e=json.load(open('episodes.json'));print(max(e,key=lambda x:x['publish_at']) if e else 'no episodes yet')"
 ```
-If the last episode's `publish_at` is in the future (the next video is already queued), **stop now** and reply
+If the latest `publish_at` in `episodes.json` is in the future (the next video is already queued), **stop now** and reply
 "Video N is already queued for <date>; nothing to do."
+Use the latest date, not the last entry: entries can be out of order after a same-day post (Dec 13, 2026), and the
+build task runs on consecutive nights, so the last entry alone can trigger a second build while one is still queued.
 
 ## 1. Setup
 
