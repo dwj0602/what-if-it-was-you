@@ -37,7 +37,7 @@ def build(info, shorts, raw, handle, hashtags, tmpdir):
         prev = json.loads(urllib.request.urlopen(raw + '/social.json?nocache=%d' % time.time(), timeout=30).read())
     except Exception:  # noqa: BLE001  (first run, or no queue yet)
         prev = []
-    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=14)  # Pinterest checks every 6 h since Dec 13, 2026; keep a margin
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=26)  # Pinterest checks every 12 h since Dec 14, 2026 (Make operations); keep a margin
     for e in prev:
         if e.get('episode') == info['episode']:
             continue
