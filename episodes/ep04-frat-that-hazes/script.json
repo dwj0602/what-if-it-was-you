@@ -1,0 +1,519 @@
+{
+ "episode": 4,
+ "slug": "frat-that-hazes",
+ "topic": "Joined a Frat That Hazes",
+ "title": "What If You Joined a Frat That Hazes?",
+ "next_topic": "Drafted Into the Military",
+ "short_kicker": "WHAT IF YOU JOINED A FRAT THAT HAZES?",
+ "highlight": [
+  "Guess",
+  "call",
+  "alive"
+ ],
+ "voice": "am_michael",
+ "speed": 1.05,
+ "thumb": {
+  "left": [
+   "c6",
+   40.5
+  ],
+  "right": [
+   "c7",
+   42.6
+  ],
+  "word": "DON'T CALL"
+ },
+ "shorts": [
+  "c7",
+  "c6",
+  "c5",
+  "c2",
+  "c1",
+  "c4",
+  "c8",
+  "c3",
+  "c9"
+ ],
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Twelve forty-one A M. Your roommate won't wake up.",
+     "12:41 AM. Your roommate won't wake up."
+    ],
+    [
+     "Upstairs, the music is still playing. Nobody has called anyone."
+    ],
+    [
+     "Your phone is in your hand. You have minutes to decide."
+    ],
+    [
+     "A senior grips your shoulder. Put it away. He's sleeping it off."
+    ],
+    [
+     "If you call, the house is finished. So are you."
+    ],
+    [
+     "You count his breaths. They're too slow."
+    ],
+    [
+     "Fifty-four nights ago, all you wanted was to belong here.",
+     "54 nights ago, all you wanted was to belong here."
+    ],
+    [
+     "This is what it would be like, if it was you."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "BID DAY",
+   "name": "The Bid",
+   "fact": "About 350,000 undergrads in NIC fraternities",
+   "fact_at": 6,
+   "lines": [
+    [
+     "Forty guys on a porch, and every one of them knows your name.",
+     "40 guys on a porch, and every one of them knows your name."
+    ],
+    [
+     "You've been on campus nine days. You haven't made a single friend.",
+     "You've been on campus 9 days. You haven't made a single friend."
+    ],
+    [
+     "Here, a senior named Cole remembers where you're from, and what you played in high school."
+    ],
+    [
+     "He hands you a card with your name on it, written by hand."
+    ],
+    [
+     "It's a bid. An invitation to pledge."
+    ],
+    [
+     "Next to you, your roommate Theo gets one too. He's grinning like he just won something."
+    ],
+    [
+     "Across the U S and Canada, about three hundred and fifty thousand students belong to fraternities like this one.",
+     "Across the US and Canada, about 350,000 students belong to fraternities like this one."
+    ],
+    [
+     "For a lot of them, it means friends for life. That's exactly what you want."
+    ],
+    [
+     "Cole shakes your hand. Eight weeks, and you're one of us.",
+     "Cole shakes your hand. \"8 weeks, and you're one of us.\""
+    ],
+    [
+     "Then he adds one rule. Your phone stays on. Always.",
+     "Then he adds one rule. \"Your phone stays on. Always.\""
+    ],
+    [
+     "Fifty-four nights from now, that phone will decide everything.",
+     "54 nights from now, that phone will decide everything."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "WEEK 1",
+   "name": "The Rules",
+   "fact": "9 in 10 hazed students don't call it hazing",
+   "fact_at": 9,
+   "lines": [
+    [
+     "Two fourteen A M. Your phone lights up the whole dorm room.",
+     "2:14 AM. Your phone lights up the whole dorm room."
+    ],
+    [
+     "The text says: Basement. Ten minutes. Run.",
+     "The text says: \"Basement. 10 minutes. Run.\""
+    ],
+    [
+     "You and Theo sprint across a dark campus in sweatpants."
+    ],
+    [
+     "The basement smells like old beer and bleach. The lights are off."
+    ],
+    [
+     "Then someone flips them on, and twenty brothers start yelling at once.",
+     "Then someone flips them on, and 20 brothers start yelling at once."
+    ],
+    [
+     "You recite the house history. You get one date wrong. Everyone starts over."
+    ],
+    [
+     "Nobody touches you. Nobody has to."
+    ],
+    [
+     "Walking home at four, Theo asks you something. Is this hazing?",
+     "Walking home at 4, Theo asks you something. \"Is this hazing?\""
+    ],
+    [
+     "You laugh. It's just pledging.",
+     "You laugh. \"It's just pledging.\""
+    ],
+    [
+     "In the biggest national study of hazing, nine in ten students who were hazed didn't call it hazing.",
+     "In the biggest national study of hazing, 9 in 10 students who were hazed didn't call it hazing."
+    ],
+    [
+     "Neither do you. Not yet."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "WEEK 3",
+   "name": "No Sleep",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "You fall asleep in a lecture of three hundred. Nobody notices.",
+     "You fall asleep in a lecture of 300. Nobody notices."
+    ],
+    [
+     "You're averaging four hours of sleep a night.",
+     "You're averaging 4 hours of sleep a night."
+    ],
+    [
+     "The texts come all night. You answer every one inside a minute."
+    ],
+    [
+     "Your chemistry grade drops a letter. Theo's drops two."
+    ],
+    [
+     "Your mom calls on Sunday. You sound tired, honey.",
+     "Your mom calls on Sunday. \"You sound tired, honey.\""
+    ],
+    [
+     "Just midterms, you tell her. It comes out easily. That scares you a little.",
+     "\"Just midterms,\" you tell her. It comes out easily. That scares you a little."
+    ],
+    [
+     "Here's the strange part. The worse it gets, the more you want in."
+    ],
+    [
+     "Psychologists call it cognitive dissonance. Suffer for something, and your mind decides it must be worth it."
+    ],
+    [
+     "In that national study, almost a third of hazed students said it made them feel more like part of the group.",
+     "In that national study, 31% of hazed students said it made them feel more like part of the group."
+    ],
+    [
+     "You'd say the same thing. You'd mean it."
+    ],
+    [
+     "Then week five starts, and the cups come out."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "WEEK 5",
+   "name": "Everybody Finishes",
+   "fact": "#1 hazing behavior: drinking games (2008 study)",
+   "fact_at": 2,
+   "lines": [
+    [
+     "Every pledge holds a cup. Nobody leaves until it's empty."
+    ],
+    [
+     "Cole calls it a tradition. Nobody calls it an order. It doesn't have to be."
+    ],
+    [
+     "In the national study, drinking games were the most common hazing of all."
+    ],
+    [
+     "Theo doesn't drink much. He's never had to."
+    ],
+    [
+     "You watch him tip half his cup into a plant by the stairs."
+    ],
+    [
+     "A brother watches him too."
+    ],
+    [
+     "The room goes quiet. Somebody fills Theo's cup back up, to the top."
+    ],
+    [
+     "Again, Cole says. Now everyone is watching.",
+     "\"Again,\" Cole says. Now everyone is watching."
+    ],
+    [
+     "In that study, one in eight students in campus groups said belonging meant drinking until they got sick or passed out.",
+     "In that study, 1 in 8 students in campus groups said belonging meant drinking until they got sick or passed out."
+    ],
+    [
+     "That night, you walk Theo home with a fist full of his hoodie, so he doesn't fall."
+    ],
+    [
+     "From now on, he's the one they watch."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "WEEK 7",
+   "name": "Higher Than You Think",
+   "fact": "122 US hazing deaths since 2000 (UMaine database)",
+   "fact_at": 7,
+   "lines": [
+    [
+     "Week seven. Theo has stopped answering his mom's calls.",
+     "Week 7. Theo has stopped answering his mom's calls."
+    ],
+    [
+     "He's lost weight. He jokes about it. He's not joking."
+    ],
+    [
+     "Initiation is in nine days. The brothers keep saying the same thing.",
+     "Initiation is in 9 days. The brothers keep saying the same thing."
+    ],
+    [
+     "The last night is the one you'll never forget.",
+     "\"The last night is the one you'll never forget.\""
+    ],
+    [
+     "But the worst part of this story isn't the drinking. It's what a room full of people decides to do when someone needs help."
+    ],
+    [
+     "How many students have died from hazing in America since two thousand? Guess.",
+     "How many students have died from hazing in America since 2000? Guess."
+    ],
+    [
+     "Higher than you think."
+    ],
+    [
+     "A University of Maine database counts one hundred and twenty-two.",
+     "A University of Maine database counts 122."
+    ],
+    [
+     "Every one of them was somebody's roommate. Somebody's son or daughter."
+    ],
+    [
+     "More than half of those deaths involved alcohol."
+    ],
+    [
+     "Friday is Big Brother Night. Theo says he's not scared. He keeps saying it."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "NIGHT 54",
+   "name": "Big Brother Night",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Big Brother Night. The bass shakes the basement walls."
+    ],
+    [
+     "Every pledge gets a big, a senior who's supposed to look out for him. Yours is Cole."
+    ],
+    [
+     "Tonight, looking out for you means making sure you finish."
+    ],
+    [
+     "Theo's big is louder than Cole. Theo can't keep up."
+    ],
+    [
+     "Around midnight, Theo sits down on the stairs, and he doesn't get up."
+    ],
+    [
+     "Two brothers carry him to a couch. He's good. He just needs to sleep it off.",
+     "Two brothers carry him to a couch. \"He's good. He just needs to sleep it off.\""
+    ],
+    [
+     "Everyone laughs. Somebody turns the music up."
+    ],
+    [
+     "Campus health experts are blunt about this. Never let someone sleep it off."
+    ],
+    [
+     "Those three words have been said in a lot of basements, on a lot of last nights."
+    ],
+    [
+     "You sit down next to Theo. In the blue light, his lips look gray."
+    ],
+    [
+     "You put your hand on his chest, and you start counting."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "12:41 AM",
+   "name": "The Call",
+   "fact": "Under 10 breaths a minute = call 911",
+   "fact_at": 1,
+   "lines": [
+    [
+     "You count his breaths for one full minute. Six.",
+     "You count his breaths for one full minute. 6."
+    ],
+    [
+     "Health centers teach this. Fewer than ten breaths a minute is a nine-one-one emergency.",
+     "Health centers teach this: fewer than 10 breaths a minute is a 911 emergency."
+    ],
+    [
+     "So is cold, bluish skin. So is a friend who won't wake up."
+    ],
+    [
+     "You shake him. You say his name, loud. Nothing."
+    ],
+    [
+     "Your phone is in your hand. The phone they told you to keep on, always."
+    ],
+    [
+     "Cole crouches next to you. Calm. Put it away. If you call, the house is done.",
+     "Cole crouches next to you. Calm. \"Put it away. If you call, the house is done.\""
+    ],
+    [
+     "You're done. Eight weeks, for nothing.",
+     "\"You're done. 8 weeks, for nothing.\""
+    ],
+    [
+     "What Cole doesn't mention: forty-nine states have medical amnesty laws, to protect people who call for help.",
+     "What Cole doesn't mention: 49 states have medical amnesty laws, to protect people who call for help."
+    ],
+    [
+     "The law isn't what's stopping you. The room is."
+    ],
+    [
+     "Your thumb is on the green button. What do you do?"
+    ],
+    [
+     "You press call."
+    ],
+    [
+     "Nine-one-one. What's your emergency?",
+     "\"911. What's your emergency?\""
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "4:00 AM",
+   "name": "The Waiting Room",
+   "fact": "Stop Campus Hazing Act: signed Dec 23, 2024",
+   "fact_at": 8,
+   "lines": [
+    [
+     "Red and blue lights fill the basement windows. The music finally stops."
+    ],
+    [
+     "Half the house is gone before the paramedics reach the stairs. Cole is gone too."
+    ],
+    [
+     "In the ambulance, a paramedic asks what Theo drank. You tell her everything."
+    ],
+    [
+     "At the hospital, you sit in a plastic chair under a buzzing light, still in your party shirt."
+    ],
+    [
+     "Four A M. A doctor comes out. Theo is breathing on his own.",
+     "4 AM. A doctor comes out. Theo is breathing on his own."
+    ],
+    [
+     "Another hour, she says, and this would have been a very different conversation."
+    ],
+    [
+     "Then two people sit down across from you. A campus police officer, and a dean."
+    ],
+    [
+     "You answer every question. Your hands won't stop shaking."
+    ],
+    [
+     "Under a federal law signed in twenty twenty-four, colleges have to publish the groups they find responsible for hazing, by name.",
+     "Under a federal law signed in 2024, colleges have to publish the groups they find responsible for hazing, by name."
+    ],
+    [
+     "Your house is about to be on that list."
+    ],
+    [
+     "And the guys who told you not to call are about to need lawyers."
+    ]
+   ]
+  },
+  {
+   "id": "c9",
+   "level": 9,
+   "tag": "A YEAR LATER",
+   "name": "The Brother",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "A year later, the house with the columns sits empty."
+    ],
+    [
+     "The national office pulled the charter. The college's hazing report lists it by name."
+    ],
+    [
+     "Hazing is a crime in forty-four states. In some, it's a felony when someone is badly hurt.",
+     "Hazing is a crime in 44 states. In some, it's a felony when someone is badly hurt."
+    ],
+    [
+     "Three brothers took plea deals. Cole transferred. Nobody from the house texts you anymore.",
+     "3 brothers took plea deals. Cole transferred. Nobody from the house texts you anymore."
+    ],
+    [
+     "You lost the house. You lost the friends you thought you had."
+    ],
+    [
+     "What you didn't lose is sitting across from you in the dining hall, arguing about chemistry."
+    ],
+    [
+     "Theo still doesn't drink much. He still jokes too much. He's alive."
+    ],
+    [
+     "In that national study, ninety-five percent of students who knew they'd been hazed never reported it to the school.",
+     "In that national study, 95% of students who knew they'd been hazed never reported it to the school."
+    ],
+    [
+     "Most of those stories end quietly. Some end with a call that came too late."
+    ],
+    [
+     "Yours ended with a call that came in time."
+    ],
+    [
+     "The only brother who mattered was the one you called nine-one-one for.",
+     "The only brother who mattered was the one you called 911 for."
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "level": 99,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Would you make it out?"
+    ],
+    [
+     "Would you have made the call, with the whole house watching? Tell me in the comments."
+    ],
+    [
+     "Next time: what if you were drafted, and your birthday was pulled out of a glass jar?"
+    ]
+   ]
+  }
+ ]
+}
