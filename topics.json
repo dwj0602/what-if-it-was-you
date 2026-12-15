@@ -36,6 +36,13 @@
   "status": "todo"
  },
  {
+  "slug": "buried-in-avalanche",
+  "topic": "Buried in an Avalanche",
+  "angle": "the slide -> buried -> the 15-minute window -> rescue; real survival curves",
+  "status": "todo",
+  "why": "Avalanche season: on Dec 12, 2026 a slide buried two people on an open ski run in Samnaun, Switzerland, and a Utah skier was buried to his neck on Dec 5. The Dec 15 extra Short (episodes/x03-avalanche-short) promises 'full video soon', so it goes right after selling-drugs."
+ },
+ {
   "slug": "life-in-prison",
   "topic": "Sentenced to Life in Prison",
   "angle": "the verdict -> intake -> first year -> decade ten; how life sentences actually work",
@@ -105,12 +112,6 @@
   "slug": "north-korea-escape",
   "topic": "Escaped North Korea",
   "angle": "the river crossing -> China -> the underground route -> freedom; real defector data",
-  "status": "todo"
- },
- {
-  "slug": "buried-in-avalanche",
-  "topic": "Buried in an Avalanche",
-  "angle": "the slide -> buried -> the 15-minute window -> rescue; real survival curves",
   "status": "todo"
  },
  {

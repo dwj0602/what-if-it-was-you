@@ -1,0 +1,121 @@
+{
+ "episode": 903,
+ "slug": "avalanche-short",
+ "topic": "Buried in an Avalanche",
+ "title": "What If You Were Buried in an Avalanche?",
+ "next_topic": "Buried in an Avalanche",
+ "short_kicker": "WHAT IF YOU WERE BURIED IN AN AVALANCHE?",
+ "short_cta": "FULL VIDEO SOON - SUBSCRIBE",
+ "highlight": [
+  "concrete",
+  "window"
+ ],
+ "voice": "am_michael",
+ "speed": 1.05,
+ "shorts": [
+  "c1"
+ ],
+ "shorts_count": 1,
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "What if you were buried in an avalanche?"
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "15 MINUTES",
+   "name": "The Window",
+   "fact": "Slab avalanches: 60-80 mph in 5 seconds",
+   "fact_at": 2,
+   "lines": [
+    [
+     "The snow under your skis cracks like a gunshot."
+    ],
+    [
+     "The whole slope breaks loose, and takes you with it."
+    ],
+    [
+     "In five seconds, it's moving as fast as a car on the freeway.",
+     "In 5 seconds, it's as fast as a car on the freeway."
+    ],
+    [
+     "As it slows, you punch one hand up toward the sky."
+    ],
+    [
+     "Then it stops. And sets around you like concrete."
+    ],
+    [
+     "It's dark. It's silent. You can't move your arms."
+    ],
+    [
+     "So how long do you have before your air runs out? Guess."
+    ],
+    [
+     "About fifteen minutes.",
+     "About 15 minutes."
+    ],
+    [
+     "Dug out that fast, more than ninety percent survive.",
+     "Dug out that fast, over 90% survive."
+    ],
+    [
+     "By thirty-five minutes, most don't.",
+     "By 35 minutes, most don't."
+    ],
+    [
+     "Up top, your friend switches her beacon to search. Beep. Beep. Faster."
+    ],
+    [
+     "She sees your glove. Then light. Air. Inside the window."
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "level": 99,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Would you go back up? Tell me in the comments."
+    ]
+   ]
+  }
+ ],
+ "extra_title": "What If You Were Buried in an Avalanche? The 15-Minute Clock",
+ "extra_description": "Avalanche season has started. On December 12 a slide buried two people on an open, marked ski run in Switzerland, and a week earlier a skier in Utah was buried nearly to his neck and saved because he could reach his phone. If it was you, this is the clock you would be racing: in a Swiss study, more than 90% of fully buried people survived when dug out within the first 15 to 20 minutes, and about 35% by 35 minutes.\n\nWould you go back up? Tell me in the comments.\n\nFull video soon.",
+ "hashtags": [
+  "#whatif",
+  "#avalanche",
+  "#survival"
+ ],
+ "tags": [
+  "what if",
+  "avalanche",
+  "buried in an avalanche",
+  "avalanche survival",
+  "avalanche beacon",
+  "backcountry skiing",
+  "ski season",
+  "what if you were buried in an avalanche",
+  "shorts"
+ ],
+ "sources": [
+  "Utah Division of Emergency Management, Avalanche hazard: https://dem.utah.gov/avalanche-hazard",
+  "National Geographic, Avalanches explained: https://www.nationalgeographic.com/environment/article/avalanches",
+  "National Weather Service, Avalanche safety: https://www.weather.gov/safety/winter-avalanche",
+  "CMAJ 2011, on Haegeli, Falk & Brugger, avalanche survival in Canada and Switzerland: https://www.cmaj.ca/content/183/7/E366",
+  "The Ski Guru, Dec 14 2026, Samnaun avalanche on an open piste: https://www.the-ski-guru.com/2026/12/14/fatal-avalanche-samnaun-ischgl-open-ski-piste/",
+  "KPCW, Dec 7 2026, skier nearly buried near Alta: https://www.kpcw.org/state-regional/2026-12-07/avalanche-experts-urge-caution-after-skier-nearly-buried-near-alta"
+ ]
+}
