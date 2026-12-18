@@ -9,7 +9,7 @@ How it reaches YouTube: `engine/publish.py` force-pushes `episode.mp4`, `thumbna
 `episode.json` to the `media` branch. A Make.com scenario polls `media/episode.json` daily; for a new episode number
 it uploads the video scheduled for its `publish_at`: one video every other day at **3:00 PM New York time** since
 Dec 13, 2026 (Dec 13, 15, 17 ..., shared with Inside Out; the other two channels post on the days in between; `cycle_anchor` in
-channel.json, see `engine/schedule.py`), and one Short per chapter, spread evenly from 8 AM to 9 PM over the two days until
+channel.json, see `engine/schedule.py`), and the best 5 chapters as Shorts, spread evenly from 8 AM to 9 PM over the two days until
 the next video, so the channel posts Shorts every day. This task runs every night; step 0 makes it a no-op while the
 last video is still queued, so it builds on the evening a video goes public.
 Schedule and labels live in `channel.json`.
@@ -58,6 +58,14 @@ searching this week (news, viral stories, new films or shows, anniversaries, sea
 or a new topic that fits this channel's format and rules. If one is clearly timely, move it to the front (or add it)
 and write one line in its `"why"` field saying why now. Otherwise keep the order. Never pick a topic only because it
 is trending if it breaks the content rules.
+
+**Pick subjects people already search for (added Dec 18, 2026; Shorts views showed it).** The topic is a real,
+named thing, event or habit with search demand this month: check with 2-3 WebSearches that people are talking about it
+now. An invented scenario is fine only when it is tied to a real, named subject in the title and in line 1 of each
+chapter. The content rules above still win.
+For this channel: a real, named place, event or situation in the news (a named prison, a real disaster, a draft or
+war in the headlines). The King Von video got 17-150 views per Short, the best on the channel. People stay unnamed
+as the content rules say; invented friends can stay inside the story, never as the hook.
 
 ## 3. Research (WebSearch, 10-20 searches)
 
@@ -125,10 +133,16 @@ On this channel "entertaining" means gripping, not jokey. The content rules abov
 - **Vary the rhythm.** Mix 2-4 word punches with longer lines. At most one one-word line per chapter.
 - **Cut anything that only explains.** A line that repeats what's on screen, hedges twice, or gives background nobody
   asked for goes. Never pad to reach the runtime; add a better real detail instead.
-- **Every chapter must work as a Short** (every chapter becomes a Short, watched by people who never saw the video). Line 1 of
+- **Every chapter must work as a Short** (the best 5 become Shorts, watched by people who never saw the video; write
+  every chapter so it could be one). Line 1 of
   each chapter is a vivid, tense image or a surprising number, under 12 words, that makes sense with no context
   ("You're on the floor of a moving car, with a hood over your head." works). The chapter's last line also lands on
   its own, so the Short ends on a punch, not mid-thought.
+- **Line 1 of every chapter names the subject in plain words** (added Dec 18, 2026), so a viewer who lands on its Short
+  knows what the video is about within 2 seconds. Use the word a person would search for ("drafted", "kidnapped", "avalanche"), not a pronoun
+  or a scene detail alone. Example: "Day one hundred sixty after you were drafted. A government envelope is on the table." not "Day one
+  hundred sixty. A government envelope is waiting." Before drawing scenes, count the chapters whose line 1 contains the topic
+  word; every one must pass.
 - **Close:** the comment question names the choice moment ("What would your one sentence be?"), then the
   next-topic tease with one concrete hook detail.
 - **Voice speed 1.05** (1.0 until Dec 13, 2026) for a brisker, more energetic read. If the total falls under 6:00, add a real detail, not filler.
@@ -228,7 +242,7 @@ Poll with `sleep 570; tail -3 build/render.log` (every 9.5 minutes, to save usag
 python3 engine/mix.py episodes/epNN-slug        # add 15-25 cues in episodes/epNN-slug/sfx.py (see reference): most cuts, every reveal; never louder than the voice
 python3 engine/assemble.py episodes/epNN-slug   # -> build/final.mp4
 python3 engine/thumb.py episodes/epNN-slug      # -> build/thumbnail.jpg (Read it)
-python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..N.mp4, one per chapter of 16 s or more (default order: last first)
+python3 engine/shorts.py episodes/epNN-slug     # -> build/short1..5.mp4, the best 5 chapters of 16 s or more
 ```
 
 Music (changed Dec 13, 2026, Daniel found the old ambient pad sleepy): `engine/score.py` generates a beat-driven score in the style set by channel.json `"music"`. It builds in the cold open, drops on the title line and on every chapter, breaks down under each chapter's last line, and stops under punch lines of 3 words or fewer. In sfx.py, `STOPS(L, D)` adds extra silent beats before a big reveal and `DRIVE(L, D)` adds double-time hats for climaxes. Never go back to slow ambient music.
@@ -239,8 +253,10 @@ so it sits at `../channel-music`. mix.py prints `music tracks ...` when it uses 
 `no tracks found, generated score`, the episode fell back to the generated music: say so in your end summary. Never copy
 tracks into this public repo, and never add or remove tracks yourself.
 
-Set `"shorts"` in script.json to EVERY chapter, strongest first (e.g. `["c8", "c5", "c2", "c7", "c4", "c6", "c3", "c1"]`); they post
-in that order, spread over the two days until the next video. Each must be 16-60 s. Read every preview.
+Set `"shorts"` in script.json to the 5 strongest chapters, strongest first (e.g. `["c8", "c5", "c2", "c7", "c4"]`;
+Dec 18, 2026, Daniel's choice: fewer, stronger Shorts; `"shorts_count"` changes the number). Pick chapters whose line 1
+names the subject and that land alone. They post in that order, spread over the two days until the next video. Each
+must be 16-60 s. Read every preview.
 
 ## 10. `meta.json`
 

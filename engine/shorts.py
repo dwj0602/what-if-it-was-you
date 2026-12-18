@@ -26,7 +26,7 @@ by_level = {s['level']: s for s in T['scenes']}
 from common import CHANNEL  # noqa: E402
 E.YEL = CHANNEL.get('accent', E.YEL)
 chap = [s for s in T['scenes'] if s['level'] >= 1 and not s.get('close')]
-N = int(S.get('shorts_count') or 99)  # every chapter of 16 s or more (Dec 11, 2026)
+N = int(S.get('shorts_count') or 5)  # the best 5 chapters (Dec 18, 2026, Daniel's choice)
 long_enough = [s for s in chap if s['end'] - s['start'] >= 16]
 n = len(long_enough)
 order = [n - 1, n * 2 // 3 - 1, n // 3 - 1, n * 5 // 6 - 1, n // 2 - 1] + list(range(n))
