@@ -70,6 +70,38 @@ def overlay(path, sc):
     surf.makeImageSnapshot().save(path, skia.kPNG)
 
 
+CARD_S = 2.3  # seconds the title card stays over the middle of the frame
+
+
+def card(path, sc):
+    """Title card over the middle of the frame for the first CARD_S seconds (Dec 18, 2026). A Short starts in the
+    middle of the video, and the header above sits where nobody looks, so the first thing a viewer sees in the
+    middle of the screen is what the video is about and which part this is."""
+    surf = skia.Surface(VW, VH)
+    c = surf.getCanvas()
+    c.clear(skia.ColorTRANSPARENT)
+    c.drawRect(skia.Rect(0, 700, VW, 1220), E.P('#05070d', a=0.9))
+    subj = (sc.get('short_card') or S.get('short_card') or S.get('short_kicker') or S.get('title', '')).upper()
+    ss = 104
+    while E.tw(subj, ss, 'anton') > VW - 90 and ss > 56:
+        ss -= 4
+    if E.tw(subj, ss, 'anton') > VW - 90:  # still too wide: two lines
+        words = subj.split()
+        half = len(words) // 2
+        E.text(c, ' '.join(words[:half]), VW / 2, 880, ss, 'anton', '#ffffff', stroke=8, stroke_col='#05070d')
+        E.text(c, ' '.join(words[half:]), VW / 2, 880 + ss, ss, 'anton', '#ffffff', stroke=8, stroke_col='#05070d')
+        y = 880 + ss * 2 + 30
+    else:
+        E.text(c, subj, VW / 2, 930, ss, 'anton', '#ffffff', stroke=8, stroke_col='#05070d')
+        y = 1060
+    part = ('%s: %s' % (sc.get('tag') or 'LEVEL %d' % sc['level'], sc['name'])).upper()
+    ps = 64
+    while E.tw(part, ps, 'black') > VW - 110 and ps > 36:
+        ps -= 4
+    E.text(c, part, VW / 2, y, ps, 'black', E.YEL, stroke=6, stroke_col='#05070d')
+    surf.makeImageSnapshot().save(path, skia.kPNG)
+
+
 shorts = []
 for k, sid in enumerate(pick[:N], 1):
     sc = by_id[sid]
@@ -81,11 +113,15 @@ for k, sid in enumerate(pick[:N], 1):
     dur = round(end - start, 2)
     ov = os.path.join(BUILD, 'short%d_overlay.png' % k)
     overlay(ov, sc)
+    cd = os.path.join(BUILD, 'short%d_card.png' % k)
+    card(cd, sc)
     out = os.path.join(BUILD, 'short%d.mp4' % k)
     fc = ('[0:v]split[a][b];[a]scale=-2:1920,crop=1080:1920,boxblur=28:4,eq=brightness=-0.22[bg];'
-          '[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2[v1];[v1][1:v]overlay=0:0,'
-          'fade=t=in:st=0:d=0.25,fade=t=out:st=%.2f:d=0.35,format=yuv420p[v]' % (dur - 0.35))
+          '[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2[v1];[v1][1:v]overlay=0:0[v2];'
+          '[2:v]format=rgba,fade=t=out:st=%.2f:d=0.35:alpha=1[cd];[v2][cd]overlay=0:0:eof_action=pass,'
+          'fade=t=in:st=0:d=0.25,fade=t=out:st=%.2f:d=0.35,format=yuv420p[v]' % (CARD_S - 0.35, dur - 0.35))
     run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '%.3f' % start, '-t', '%.3f' % dur, '-i', final, '-i', ov,
+         '-loop', '1', '-t', '%.2f' % CARD_S, '-framerate', '30', '-i', cd,
          '-filter_complex', fc, '-map', '[v]', '-map', '0:a',
          '-af', 'afade=t=in:st=0:d=0.2,afade=t=out:st=%.2f:d=0.35' % (dur - 0.35),
          '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-r', '30', '-c:a', 'aac', '-b:a', '128k', '-ar', '48000',
