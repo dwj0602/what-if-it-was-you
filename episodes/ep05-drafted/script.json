@@ -1,0 +1,521 @@
+{
+ "episode": 5,
+ "slug": "drafted",
+ "topic": "Drafted Into the Military",
+ "title": "What If You Were Drafted?",
+ "next_topic": "Started Selling Drugs",
+ "short_kicker": "WHAT IF YOU WERE DRAFTED?",
+ "highlight": [
+  "Guess",
+  "Number"
+ ],
+ "voice": "am_michael",
+ "speed": 1.05,
+ "thumb": {
+  "left": [
+   "open",
+   15.25
+  ],
+  "right": [
+   "c5",
+   30.0
+  ],
+  "word": "NUMBER 1",
+  "left_label": "LOTTERY NIGHT"
+ },
+ "shorts": [
+  "c1",
+  "c4",
+  "c8",
+  "c2",
+  "c9",
+  "c5",
+  "c3",
+  "c6",
+  "c7"
+ ],
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Three hundred sixty-five balls. One of them is your birthday.",
+     "365 balls. One of them is your birthday."
+    ],
+    [
+     "It's live on every channel. Grandpa turns the volume up."
+    ],
+    [
+     "Tonight decides where you'll spend the next two years.",
+     "Tonight decides where you'll spend the next 2 years."
+    ],
+    [
+     "The first ball comes out. It's your birthday."
+    ],
+    [
+     "Number one.",
+     "Number 1."
+    ],
+    [
+     "In nineteen sixty-nine, Grandpa's birthday came out of a glass jar.",
+     "In 1969, Grandpa's birthday came out of a glass jar."
+    ],
+    [
+     "Now a clock starts. One hundred and ninety-three days.",
+     "Now a clock starts. 193 days."
+    ],
+    [
+     "By then, the first draftees must report. You're first in line."
+    ],
+    [
+     "This is what it would be like, if it was you."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "LOTTERY NIGHT",
+   "name": "Number One",
+   "fact": "Last US draftee was inducted June 30, 1973",
+   "fact_at": 2,
+   "lines": [
+    [
+     "First lease signed. Tonight, the draft lottery is live on TV."
+    ],
+    [
+     "Jay, your best friend and new roommate, brought pizza."
+    ],
+    [
+     "Nobody in America has been drafted since nineteen seventy-three.",
+     "Nobody in America has been drafted since 1973."
+    ],
+    [
+     "In this what-if, Congress brings it back, and the President signs. That's all it takes."
+    ],
+    [
+     "On screen, two machines. One holds every birthday. One holds the numbers."
+    ],
+    [
+     "Men turning twenty go first. That means you, and Jay.",
+     "Men turning 20 go first. That means you, and Jay."
+    ],
+    [
+     "Your birthday comes out first. Jay's, one day later, comes out three hundred fifty-eighth.",
+     "Your birthday comes out first. Jay's, one day later, comes out 358th."
+    ],
+    [
+     "Jay laughs, then stops. He can't look at you."
+    ],
+    [
+     "Grandpa writes something on an old envelope, seals it, and hands it to you."
+    ],
+    [
+     "Open it when you come home.",
+     "\"Open it when you come home.\""
+    ],
+    [
+     "When. Not if."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 1",
+   "name": "The Glass Jar",
+   "fact": "1969: 366 blue capsules in one glass container",
+   "fact_at": 5,
+   "lines": [
+    [
+     "The morning after the lottery, your birthday is trending."
+    ],
+    [
+     "Thousands of other guys share it. Every one of them is number one.",
+     "Thousands of other guys share it. Every one of them is number 1."
+    ],
+    [
+     "Since December twenty twenty-six, the law signs men up automatically. So the list was ready.",
+     "Since December 2026, the law signs men up automatically. So the list was ready."
+    ],
+    [
+     "At the shop, the radio replays the draw. Your boss turns it off."
+    ],
+    [
+     "That night, Grandpa tells you how it went the last time."
+    ],
+    [
+     "In nineteen sixty-nine, it was blue plastic capsules, pulled from a glass jar.",
+     "In 1969, it was blue plastic capsules, pulled from a glass jar."
+    ],
+    [
+     "His came out forty-first.",
+     "His came out 41st."
+    ],
+    [
+     "That year, how far down the list did they call? Guess."
+    ],
+    [
+     "Further than you think."
+    ],
+    [
+     "Number one hundred ninety-five. More than half the year.",
+     "Number 195. More than half the year."
+    ],
+    [
+     "Grandpa's letter came a few weeks later. Yours hasn't. Not yet."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 160",
+   "name": "The Letter",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Day one hundred sixty. A government envelope is waiting on the kitchen table.",
+     "Day 160. A government envelope is waiting on the kitchen table."
+    ],
+    [
+     "Five months of nothing. Now this.",
+     "5 months of nothing. Now this."
+    ],
+    [
+     "Grandpa hasn't touched it. He knows exactly what it is."
+    ],
+    [
+     "Orders go out by mail, starting with number one.",
+     "Orders go out by mail, starting with number 1."
+    ],
+    [
+     "It's an induction order. You report on day one ninety-three.",
+     "It's an induction order. You report on day 193."
+    ],
+    [
+     "They'll test you three ways. Physical, mental, and moral."
+    ],
+    [
+     "If you pass, you take the oath, and you're in the Army."
+    ],
+    [
+     "Until then, you can file a claim to stay home."
+    ],
+    [
+     "Grandpa can't drive anymore. You take him to every appointment. You cook his dinner."
+    ],
+    [
+     "The law calls that a hardship. Grandparents count."
+    ],
+    [
+     "That night, you fill in every line on the form. Except the signature."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 171",
+   "name": "The Choice",
+   "fact": "About 11,000 volunteers serve on local draft boards",
+   "fact_at": 1,
+   "lines": [
+    [
+     "A form on the table. One signature could keep you home."
+    ],
+    [
+     "Your claim would go to a local board. Volunteers, from your own community."
+    ],
+    [
+     "Some people file as conscientious objectors. That's for anyone opposed to all war."
+    ],
+    [
+     "If the board agrees, they still serve twenty-four months. In hospitals, schools, and farms.",
+     "If the board agrees, they still serve 24 months. In hospitals, schools, and farms."
+    ],
+    [
+     "That's not you. Your reason is in the next room, watching TV."
+    ],
+    [
+     "Grandpa finds the form. For the first time in years, he's angry."
+    ],
+    [
+     "Don't you dare use me as your excuse.",
+     "\"Don't you dare use me as your excuse.\""
+    ],
+    [
+     "Then Jay says it. I'll move in. I'll drive him.",
+     "Then Jay says it. \"I'll move in. I'll drive him.\""
+    ],
+    [
+     "Jay's number will probably never be called. He offers anyway."
+    ],
+    [
+     "The pen is in your hand. Sign, and you might stay. What do you do?"
+    ],
+    [
+     "You put the pen down."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DAY 193",
+   "name": "The Oath",
+   "fact": "77% of Americans 17-24 can't join without a waiver",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Four A M. A bus full of strangers, and nobody talks.",
+     "4 AM. A bus full of strangers, and nobody talks."
+    ],
+    [
+     "Jay drove you to the bus. Grandpa came too, in his good jacket."
+    ],
+    [
+     "At the processing station: hearing, vision, blood, a drug test."
+    ],
+    [
+     "You stand in a long line in your socks, holding a folder with your number on it."
+    ],
+    [
+     "By the Pentagon's own count, seventy-seven percent of Americans your age couldn't join without a waiver.",
+     "By the Pentagon's own count, 77% of Americans your age couldn't join without a waiver."
+    ],
+    [
+     "You're not one of them. You pass everything."
+    ],
+    [
+     "Then a room, a flag, and an officer. Raise your right hand.",
+     "Then a room, a flag, and an officer. \"Raise your right hand.\""
+    ],
+    [
+     "The last American draftee was sworn in on June thirtieth, nineteen seventy-three.",
+     "The last American draftee was sworn in on June 30, 1973."
+    ],
+    [
+     "You're one of the first since."
+    ],
+    [
+     "But the oath isn't the hardest part. That comes later, in another envelope."
+    ],
+    [
+     "By midnight, your phone is in a plastic bag, and you're on a bus to basic."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 200",
+   "name": "Red Phase",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Lights slam on in the dark. Someone is yelling your last name."
+    ],
+    [
+     "First comes reception. Haircut, shots, uniforms."
+    ],
+    [
+     "The clippers take your hair in seconds. Nobody looks like themselves anymore."
+    ],
+    [
+     "Basic is ten weeks. Red phase, white phase, blue phase.",
+     "Basic is 10 weeks. Red phase, white phase, blue phase."
+    ],
+    [
+     "The guy in the next bunk volunteered. He can't believe you didn't sign that form."
+    ],
+    [
+     "Week three. The gas chamber. You take off your mask, and your eyes and throat burn.",
+     "Week 3. The gas chamber. You take off your mask, and your eyes and throat burn."
+    ],
+    [
+     "You stumble out coughing, and somehow laughing, with the whole platoon."
+    ],
+    [
+     "Mail call. One letter. Jay's handwriting."
+    ],
+    [
+     "Grandpa beat me at cards. Twice. He says don't you dare quit.",
+     "\"Grandpa beat me at cards. Twice. He says don't you dare quit.\""
+    ],
+    [
+     "You read it four times, then fold it into your pocket."
+    ],
+    [
+     "Seven weeks to go. Then come the orders.",
+     "7 weeks to go. Then come the orders."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DAY 270",
+   "name": "The Orders",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Graduation day. Ten weeks ago, you were fixing cars.",
+     "Graduation day. 10 weeks ago, you were fixing cars."
+    ],
+    [
+     "In the bleachers: Jay, and Grandpa, in the same good jacket."
+    ],
+    [
+     "Grandpa stands for the whole ceremony. His knees are bad. He stands anyway."
+    ],
+    [
+     "Afterward, he straightens your collar, the way someone once straightened his."
+    ],
+    [
+     "Your orders came in week seven. You haven't told them yet.",
+     "Your orders came in week 7. You haven't told them yet."
+    ],
+    [
+     "After more training, your unit deploys overseas."
+    ],
+    [
+     "Jay goes quiet. Grandpa reads the orders twice, then folds them very small."
+    ],
+    [
+     "In Vietnam, about one in three Americans who served there had been drafted.",
+     "In Vietnam, about 1 in 3 Americans who served there had been drafted."
+    ],
+    [
+     "Drafted or not, the orders look exactly the same."
+    ],
+    [
+     "At the airport, Grandpa hugs you. He's never done that before."
+    ],
+    [
+     "Your flight leaves at dawn."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "DAY 600",
+   "name": "Overseas",
+   "fact": "17,671 Vietnam dead were draftees (National Archives)",
+   "fact_at": 7,
+   "lines": [
+    [
+     "Three A M. A siren. You're in a concrete bunker, heart pounding.",
+     "3 AM. A siren. You're in a concrete bunker, heart pounding."
+    ],
+    [
+     "It's a drill. You only find that out when it's over."
+    ],
+    [
+     "Most days are heat, dust, and waiting. Nobody warned you how boring it gets."
+    ],
+    [
+     "Jay writes every week. At the bottom, Grandpa always adds two words."
+    ],
+    [
+     "Come home.",
+     "\"Come home.\""
+    ],
+    [
+     "Out of every hundred draftees in the Vietnam era, how many didn't come home? Guess.",
+     "Out of every 100 draftees in the Vietnam era, how many didn't come home? Guess."
+    ],
+    [
+     "Fewer than you think."
+    ],
+    [
+     "About one.",
+     "About 1."
+    ],
+    [
+     "It sounds small. It isn't, from inside a bunker."
+    ],
+    [
+     "Every one of them had a birthday, and a number."
+    ],
+    [
+     "Then one morning, a sergeant reads out a list. Your name is on it."
+    ]
+   ]
+  },
+  {
+   "id": "c9",
+   "level": 9,
+   "tag": "DAY 923",
+   "name": "Home",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Day nine hundred twenty-three. Arrivals. You see Jay before he sees you.",
+     "Day 923. Arrivals. You see Jay before he sees you."
+    ],
+    [
+     "He's holding a sign with your name on it, spelled wrong on purpose."
+    ],
+    [
+     "Grandpa is next to him, in the good jacket. Slower now. Still standing."
+    ],
+    [
+     "Twenty-four months. You made it home.",
+     "24 months. You made it home."
+    ],
+    [
+     "That night, at the kitchen table, you finally open the envelope."
+    ],
+    [
+     "Inside is Grandpa's own induction order, from nineteen seventy.",
+     "Inside is Grandpa's own induction order, from 1970."
+    ],
+    [
+     "On the back, in his shaky handwriting: Number forty-one. I came home. So will you.",
+     "On the back, in his shaky handwriting: \"Number 41. I came home. So will you.\""
+    ],
+    [
+     "He wrote it the night your birthday came out first."
+    ],
+    [
+     "Jay never got a letter. He spent those two years driving Grandpa to appointments.",
+     "Jay never got a letter. He spent those 2 years driving Grandpa to appointments."
+    ],
+    [
+     "Your birthday came out first. His came out almost last. Neither of you chose that."
+    ],
+    [
+     "Everything after that, you both chose."
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "level": 99,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Would you make it out?"
+    ],
+    [
+     "Would you have signed that hardship form? Tell me in the comments."
+    ],
+    [
+     "Next time: what if you started selling drugs, and found out where the money really goes?"
+    ]
+   ]
+  }
+ ]
+}

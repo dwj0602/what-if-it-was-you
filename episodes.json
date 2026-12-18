@@ -34,5 +34,14 @@
   "publish_at_local": "Tue Dec 15 2026 03:00 PM ET",
   "duration_s": 476.2,
   "created_at": "2026-12-15T00:06:12Z"
+ },
+ {
+  "episode": 5,
+  "slug": "drafted",
+  "title": "What If You Were Drafted?",
+  "publish_at": "2026-12-19T20:00:00Z",
+  "publish_at_local": "Sat Dec 19 2026 03:00 PM ET",
+  "duration_s": 448.7,
+  "created_at": "2026-12-18T03:45:14Z"
  }
 ]

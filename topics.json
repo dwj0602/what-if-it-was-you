@@ -25,8 +25,9 @@
   "slug": "drafted",
   "topic": "Drafted Into the Military",
   "angle": "the letter arrives -> induction -> basic training -> deployment -> coming home; how a US draft would actually work (Selective Service, lottery, deferments, conscientious objectors), with real numbers from past drafts. Neutral, no politics, no real individuals",
-  "why": "Automatic Selective Service registration starts in December 2026 and the draft is in the news (ABC/CNN, Military Times). Placed after most-dangerous-block because video 1's outro already teased that topic.",
-  "status": "todo"
+  "why": "Automatic Selective Service registration takes effect Dec 18, 2026 (Military Times, Dec 14), the day before this video goes public; videos 2-4 all tease it next.",
+  "status": "done",
+  "episode": 5
  },
  {
   "slug": "selling-drugs",
