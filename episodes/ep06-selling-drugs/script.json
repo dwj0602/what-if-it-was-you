@@ -1,0 +1,504 @@
+{
+ "episode": 6,
+ "slug": "selling-drugs",
+ "topic": "Started Selling Drugs",
+ "title": "What If You Started Selling Drugs?",
+ "next_topic": "Buried in an Avalanche",
+ "short_kicker": "WHAT IF YOU STARTED SELLING DRUGS?",
+ "highlight": [
+  "Guess",
+  "minimum"
+ ],
+ "voice": "am_michael",
+ "speed": 1.05,
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c6",
+   24.0
+  ],
+  "word": "20 YEARS",
+  "left_label": "DAY 1"
+ },
+ "shorts": [
+  "c4",
+  "c3",
+  "c6",
+  "c7",
+  "c2"
+ ],
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "A detective slides your phone across the table."
+    ],
+    [
+     "On the screen, a text you sent at two in the morning.",
+     "On the screen, a text you sent at 2 AM."
+    ],
+    [
+     "The person you sent it to is dead."
+    ],
+    [
+     "In federal court, that's twenty years. Minimum.",
+     "In federal court, that's 20 years. Minimum."
+    ],
+    [
+     "You're nineteen. You've been selling for two months.",
+     "You're 19. You've been selling for 2 months."
+    ],
+    [
+     "And by the end, you'll see who really paid for it."
+    ],
+    [
+     "This is what it would be like, if it was you."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "DAY 1",
+   "name": "The Offer",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Day one of selling drugs starts with a text from a friend.",
+     "Day 1 of selling drugs starts with a text from a friend."
+    ],
+    [
+     "You're nineteen, washing cars, and two months behind on rent.",
+     "You're 19, washing cars, and 2 months behind on rent."
+    ],
+    [
+     "Cole, from your old school, says he knows a way out. Easy money."
+    ],
+    [
+     "You'd be selling for someone above him. Someone you'll never meet."
+    ],
+    [
+     "Your little brother Eli is on the couch, doing homework with the TV on."
+    ],
+    [
+     "He's twelve. He thinks you can fix anything.",
+     "He's 12. He thinks you can fix anything."
+    ],
+    [
+     "You tell yourself it's just until the rent's caught up."
+    ],
+    [
+     "Almost everyone tells themselves that."
+    ],
+    [
+     "You text Cole back one word."
+    ],
+    [
+     "Okay.",
+     "\"Okay.\""
+    ],
+    [
+     "Somewhere you'll never see, a stranger just got a new worker."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 30",
+   "name": "The Money",
+   "fact": "Study: street sellers earned under minimum wage",
+   "fact_at": 5,
+   "lines": [
+    [
+     "Thirty days of selling drugs, and you finally count the money.",
+     "30 days of selling drugs, and you finally count the money."
+    ],
+    [
+     "Spread out on your bed, it looks like a lot."
+    ],
+    [
+     "Then you count the hours. Late nights. Waiting. Your phone always on."
+    ],
+    [
+     "Two economists once studied the real books of a drug-selling gang in Chicago."
+    ],
+    [
+     "They wanted to know who actually got rich."
+    ],
+    [
+     "The street sellers earned less than minimum wage, most of the time."
+    ],
+    [
+     "The few people at the top made far more than any normal job would pay."
+    ],
+    [
+     "You're not at the top. You're the part that's easy to replace."
+    ],
+    [
+     "You pay the rent. You buy Eli new sneakers. That part feels good."
+    ],
+    [
+     "Then Cole says there's something new. Pills that look exactly like the real thing."
+    ],
+    [
+     "He doesn't say what's in them. You don't ask."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 61",
+   "name": "The Pills",
+   "fact": "DEA 2022: 6 in 10 fake pills had a deadly dose",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Day sixty-one of selling drugs. The pills look exactly like prescriptions.",
+     "Day 61 of selling drugs. The pills look exactly like prescriptions."
+    ],
+    [
+     "Same color. Same stamp. But nobody here is a pharmacist."
+    ],
+    [
+     "The DEA warns that fake pills look identical to real medicine."
+    ],
+    [
+     "So how many fake fentanyl pills carry a dose that can kill? Guess."
+    ],
+    [
+     "In DEA lab tests, six out of ten.",
+     "In DEA lab tests: 6 out of 10."
+    ],
+    [
+     "Not a rare bad batch. Most of them."
+    ],
+    [
+     "Two milligrams of fentanyl can kill. About the tip of a pencil.",
+     "2 milligrams of fentanyl can kill. About the tip of a pencil."
+    ],
+    [
+     "You tell yourself your customers know what they're buying."
+    ],
+    [
+     "They don't. Neither do you."
+    ],
+    [
+     "Eli asks why you're never home at night anymore. You say work."
+    ],
+    [
+     "That night, your phone lights up at two in the morning.",
+     "That night, your phone lights up at 2 AM."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 62",
+   "name": "2 AM",
+   "fact": "2025: about 70,000 US overdose deaths (CDC)",
+   "fact_at": 8,
+   "lines": [
+    [
+     "Selling drugs means your phone never sleeps. Two a.m.: a new text.",
+     "Selling drugs means your phone never sleeps. 2 AM: a new text."
+    ],
+    [
+     "It's Jordan. You went to school with him. He hurt his back at work."
+    ],
+    [
+     "His doctor stopped the prescription. He says he just needs something for the pain."
+    ],
+    [
+     "You almost say no. You're tired."
+    ],
+    [
+     "You meet him for two minutes. He calls you a lifesaver.",
+     "You meet him for 2 minutes. He calls you a lifesaver."
+    ],
+    [
+     "You sleep fine that night."
+    ],
+    [
+     "Jordan doesn't wake up."
+    ],
+    [
+     "His mom calls nine-one-one at seven in the morning. It's too late.",
+     "His mom calls 911 at 7 AM. It's too late."
+    ],
+    [
+     "In twenty twenty-five, about seventy thousand Americans died of overdoses.",
+     "In 2025, about 70,000 Americans died of overdoses."
+    ],
+    [
+     "Every one of them had a last text, and someone on the other end."
+    ],
+    [
+     "This time, the other end was you."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DAY 63",
+   "name": "The Funeral",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "The day after, selling drugs feels different. Cole calls, calm."
+    ],
+    [
+     "Nobody knows. Keep working.",
+     "\"Nobody knows. Keep working.\""
+    ],
+    [
+     "Jordan's funeral is Saturday. Eli asks if you're going."
+    ],
+    [
+     "You stand outside the church in your only good shirt."
+    ],
+    [
+     "You can't go in."
+    ],
+    [
+     "You stop answering Cole. You tell yourself it's over."
+    ],
+    [
+     "But the hardest part of this story is still coming. Because overdoses get investigated now."
+    ],
+    [
+     "In thirty-one states and D.C., a sale that ends in a death can be charged as its own homicide crime.",
+     "In 31 states and DC, a sale that ends in a death can be charged as its own homicide crime."
+    ],
+    [
+     "Investigators start with the person who died. And their phone."
+    ],
+    [
+     "Jordan's phone."
+    ],
+    [
+     "Your number is the last one in it."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 140",
+   "name": "The Arrest",
+   "fact": "Federal law: a death results = 20-year minimum",
+   "fact_at": 7,
+   "lines": [
+    [
+     "Day one forty since you started selling drugs. Six a.m. Pounding on the door.",
+     "Day 140 since you started selling drugs. 6 AM. Pounding on the door."
+    ],
+    [
+     "Federal agents. Loud, calm, fast. Hands behind your back."
+    ],
+    [
+     "Eli is standing in the hallway in his socks."
+    ],
+    [
+     "He doesn't cry. He just watches."
+    ],
+    [
+     "In the car, an agent says one name. Jordan."
+    ],
+    [
+     "Then the detective's room. Your phone, on the table."
+    ],
+    [
+     "The text at two a.m. is there. So is Jordan's reply: thanks.",
+     "The text at 2 AM is there. So is Jordan's reply: \"thanks.\""
+    ],
+    [
+     "Federal law: if a death results from a drug you sold, twenty years, minimum.",
+     "Federal law: if a death results from a drug you sold, 20 years, minimum."
+    ],
+    [
+     "Your lawyer says the word slowly, so you understand it. Minimum."
+    ],
+    [
+     "You'd be thirty-nine when you got out.",
+     "You'd be 39 when you got out."
+    ],
+    [
+     "Eli would be thirty-two.",
+     "Eli would be 32."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "MONTH 9",
+   "name": "The Deal",
+   "fact": "Federal overdose cases: average about 12 years",
+   "fact_at": 9,
+   "lines": [
+    [
+     "Nine months after your drug-selling arrest, there's a deal on the table.",
+     "9 months after your drug-selling arrest, there's a deal on the table."
+    ],
+    [
+     "Plead guilty. Tell prosecutors everything about who was above you."
+    ],
+    [
+     "Cole. The person above Cole. Every name you know."
+    ],
+    [
+     "If prosecutors say you helped, the judge can go below the twenty years.",
+     "If prosecutors say you helped, the judge can go below the 20 years."
+    ],
+    [
+     "If you don't, it's twenty years, or more.",
+     "If you don't, it's 20 years, or more."
+    ],
+    [
+     "Cole was your friend. He's also the reason you ever touched those pills."
+    ],
+    [
+     "Protect your friend, or get home before Eli grows up. What do you do?"
+    ],
+    [
+     "Your hand shakes. You sign."
+    ],
+    [
+     "Shorter than twenty. Longer than anything you can picture."
+    ],
+    [
+     "In federal overdose cases, sentences averaged about twelve years.",
+     "In federal overdose cases, sentences averaged about 12 years."
+    ],
+    [
+     "The judge says eleven years. No parole in federal prison.",
+     "The judge says 11 years. No parole in federal prison."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "YEAR 3",
+   "name": "Inside",
+   "fact": "FY2025 avg federal drug trafficking: 87 months",
+   "fact_at": 6,
+   "lines": [
+    [
+     "Year three of your sentence for selling drugs. Count is at four p.m.",
+     "Year 3 of your sentence for selling drugs. Count is at 4 PM."
+    ],
+    [
+     "Your cellmate snores, and reads the same western every week."
+    ],
+    [
+     "Eli writes every month. Then every few months."
+    ],
+    [
+     "His letters stop asking when you're coming home."
+    ],
+    [
+     "Cole got his own case. You hear he's in a prison three states away."
+    ],
+    [
+     "The person at the top, the one with the real money? You never even learned their name."
+    ],
+    [
+     "Across America, the average federal drug trafficking sentence is about seven years.",
+     "The average federal drug trafficking sentence: 87 months, about 7 years."
+    ],
+    [
+     "Almost nobody walks away from these with probation."
+    ],
+    [
+     "You learn to fix diesel engines in the prison shop."
+    ],
+    [
+     "It's the first job you've ever liked."
+    ],
+    [
+     "Then a letter comes from Eli. Inside, a graduation photo."
+    ]
+   ]
+  },
+  {
+   "id": "c9",
+   "level": 9,
+   "tag": "YEAR 10",
+   "name": "The Gate",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Ten years after the drug-selling arrest, a gate opens at eight a.m.",
+     "10 years after the drug-selling arrest, a gate opens at 8 AM."
+    ],
+    [
+     "You're thirty. The rent problem was a lifetime ago.",
+     "You're 30. The rent problem was a lifetime ago."
+    ],
+    [
+     "Eli is waiting in the parking lot. He's twenty-two, and taller than you.",
+     "Eli is waiting in the parking lot. He's 22, and taller than you."
+    ],
+    [
+     "He paid for college himself. Washing cars."
+    ],
+    [
+     "So how many people released after a drug crime get arrested again within five years? Guess.",
+     "So how many people released after a drug crime are arrested again within 5 years? Guess."
+    ],
+    [
+     "In one big federal study, seventy-seven percent.",
+     "In one big federal study: 77%."
+    ],
+    [
+     "A record shuts a lot of doors. The old ones are always open."
+    ],
+    [
+     "And the real price was never yours alone. Jordan's mom paid it. Eli paid it."
+    ],
+    [
+     "Eli asks what you're going to do now."
+    ],
+    [
+     "You tell him: fix engines. And come home every night.",
+     "You tell him: \"Fix engines. And come home every night.\""
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "level": 99,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Would you make it out?"
+    ],
+    [
+     "Cole, or Eli. Would you have taken that deal? Tell me in the comments."
+    ],
+    [
+     "Next time: what if you were buried in an avalanche? You'd have about fifteen minutes.",
+     "Next time: what if you were buried in an avalanche? You'd have about 15 minutes."
+    ]
+   ]
+  }
+ ]
+}
