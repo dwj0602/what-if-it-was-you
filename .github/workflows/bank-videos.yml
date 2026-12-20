@@ -1,0 +1,140 @@
+name: Bank What If It Was You Videos (build ahead, Gemini)
+
+# Builds finished, fully QA-checked episodes ahead of time and stores them in the video bank (engine/bank.py):
+# a draft release that only people with push access can see. Nothing is posted here. The daily
+# build-video.yml run publishes the oldest banked episode in the channel's normal every-other-day slot,
+# so Make, YouTube and the posting schedule work exactly as before.
+on:
+  workflow_dispatch:
+    inputs:
+      count:
+        description: 'How many episodes to build and bank in this run (about 10-15 min each; one run stops at 5.5 h)'
+        type: string
+        default: '10'
+      gemini_model:
+        description: 'Gemini model name override'
+        type: string
+        default: 'gemini-3.5-flash-lite'
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: build-video   # same group as the daily build, so the two never change main at the same time
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      HAS_MUSIC_TOKEN: ${{ secrets.CHANNEL_MUSIC_TOKEN != '' }}
+    timeout-minutes: 340
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Step 0 - Check QUEUED status
+        id: queue
+        run: |
+          echo "should_build=true" >> "$GITHUB_OUTPUT"   # bank runs always build
+
+      - name: Set up Python
+        if: steps.queue.outputs.should_build == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+          cache-dependency-path: setup.sh   # no requirements.txt here; setup.sh lists the pip installs
+
+      - name: Cache Kokoro voice models
+        if: steps.queue.outputs.should_build == 'true'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/tlu-models
+          key: tlu-kokoro-v1.0
+
+      - name: Install system packages (ffmpeg, libegl1)
+        if: steps.queue.outputs.should_build == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libegl1 fontconfig
+
+      - name: Check out channel music (private dwj0602/channel-music)
+        if: steps.queue.outputs.should_build == 'true' && env.HAS_MUSIC_TOKEN == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: dwj0602/channel-music
+          token: ${{ secrets.CHANNEL_MUSIC_TOKEN }}
+          path: channel-music
+          fetch-depth: 1
+
+      - name: Require real music tracks (banked videos are final)
+        if: steps.queue.outputs.should_build == 'true' && env.HAS_MUSIC_TOKEN != 'true'
+        run: |
+          echo "::error::CHANNEL_MUSIC_TOKEN secret is missing, so this build would fall back to the generated score Daniel rejected. Add the secret (read access to dwj0602/channel-music) or use dry_run."
+          exit 1
+
+      - name: Run setup.sh (Python deps, Kokoro voices, fonts)
+        if: steps.queue.outputs.should_build == 'true'
+        run: bash setup.sh
+
+      - name: Build, visually QA (Gemini Vision) and bank episodes
+        if: steps.queue.outputs.should_build == 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ github.event.inputs.gemini_model || 'gemini-3.5-flash-lite' }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CHANNEL_MUSIC_DIR: ${{ github.workspace }}/channel-music
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          COUNT="${{ github.event.inputs.count }}"
+          [[ "$COUNT" =~ ^[0-9]+$ ]] || COUNT=1
+          OK=0; FAILS=0; START=$(date +%s)
+          for i in $(seq 1 "$COUNT"); do
+            # leave room for the last build: stop starting new ones after 5 h
+            if (( $(date +%s) - START > 18000 )); then echo "Time budget used; stopping."; break; fi
+            echo "::group::Bank build $i of $COUNT"
+            if python3 engine/build_episode.py --bank --jobs 4; then OK=$((OK+1)); FAILS=0; else FAILS=$((FAILS+1)); fi
+            echo "::endgroup::"
+            git clean -fdxq -- episodes dogs/episodes 2>/dev/null || true   # free the disk between builds
+            git checkout -q -- . 2>/dev/null || true
+            if (( FAILS >= 3 )); then echo "3 failed builds in a row (often the free Gemini quota); stopping."; break; fi
+          done
+          echo "BANKED THIS RUN: $OK"
+          echo "### Banked $OK episode(s) this run" >> "$GITHUB_STEP_SUMMARY"
+          python3 engine/bank.py >> "$GITHUB_STEP_SUMMARY" || true
+          (( OK > 0 ))
+
+      - name: Upload Visual QA Report & Frames
+        if: always() && steps.queue.outputs.should_build == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: visual-qa-${{ github.run_id }}
+          path: |
+            episodes/*/build/qa_report.json
+            episodes/*/build/qa/**
+            episodes/*/build/stills/**
+            episodes/*/build/sheets/**
+            episodes/*/build/check/**
+            episodes/*/build/thumbnail.jpg
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Open a GitHub Issue when no episode could be banked (nothing is published)
+        if: failure() && steps.queue.outputs.should_build == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          python3 .github/scripts/qa_issue_body.py > /tmp/issue.md || echo "Automated build failed: $RUN_URL" > /tmp/issue.md
+          TITLE="[auto-build] Build stopped before publishing ($(date -u +%Y-%m-%d))"
+          OPEN=$(gh issue list --state open --search 'in:title "[auto-build]"' --json number --jq '.[0].number // empty')
+          if [[ -n "$OPEN" ]]; then
+            gh issue comment "$OPEN" --body-file /tmp/issue.md
+          else
+            gh issue create --title "$TITLE" --body-file /tmp/issue.md
+          fi
