@@ -127,10 +127,41 @@ def generate_json(prompt, system=None, temperature=0.7, max_output_tokens=8192, 
     raise last_err
 
 
-def inspect_images_json(prompt, image_paths, system=None, temperature=0.1, max_output_tokens=4096, model=None, timeout=120):
-    """Send one or more local images (JPG/PNG) with a QA prompt to Gemini Vision and return parsed JSON."""
+INSPECT_MAX_PX = 1024    # longest side of the copy sent to Gemini Vision
+INSPECT_JPEG_QUALITY = 75
+
+
+def inspection_copy(path, save_dir=None, max_px=INSPECT_MAX_PX, quality=INSPECT_JPEG_QUALITY):
+    """Downscaled JPEG copy of an image for visual QA (longest side max_px, quality 75).
+
+    The copy is saved in save_dir (kept as a workflow artifact) or next to the original as *.qa.jpg.
+    Returns the original path unchanged if Pillow is missing or the image cannot be read."""
+    try:
+        from PIL import Image
+    except ImportError:
+        return path
+    try:
+        im = Image.open(path).convert('RGB')
+        im.thumbnail((max_px, max_px), Image.Resampling.LANCZOS)
+        base = os.path.splitext(os.path.basename(path))[0] + '.qa.jpg'
+        out_dir = save_dir or os.path.dirname(os.path.abspath(path))
+        os.makedirs(out_dir, exist_ok=True)
+        out = os.path.join(out_dir, base)
+        im.save(out, 'JPEG', quality=quality, optimize=True)
+        return out
+    except Exception as e:  # noqa: BLE001
+        print('[gemini] could not make an inspection copy of %s (%s); sending the original' % (os.path.basename(path), e), flush=True)
+        return path
+
+
+def inspect_images_json(prompt, image_paths, system=None, temperature=0.1, max_output_tokens=4096, model=None, timeout=120,
+                        save_dir=None):
+    """Send one or more local images (JPG/PNG) with a QA prompt to Gemini Vision and return parsed JSON.
+
+    Each image is sent as a downscaled ~1024px JPEG (quality 75) inspection copy, saved in save_dir."""
     parts = [{'text': prompt}]
     for p in image_paths:
+        p = inspection_copy(p, save_dir)
         mime, _ = mimetypes.guess_type(p)
         if not mime:
             mime = 'image/jpeg' if p.lower().endswith(('.jpg', '.jpeg')) else 'image/png'

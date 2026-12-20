@@ -27,6 +27,7 @@ on:
 
 permissions:
   contents: write
+  issues: write   # a failed build or failed visual QA opens an Issue instead of publishing
 
 concurrency:
   group: build-video
@@ -35,6 +36,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      HAS_MUSIC_TOKEN: ${{ secrets.CHANNEL_MUSIC_TOKEN != '' }}
     timeout-minutes: 120
     steps:
       - name: Checkout main
@@ -73,6 +76,21 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg libegl1 fontconfig
 
+      - name: Check out channel music (private dwj0602/channel-music)
+        if: steps.queue.outputs.should_build == 'true' && env.HAS_MUSIC_TOKEN == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: dwj0602/channel-music
+          token: ${{ secrets.CHANNEL_MUSIC_TOKEN }}
+          path: channel-music
+          fetch-depth: 1
+
+      - name: Require real music tracks for a real publish
+        if: steps.queue.outputs.should_build == 'true' && github.event.inputs.dry_run != 'true' && env.HAS_MUSIC_TOKEN != 'true'
+        run: |
+          echo "::error::CHANNEL_MUSIC_TOKEN secret is missing, so this build would fall back to the generated score Daniel rejected. Add the secret (read access to dwj0602/channel-music) or use dry_run."
+          exit 1
+
       - name: Run setup.sh (Python deps, Kokoro voices, fonts)
         if: steps.queue.outputs.should_build == 'true'
         run: bash setup.sh
@@ -83,6 +101,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ github.event.inputs.gemini_model || 'gemini-3.5-flash-lite' }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CHANNEL_MUSIC_DIR: ${{ github.workspace }}/channel-music
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -105,6 +124,7 @@ jobs:
           name: visual-qa-${{ github.run_id }}
           path: |
             episodes/*/build/qa_report.json
+            episodes/*/build/qa/**
             episodes/*/build/stills/**
             episodes/*/build/sheets/**
             episodes/*/build/check/**
@@ -122,3 +142,18 @@ jobs:
           fi
           git commit -m "Update topics.json after Gemini Actions publish"
           git push origin HEAD:main
+
+      - name: Open a GitHub Issue when the build or visual QA fails (nothing is published)
+        if: failure() && steps.queue.outputs.should_build == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          python3 .github/scripts/qa_issue_body.py > /tmp/issue.md || echo "Automated build failed: $RUN_URL" > /tmp/issue.md
+          TITLE="[auto-build] Build stopped before publishing ($(date -u +%Y-%m-%d))"
+          OPEN=$(gh issue list --state open --search 'in:title "[auto-build]"' --json number --jq '.[0].number // empty')
+          if [[ -n "$OPEN" ]]; then
+            gh issue comment "$OPEN" --body-file /tmp/issue.md
+          else
+            gh issue create --title "$TITLE" --body-file /tmp/issue.md
+          fi

@@ -158,7 +158,8 @@ run(g + ['-c', 'user.name=Claude', '-c', 'user.email=noreply@anthropic.com', 'co
 push_remote = REMOTE
 gh_token = os.environ.get('GITHUB_TOKEN', '').strip()
 if gh_token and REMOTE.startswith('https://'):
-    push_remote = 'https://x-access-token:%s@%s.git' % (gh_token, REMOTE[len('https://'):].rstrip('.git'))
+    # removesuffix, not rstrip: rstrip('.git') also ate the last letters of inside-out and ...-quit
+    push_remote = 'https://x-access-token:%s@%s.git' % (gh_token, REMOTE[len('https://'):].removesuffix('.git'))
 for attempt in range(3):
     if subprocess.run(g + ['push', '-f', push_remote, 'media:media']).returncode == 0:
         break
