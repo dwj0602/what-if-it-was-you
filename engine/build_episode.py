@@ -464,7 +464,7 @@ def _code_block(text, name):
 SCENE_ATTEMPTS = 5
 
 
-def generate_scenes_and_sfx(ep_dir, script, timeline):
+def generate_scenes_and_sfx(ep_dir, script, timeline, qa_feedback=''):
     """Ask Gemini to write scenes.py and sfx.py as plain code, then compile + smoke-render one still of EVERY scene.
 
     Retries with the exact error. Uses GEMINI_CODE_MODEL (default gemini-flash-latest, falling back to flash-lite)."""
@@ -533,6 +533,9 @@ Answer with exactly two fenced python code blocks and nothing else. The first st
 the second with "# FILE: sfx.py"."""
 
     err_feedback = ''
+    if qa_feedback:
+        base_prompt += ('\n\nA VISUAL CHECK OF YOUR LAST VERSION FOUND THESE PROBLEMS. Fix every one (check the spelling of '
+                        'all drawn text) and return both complete files again:\n' + qa_feedback)
     sp = os.path.join(ep_dir, 'scenes.py')
     xp = os.path.join(ep_dir, 'sfx.py')
     for attempt in range(1, SCENE_ATTEMPTS + 1):
@@ -668,37 +671,48 @@ def main():
     run([sys.executable, 'engine/make_vo.py', ep_dir])
     timeline = json.load(open(os.path.join(build_dir, 'timeline.json')))
 
-    # Step 4: Generate scenes.py & sfx.py + smoke-render drawing example still
-    generate_scenes_and_sfx(ep_dir, script, timeline)
+    # Step 4: Generate scenes.py & sfx.py, then pre-render visual QA. A failed check goes back to Gemini once
+    # with the exact issues (like the RUNBOOK's two rounds of looking), before the build gives up.
+    qa_feedback = ''
+    for qa_round in (1, 2):
+        for d in ('stills', 'sheets'):
+            for f in glob.glob(os.path.join(build_dir, d, '*.jpg')):
+                os.remove(f)
+        generate_scenes_and_sfx(ep_dir, script, timeline, qa_feedback)
 
-    qa_results = []
+        qa_results = []
 
-    # Visual QA Gate #1A: Drawing example still
-    still_imgs = sorted(glob.glob(os.path.join(build_dir, 'stills', '*.jpg')))
-    qa_results.append(run_vision_qa(
-        'drawing_example',
-        f'Inspect this clean drawing example frame for {CHANNEL["channel"]}: "{meta["title"]}". '
-        'Check: crisp vector graphics, readable labels (no garbled text or boxes), high contrast, '
-        'no blank/black blowout, and full compliance with channel visual rules'
-        + (' (nothing graphic, no brands, no body-shape visuals).' if IS_QUIT else '.'),
-        still_imgs[:2],
-    ))
-
-    # Visual QA Gate #1B: Contact sheets for ALL scenes (engine/render.py --sheet)
-    run([sys.executable, 'engine/render.py', ep_dir, '--sheet'])
-    sheets = sorted(glob.glob(os.path.join(build_dir, 'sheets', 'sheet_*.jpg')))
-    for idx in range(0, len(sheets), 3):
-        batch = sheets[idx:idx + 3]
+        # Visual QA Gate #1A: Drawing example still
+        still_imgs = sorted(glob.glob(os.path.join(build_dir, 'stills', '*.jpg')))
         qa_results.append(run_vision_qa(
-            'contact_sheets_%d' % (idx // 3 + 1),
-            f'Inspect these contact sheets (3 frames per scene) for {CHANNEL["channel"]}: "{meta["title"]}". '
-            f'The outro naming the next episode ("Next time: {script.get("next_topic", "")}") is expected, not an error. '
-            'Judge visual defects and content-rule breaks only; the script wording was already checked. '
-            'Check every scene for: clear readable captions (bottom center), HUD top-left clear of drawn text, '
-            'no broken drawings/black frames/overlapping text, and compliance with channel visual rules'
+            'drawing_example',
+            f'Inspect this clean drawing example frame for {CHANNEL["channel"]}: "{meta["title"]}". '
+            'Check: crisp vector graphics, readable labels (no garbled text or boxes), high contrast, '
+            'no blank/black blowout, and full compliance with channel visual rules'
             + (' (nothing graphic, no brands, no body-shape visuals).' if IS_QUIT else '.'),
-            batch,
+            still_imgs[:2],
         ))
+
+        # Visual QA Gate #1B: Contact sheets for ALL scenes (engine/render.py --sheet)
+        run([sys.executable, 'engine/render.py', ep_dir, '--sheet'])
+        sheets = sorted(glob.glob(os.path.join(build_dir, 'sheets', 'sheet_*.jpg')))
+        for idx in range(0, len(sheets), 3):
+            batch = sheets[idx:idx + 3]
+            qa_results.append(run_vision_qa(
+                'contact_sheets_%d' % (idx // 3 + 1),
+                f'Inspect these contact sheets (3 frames per scene) for {CHANNEL["channel"]}: "{meta["title"]}". '
+                f'The outro naming the next episode ("Next time: {script.get("next_topic", "")}") is expected, not an error. '
+                'Judge visual defects and content-rule breaks; the spoken script was already checked, but check the spelling of all drawn text. '
+                'Check every scene for: clear readable captions (bottom center), HUD top-left clear of drawn text, '
+                'no broken drawings/black frames/overlapping text, and compliance with channel visual rules'
+                + (' (nothing graphic, no brands, no body-shape visuals).' if IS_QUIT else '.'),
+                batch,
+            ))
+
+        if all(r['pass'] for r in qa_results):
+            break
+        qa_feedback = '\n'.join('- %s: %s' % (r['label'], i) for r in qa_results if not r['pass'] for i in (r['issues'] or [r['summary']]))
+        print('Pre-render QA round %d failed; regenerating scenes with the issues.' % qa_round, flush=True)
 
     if not all(r['pass'] for r in qa_results):
         report_path = os.path.join(build_dir, 'qa_report.json')

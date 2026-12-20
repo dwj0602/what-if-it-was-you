@@ -82,6 +82,8 @@ def _post_generate(model, payload, timeout=90, retries=3):
                 pass
             # Never include the URL (which has the query-param key) in error messages
             last_err = GeminiError('HTTP %d from %s: %s' % (e.code, model, err_body[:300]))
+            if e.code == 429 and 'PerDay' in err_body:
+                raise last_err from None   # daily free quota is spent: waiting will not help, use the fallback model
             if e.code == 429 and attempt + 1 < max(retries, 4):
                 # Free-tier per-minute quota: wait out the window Google asks for (or ~35 s) instead of 2-4 s.
                 m = re.search(r'"retryDelay":\s*"(\d+)', err_body)
