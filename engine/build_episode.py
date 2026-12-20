@@ -739,10 +739,12 @@ def main():
         [short_sheet] if short_sheet else short_previews,
     ))
 
-    # Visual QA Gate #2C: Thumbnail (with bounded retry on thumb word)
+    # Visual QA Gate #2C: Thumbnail. On a fail, Gemini Vision picks two cleaner frames from the clean stills
+    # rendered during the scene check (the first dry runs failed on frames full of on-screen text) and a shorter word.
     thumb_path = os.path.join(build_dir, 'thumbnail.jpg')
     thumb_qa = None
-    for t_try in range(1, 3):
+    ch_ids = [sc['id'] for sc in script['scenes'][1:-1]]
+    for t_try in range(1, 4):
         thumb_qa = run_vision_qa(
             'thumbnail_try_%d' % t_try,
             f'Inspect this 1280x720 YouTube thumbnail for "{meta["title"]}". '
@@ -750,17 +752,42 @@ def main():
             'no overlapping/garbled text, and compelling split composition.',
             [thumb_path],
         )
-        if thumb_qa['pass'] or t_try == 2:
+        if thumb_qa['pass'] or t_try == 3:
             break
-        fix = gemini_client.generate_json(
-            f'The thumbnail for "{meta["title"]}" had these QA issues: {json.dumps(thumb_qa["issues"])}. '
-            'Return a cleaner, shorter uppercase thumbnail word (1-2 words, max 14 chars) as JSON: {"word": "..."}',
-            temperature=0.3,
-        )
-        if fix.get('word'):
-            script['thumb']['word'] = str(fix['word']).strip().upper()[:14]
-            json.dump(script, open(os.path.join(ep_dir, 'script.json'), 'w'), indent=1, ensure_ascii=False)
-            run([sys.executable, 'engine/thumb.py', ep_dir])
+        cands = [p for p in sorted(glob.glob(os.path.join(build_dir, 'stills', '*_clean.jpg')))
+                 if os.path.basename(p).rsplit('_', 2)[0] in ch_ids]
+        if len(cands) > 24:
+            cands = [cands[int(i * len(cands) / 24)] for i in range(24)]
+        os.makedirs(os.path.join(build_dir, 'qa'), exist_ok=True)
+        # 4 x 240 px columns = 1024 px wide, so the inspection copy keeps the labels readable
+        sheet = make_contact_sheet(cands, os.path.join(build_dir, 'qa', 'thumb_candidates.jpg'), cols=4, thumb_w=240) if cands else None
+        pick = {}
+        try:
+            if sheet:
+                pick = gemini_client.inspect_images_json(
+                    f'These are labelled frames from the video "{meta["title"]}". The thumbnail failed QA: '
+                    f'{json.dumps(thumb_qa["issues"])}. Pick the two frames with ONE big, clear subject and the least '
+                    'on-screen text: "left" should show the start of the story, "right" the most dramatic moment. '
+                    'Also give a shorter uppercase thumbnail word (1-2 words, max 14 chars). '
+                    'Return JSON: {"left": "<label>", "right": "<label>", "word": "..."}',
+                    [sheet], temperature=0.2, save_dir=QA_DIR)
+            else:
+                pick = gemini_client.generate_json(
+                    f'The thumbnail for "{meta["title"]}" had these QA issues: {json.dumps(thumb_qa["issues"])}. '
+                    'Return a cleaner, shorter uppercase thumbnail word (1-2 words, max 14 chars) as JSON: {"word": "..."}',
+                    temperature=0.3)
+        except gemini_client.GeminiError as e:
+            print('Thumbnail repair call failed: %s' % e, flush=True)
+        for side in ('left', 'right'):
+            lab = str(pick.get(side, ''))
+            m = re.match(r'(.+)_(\d+(?:\.\d+)?)_clean(?:\.jpg)?$', lab)
+            if m and m.group(1) in ch_ids:
+                script['thumb'][side] = [m.group(1), float(m.group(2))]
+        if pick.get('word'):
+            script['thumb']['word'] = str(pick['word']).strip().upper()[:14]
+        json.dump(script, open(os.path.join(ep_dir, 'script.json'), 'w'), indent=1, ensure_ascii=False)
+        print('Thumbnail retry with %s' % json.dumps(script['thumb']), flush=True)
+        run([sys.executable, 'engine/thumb.py', ep_dir])
     qa_results.append(thumb_qa)
 
     report = {
