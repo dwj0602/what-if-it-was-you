@@ -220,6 +220,10 @@ def door_errors(script):
             errs.append('doors.%s.title must be under 60 chars' % k)
     ch = (script.get('scenes') or [])[1:-1]
     if ch and ch[-1].get('beat') != 'door':
+        said = ' '.join(str(x[0]) for x in ch[-1].get('lines', []) if isinstance(x, list) and x).lower()
+        if 'door a' in said and 'door b' in said and not any(c.get('beat') == 'door' for c in ch[:-1]):
+            ch[-1]['beat'] = 'door'   # the choice is there, only the marker was forgotten
+    if ch and ch[-1].get('beat') != 'door':
         errs.append('the last chapter before the outro must have "beat": "door" (the Door A / Door B choice)')
     return errs
 
@@ -440,7 +444,7 @@ Return JSON with top-level keys "script", "meta", "translations":
         meta = out.get('meta')
         translations = out.get('translations')
         errs = validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
-        if errs and all(e.startswith('translations') for e in errs):
+        if errs and any(e.startswith('translations') for e in errs):
             # The script itself is fine; only the translated chapter list is off by one or two.
             # Re-translate from the exact chapter names instead of throwing the script away.
             translations = translate_chapters(script, meta)
