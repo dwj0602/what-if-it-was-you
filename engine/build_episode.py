@@ -293,6 +293,30 @@ def validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
     return errors
 
 
+def translate_chapters(script, meta):
+    """Translate title, intro and the exact chapter names (intro + chapters + outro) into the 5 languages."""
+    names = [str(sc.get('name') or sc.get('tag') or sc['id']) for sc in script['scenes']]
+    intro = ' '.join(ln[0] for ln in script['scenes'][0]['lines'][:2])
+    prompt = (
+        'Translate this YouTube video title, intro and list of chapter names into Spanish (es), Portuguese (pt), '
+        'Hindi (hi), French (fr) and German (de). Keep each chapter name short. Return EXACTLY %d chapter names per '
+        'language, in the same order, one for each English name.\n\n'
+        'Title: %s\nIntro: %s\nChapter names (%d): %s\n\n'
+        'Return JSON: {"es": {"title": "...", "intro": "...", "chapters": [...]}, "pt": {...}, "hi": {...}, "fr": {...}, "de": {...}}'
+    ) % (len(names), meta.get('title', ''), intro, len(names), json.dumps(names, ensure_ascii=False))
+    out = {}
+    for attempt in range(1, 4):
+        try:
+            out = gemini_client.generate_json(prompt, temperature=0.2, max_output_tokens=8192)
+        except gemini_client.GeminiError as e:
+            print('Translation attempt %d failed: %s' % (attempt, e), flush=True)
+            continue
+        if all(isinstance(out.get(l), dict) and len(out[l].get('chapters') or []) == len(names) for l in LANGS):
+            print('Chapter names re-translated to match the script (%d chapters).' % len(names), flush=True)
+            return out
+        print('Translation attempt %d returned the wrong number of chapters; retrying.' % attempt, flush=True)
+    return out
+
 def generate_script_bundle(ep_dir, episode_num, topic_obj, next_topic_obj):
     """Ask Gemini for script.json, meta.json, and translations.json; validate & retry up to 3 times."""
     min_ch = int(CHANNEL.get('min_chapters', 6))
@@ -369,6 +393,11 @@ Return JSON with top-level keys "script", "meta", "translations":
         meta = out.get('meta')
         translations = out.get('translations')
         errs = validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
+        if errs and all(e.startswith('translations') for e in errs):
+            # The script itself is fine; only the translated chapter list is off by one or two.
+            # Re-translate from the exact chapter names instead of throwing the script away.
+            translations = translate_chapters(script, meta)
+            errs = validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
         if not errs:
             os.makedirs(ep_dir, exist_ok=True)
             json.dump(script, open(os.path.join(ep_dir, 'script.json'), 'w'), indent=1, ensure_ascii=False)
