@@ -62,6 +62,7 @@ jobs:
         with:
           python-version: '3.11'
           cache: 'pip'
+          cache-dependency-path: setup.sh   # no requirements.txt here; setup.sh lists the pip installs
 
       - name: Cache Kokoro voice models
         if: steps.queue.outputs.should_build == 'true'
