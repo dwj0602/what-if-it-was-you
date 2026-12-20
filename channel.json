@@ -12,6 +12,7 @@
  "music": "thriller",
  "cadence": "every_other_day",
  "cycle_anchor": "2026-12-13",
+ "bank_min_gap_hours": 44,
  "make_check": [
   10,
   37

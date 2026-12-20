@@ -23,6 +23,7 @@ ENGINE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(ENGINE)
 sys.path.insert(0, ENGINE)
 
+import bank  # noqa: E402
 import gemini_client  # noqa: E402
 from common import CHANNEL  # noqa: E402
 
@@ -692,11 +693,37 @@ def run_vision_qa(label, prompt, image_paths):
     return {'label': label, 'pass': passed, 'issues': blockers, 'minor': minor, 'summary': res.get('summary', ''),
             'images': [os.path.basename(p) for p in valid]}
 
+def publish_from_bank(dry_run=False, force=False):
+    """Send the oldest banked episode to Make as soon as Make has uploaded the previous one; it takes the next free slot."""
+    ok, why = bank.ready_to_post(CHANNEL['raw'], CHANNEL['make_check'], int(CHANNEL.get('bank_min_gap_hours', 44)))
+    print(why, flush=True)
+    if not ok and not dry_run and not force:
+        print('Nothing posted this run; %d banked episode(s) wait for the next run.' % len(bank.load()), flush=True)
+        return
+    entry = bank.oldest()
+    print('Publishing banked episode %d "%s" instead of building a new one.' % (entry['episode'], entry['title']), flush=True)
+    ep_dir = bank.withdraw(entry)
+    if dry_run:
+        r = subprocess.run([sys.executable, 'engine/publish.py', ep_dir] + ['--dry-run'], cwd=REPO, capture_output=True, text=True)
+        sys.stdout.write(r.stdout)
+        sys.stderr.write(r.stderr)
+        both = r.stdout + r.stderr
+        if 'Dry run: nothing pushed.' not in both and 'Make has not checked since' not in both and 'on the media branch' not in both:
+            raise SystemExit('Dry run of banked episode %d failed (rc=%d).' % (entry['episode'], r.returncode))
+        print('DRY RUN COMPLETE: banked episode %d "%s" unpacked and passed publish checks (nothing pushed, still banked).'
+              % (entry['episode'], entry['title']), flush=True)
+        return
+    run([sys.executable, 'engine/publish.py', ep_dir])   # validates, picks the slot, pushes media, records on main
+    bank.remove(entry)
+    print('DONE: banked episode %d "%s" published (%d left in the bank).' % (entry['episode'], entry['title'], len(bank.load())), flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--check-only', action='store_true', help='Run Step 0 QUEUED check and exit')
     ap.add_argument('--dry-run', action='store_true', help='Build + full visual QA + dry-run publish (no push)')
     ap.add_argument('--force', action='store_true', help='Bypass Step 0 QUEUED check')
+    ap.add_argument('--bank', action='store_true', help='Build + full QA, then store the episode in the video bank (engine/bank.py) instead of publishing')
     ap.add_argument('--slug', default='', help='Build a specific topic slug from topics.json')
     ap.add_argument('--jobs', type=int, default=4, help='Parallel render workers for engine/render.py')
     args = ap.parse_args()
@@ -706,7 +733,11 @@ def main():
     print(msg, flush=True)
     if args.check_only:
         sys.exit(0)
-    if status != 'BUILD' and not args.force:
+    if not args.bank and not args.slug and bank.load():
+        # banked videos go out one per Make check (bank.ready_to_post), so the channel gets scheduled ahead
+        publish_from_bank(dry_run=args.dry_run, force=args.force)
+        return
+    if status != 'BUILD' and not args.force and not args.bank:
         print('Nothing to do.', flush=True)
         sys.exit(0)
 
@@ -716,7 +747,7 @@ def main():
     topic_obj, next_topic_obj = pick_topic(topics, args.slug or None)
     ep_log_path = os.path.join(REPO, 'episodes.json')
     ep_log = json.load(open(ep_log_path)) if os.path.exists(ep_log_path) else []
-    next_ep = (max(e['episode'] for e in ep_log) + 1) if ep_log else 1
+    next_ep = bank.next_episode(ep_log)   # counts banked episodes too
     ep_dir = os.path.join(REPO, 'episodes', 'ep%02d-%s' % (next_ep, topic_obj['slug']))
     build_dir = os.path.join(ep_dir, 'build')
     global QA_DIR
@@ -902,6 +933,16 @@ def main():
     if not report['all_passed']:
         failed = [r['label'] for r in qa_results if not r['pass']]
         raise SystemExit('Visual QA FAILED on: %s. Refusing to publish.' % ', '.join(failed))
+
+    # Step 6 (bank mode): store the finished episode; a scheduled run publishes it in its normal slot
+    if args.bank:
+        for t in topics:
+            if t['slug'] == topic_obj['slug']:
+                t['status'] = 'banked'
+                t['episode'] = next_ep
+        json.dump(topics, open(topics_path, 'w'), indent=1, ensure_ascii=False)
+        bank.deposit(ep_dir, next_ep, topic_obj['slug'], meta['title'], extra_paths=['topics.json'])
+        return
 
     # Step 6: Publish (or dry-run)
     pub_cmd = [sys.executable, 'engine/publish.py', ep_dir]

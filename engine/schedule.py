@@ -53,12 +53,12 @@ def next_slot(now, log, episode, anchor, make_check, hour=15):
         last = max(parse_utc(e['publish_at']) for e in others)
         after = max(after, last + dt.timedelta(hours=36))
     day = check.astimezone(NY).date()
-    for _ in range(60):
+    for _ in range(400):   # the video bank schedules weeks ahead
         cand = dt.datetime(day.year, day.month, day.day, hour, 0, tzinfo=NY)
         if on_cycle(day, anchor) and cand > after and day not in taken:
             return cand
         day += dt.timedelta(days=1)
-    raise RuntimeError('no free slot in 60 days')
+    raise RuntimeError('no free slot in 400 days')
 
 
 def short_times(publish_at, n, now):
