@@ -429,6 +429,9 @@ def sample_reference_scenes():
     return scenes_ref, sfx_ref
 
 
+ENGINE_ONLY = {'hud', 'fact_card', 'caption_chunks', 'draw_caption'}
+
+
 def engine_api_reference():
     """Exact signatures of every public helper in engine.py, scenekit.py (and quitkit.py), read with ast.
 
@@ -442,6 +445,8 @@ def engine_api_reference():
         tree = ast.parse(open(path).read())
         out.append('# %s' % name)
         for node in tree.body:
+            if isinstance(node, ast.FunctionDef) and node.name in ENGINE_ONLY:
+                continue   # render.py draws captions, the HUD and fact cards itself
             if isinstance(node, ast.FunctionDef) and not node.name.startswith('_'):
                 doc = (ast.get_docstring(node) or '').strip().splitlines()
                 out.append('%s(%s)%s' % (node.name, ast.unparse(node.args), ('  # ' + doc[0][:90]) if doc else ''))
@@ -517,6 +522,9 @@ from scenekit import *
             ...
         return draw
   Copy how the reference file splits a scene into timed shots and which helpers it calls (with the same arguments).
+- Never draw captions, the HUD or fact cards, and never call hud, fact_card, caption_chunks or draw_caption:
+  render.py adds them on top of your drawing. Spoken words are not available inside scenes.py; put the scene's
+  text straight into your code as string literals.
 - Every scene: 2-4 animated shots with a visual change every 15-20 seconds. Keep the captions zone (bottom center, y > 900)
   and the HUD zone (top-left, x < 640 and y < 130) clear. Never crash for any t >= 0. Plain ASCII only in the code.
 - Draw each scene's "beat" when it has one: "decision" = the two choices as big cards with a 10-to-0 countdown ring;
