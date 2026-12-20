@@ -37,6 +37,7 @@ check(len(a) == 1 and a[0]['codec_name'] == 'aac', 'one AAC audio track')
 check(abs(dur - T['total']) < 1.5, 'duration %.1fs matches timeline %.1fs' % (dur, T['total']))
 check(240 <= dur <= 900, 'duration between 4 and 15 minutes (%.1f min)' % (dur / 60))
 check(size_mb < 240, 'file size %.1f MB is under the 240 MB Make limit' % size_mb)
+check(size_mb < 99, 'file size %.1f MB is under GitHub\'s 100 MB file limit (media branch push)' % size_mb)
 
 # loudness
 r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', final, '-af', 'ebur128=peak=true', '-f', 'null', '-'],
@@ -85,6 +86,7 @@ if os.path.exists(sj):
         sd = float(sp['format']['duration'])
         check(sv and sv[0]['width'] == 1080 and sv[0]['height'] == 1920 and 15 <= sd <= 60,
               '%s is vertical 1080x1920, %.1fs (15-60 s)' % (sh['file'], sd))
+        check(os.path.getsize(f) < 99e6, '%s is under GitHub\'s 100 MB file limit' % sh['file'])
 else:
     check(False, 'build/shorts.json exists (run engine/shorts.py)')
 
