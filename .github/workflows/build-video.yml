@@ -50,7 +50,9 @@ jobs:
         run: |
           STATUS=$(python3 engine/build_episode.py --check-only)
           echo "$STATUS"
-          if [[ "$STATUS" == "BUILD" ]] || [[ "${{ github.event.inputs.force }}" == "true" ]]; then
+          BANKED=$(python3 -c "import json,os; print(len(json.load(open('bank.json'))) if os.path.exists('bank.json') else 0)")
+          echo "Banked episodes: $BANKED"
+          if [[ "$STATUS" == "BUILD" ]] || [[ "${{ github.event.inputs.force }}" == "true" ]] || [[ "$BANKED" != "0" ]]; then
             echo "should_build=true" >> "$GITHUB_OUTPUT"
           else
             echo "should_build=false" >> "$GITHUB_OUTPUT"

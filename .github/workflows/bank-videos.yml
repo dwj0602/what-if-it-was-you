@@ -5,6 +5,8 @@ name: Bank What If It Was You Videos (build ahead, Gemini)
 # build-video.yml run publishes the oldest banked episode in the channel's normal every-other-day slot,
 # so Make, YouTube and the posting schedule work exactly as before.
 on:
+  schedule:
+    - cron: '47 5 * * *'   # nightly top-up toward 30 videos ahead
   workflow_dispatch:
     inputs:
       count:
@@ -39,7 +41,15 @@ jobs:
       - name: Step 0 - Check QUEUED status
         id: queue
         run: |
-          echo "should_build=true" >> "$GITHUB_OUTPUT"   # bank runs always build
+          AHEAD=$(python3 -c "import sys; sys.path.insert(0, 'engine'); import bank; print(len(bank.load()) + bank.scheduled_ahead())")
+          echo "Videos ahead (bank + scheduled): $AHEAD"
+          if (( AHEAD >= 30 )); then
+            echo "Already 30 ahead; nothing to build." ; echo "should_build=false" >> "$GITHUB_OUTPUT"
+          elif [[ "${{ github.event_name }}" == "schedule" && "$HAS_MUSIC_TOKEN" != "true" && -f channel.json ]]; then
+            echo "::notice::No CHANNEL_MUSIC_TOKEN yet, so the nightly bank build is skipped."; echo "should_build=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_build=true" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Set up Python
         if: steps.queue.outputs.should_build == 'true'
@@ -92,11 +102,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           COUNT="${{ github.event.inputs.count }}"
-          [[ "$COUNT" =~ ^[0-9]+$ ]] || COUNT=1
+          [[ "$COUNT" =~ ^[0-9]+$ ]] || COUNT=4   # nightly run: a few per night keeps the shared free Gemini quota in reach
           OK=0; FAILS=0; START=$(date +%s)
           for i in $(seq 1 "$COUNT"); do
             # leave room for the last build: stop starting new ones after 5 h
             if (( $(date +%s) - START > 18000 )); then echo "Time budget used; stopping."; break; fi
+            AHEAD=$(python3 -c "import sys; sys.path.insert(0, 'engine'); import bank; print(len(bank.load()) + bank.scheduled_ahead())")
+            if (( AHEAD >= 30 )); then echo "30 videos ahead; target reached."; break; fi
             echo "::group::Bank build $i of $COUNT"
             if python3 engine/build_episode.py --bank --jobs 4; then OK=$((OK+1)); FAILS=0; else FAILS=$((FAILS+1)); fi
             echo "::endgroup::"

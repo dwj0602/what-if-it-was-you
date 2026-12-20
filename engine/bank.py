@@ -216,6 +216,46 @@ def remove(entry, extra_paths=()):
     _commit_and_push(['bank.json'] + list(extra_paths), 'Bank: episode %d published, removed from bank' % int(entry['episode']))
 
 
+TARGET = 30   # Daniel: get 30 videos ahead per channel (bank + scheduled on YouTube)
+
+
+def scheduled_ahead(now=None):
+    """Episodes already handed to Make with a publish time still in the future."""
+    import schedule
+    now = now or dt.datetime.now(dt.timezone.utc)
+    p = os.path.join(REPO, 'episodes.json')
+    eps = json.load(open(p)) if os.path.exists(p) else []
+    return sum(1 for e in eps if e.get('publish_at') and schedule.parse_utc(e['publish_at']) > now)
+
+
+def ready_to_post(raw, make_check, min_gap_hours):
+    """(ok, message). A banked episode goes to the media branch as soon as Make has had its chance at the one there,
+    so videos are uploaded and scheduled ahead instead of one per slot. min_gap_hours keeps an unverified YouTube
+    channel under its daily upload limit and gives Make two daily tries at each video before it is replaced."""
+    import schedule
+    now = dt.datetime.now(dt.timezone.utc)
+    ahead = scheduled_ahead(now)
+    if ahead >= TARGET:
+        return False, 'BANK WAIT: %d videos are already scheduled ahead (target %d).' % (ahead, TARGET)
+    try:
+        req = urllib.request.Request(raw + '/episode.json?nocache=%d' % time.time(), headers={'Cache-Control': 'no-cache'})
+        live = json.loads(urllib.request.urlopen(req, timeout=30).read())
+    except Exception as e:  # noqa: BLE001  (no media branch yet)
+        print('media branch: %s' % e, flush=True)
+        live = None
+    if live and live.get('created_at'):
+        pushed = schedule.parse_utc(live['created_at'])
+        seen = schedule.next_check(pushed, make_check)
+        if seen > now:
+            return False, ('BANK WAIT: episode %s on the media branch has not reached Make yet (Make checks %s).'
+                           % (live.get('episode'), seen.strftime('%a %b %d %I:%M %p ET')))
+        hours = (now - pushed).total_seconds() / 3600
+        if hours < min_gap_hours:
+            return False, ('BANK WAIT: the last video went to Make %.0f h ago; this channel sends one at most every %d h.'
+                           % (hours, min_gap_hours))
+    return True, 'BANK READY: %d scheduled ahead, %d in the bank.' % (ahead, len(load()))
+
+
 if __name__ == '__main__':
     for e in load():
         print('%3d  %-40s %6.1f MB  banked %s' % (e['episode'], e['title'][:40], e.get('size_mb', 0), e['created_at']))

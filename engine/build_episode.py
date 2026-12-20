@@ -693,8 +693,13 @@ def run_vision_qa(label, prompt, image_paths):
     return {'label': label, 'pass': passed, 'issues': blockers, 'minor': minor, 'summary': res.get('summary', ''),
             'images': [os.path.basename(p) for p in valid]}
 
-def publish_from_bank(dry_run=False):
-    """Publish the oldest banked episode instead of building a new one (same slot, same Make hand-off)."""
+def publish_from_bank(dry_run=False, force=False):
+    """Send the oldest banked episode to Make as soon as Make has uploaded the previous one; it takes the next free slot."""
+    ok, why = bank.ready_to_post(CHANNEL['raw'], CHANNEL['make_check'], int(CHANNEL.get('bank_min_gap_hours', 44)))
+    print(why, flush=True)
+    if not ok and not dry_run and not force:
+        print('Nothing posted this run; %d banked episode(s) wait for the next run.' % len(bank.load()), flush=True)
+        return
     entry = bank.oldest()
     print('Publishing banked episode %d "%s" instead of building a new one.' % (entry['episode'], entry['title']), flush=True)
     ep_dir = bank.withdraw(entry)
@@ -703,7 +708,7 @@ def publish_from_bank(dry_run=False):
         sys.stdout.write(r.stdout)
         sys.stderr.write(r.stderr)
         both = r.stdout + r.stderr
-        if 'Dry run: nothing pushed.' not in both and 'Make has not checked since' not in both:
+        if 'Dry run: nothing pushed.' not in both and 'Make has not checked since' not in both and 'on the media branch' not in both:
             raise SystemExit('Dry run of banked episode %d failed (rc=%d).' % (entry['episode'], r.returncode))
         print('DRY RUN COMPLETE: banked episode %d "%s" unpacked and passed publish checks (nothing pushed, still banked).'
               % (entry['episode'], entry['title']), flush=True)
@@ -728,12 +733,13 @@ def main():
     print(msg, flush=True)
     if args.check_only:
         sys.exit(0)
+    if not args.bank and not args.slug and bank.load():
+        # banked videos go out one per Make check (bank.ready_to_post), so the channel gets scheduled ahead
+        publish_from_bank(dry_run=args.dry_run, force=args.force)
+        return
     if status != 'BUILD' and not args.force and not args.bank:
         print('Nothing to do.', flush=True)
         sys.exit(0)
-    if (status == 'BUILD' or args.force) and not args.bank and bank.load():
-        publish_from_bank(dry_run=args.dry_run)   # a dry run checks the oldest banked episode without posting it
-        return
 
     # Step 1: Pick topic & next episode number
     topics_path = os.path.join(REPO, 'topics.json')
