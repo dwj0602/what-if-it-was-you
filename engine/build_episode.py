@@ -429,6 +429,28 @@ def sample_reference_scenes():
     return scenes_ref, sfx_ref
 
 
+def engine_api_reference():
+    """Exact signatures of every public helper in engine.py, scenekit.py (and quitkit.py), read with ast.
+
+    Gemini kept calling helpers with arguments they do not take (pill(color=...)); this list stops the guessing."""
+    import ast
+    out = []
+    for name in ('engine.py', 'scenekit.py') + (('quitkit.py',) if IS_QUIT else ()):
+        path = os.path.join(ENGINE, name)
+        if not os.path.exists(path):
+            continue
+        tree = ast.parse(open(path).read())
+        out.append('# %s' % name)
+        for node in tree.body:
+            if isinstance(node, ast.FunctionDef) and not node.name.startswith('_'):
+                doc = (ast.get_docstring(node) or '').strip().splitlines()
+                out.append('%s(%s)%s' % (node.name, ast.unparse(node.args), ('  # ' + doc[0][:90]) if doc else ''))
+            elif isinstance(node, ast.Assign) and len(node.targets) == 1 and isinstance(node.targets[0], ast.Name):
+                n = node.targets[0].id
+                if n.isupper() and len(ast.unparse(node.value)) < 40:
+                    out.append('%s = %s' % (n, ast.unparse(node.value)))
+    return '\n'.join(out)
+
 def _code_block(text, name):
     """Pull the fenced code block whose first line is the marker '# FILE: <name>' (or the n-th python block)."""
     blocks = re.findall(r"```(?:python|py)?\s*\n(.*?)```", text, re.S)
@@ -489,6 +511,10 @@ from scenekit import *
 - sfx.py defines def cues(m): and calls m.put(effect, time) with effects m.whoosh(), m.boom(), m.ding(), m.beep(),
   m.rumble(d), m.clunk(), m.splash(), m.buzz(), m.popfx(), m.crackle(d) and times from m.L(scene_id, line_index).
   Use 15-22 cues. It returns nothing.
+
+ONLY these engine helpers exist. Call them with exactly these parameters (no other keyword arguments);
+anything else you need, define yourself in scenes.py:
+{engine_api_reference()}
 
 Scenes to implement:
 {json.dumps(scene_summary, indent=1)}
