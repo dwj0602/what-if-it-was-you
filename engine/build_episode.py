@@ -667,7 +667,14 @@ def main():
     pub_cmd = [sys.executable, 'engine/publish.py', ep_dir]
     if args.dry_run:
         pub_cmd.append('--dry-run')
-        run(pub_cmd)
+        # publish.py ends a dry run with sys.exit('Dry run: nothing pushed.'), which exits with code 1,
+        # so check its message instead of the exit code.
+        print('+', ' '.join(pub_cmd), flush=True)
+        r = subprocess.run(pub_cmd, cwd=REPO, capture_output=True, text=True)
+        sys.stdout.write(r.stdout)
+        sys.stderr.write(r.stderr)
+        if 'Dry run: nothing pushed.' not in (r.stdout + r.stderr):
+            raise SystemExit('Dry-run publish failed (rc=%d).' % r.returncode)
         print('DRY RUN COMPLETE: %s Episode %d "%s" passed all QA & validation (nothing pushed).' % (CHANNEL['channel'], next_ep, meta['title']), flush=True)
         return
 
