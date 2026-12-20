@@ -216,8 +216,8 @@ def door_errors(script):
         lines = d.get('lines')
         if not isinstance(lines, list) or not 5 <= len(lines) <= 10 or not all(isinstance(x, list) and x and isinstance(x[0], str) for x in lines):
             errs.append('doors.%s.lines must be 5-10 lines like [["Spoken line."], ...]' % k)
-        if len(str(d['title'])) > 70:
-            errs.append('doors.%s.title must be under 60 chars' % k)
+        if len(str(d['title'])) > 70:   # trim at a word instead of throwing a good script away
+            d['title'] = str(d['title'])[:68].rsplit(' ', 1)[0].rstrip(',.:;-')
     ch = (script.get('scenes') or [])[1:-1]
     if ch and ch[-1].get('beat') != 'door':
         said = ' '.join(str(x[0]) for x in ch[-1].get('lines', []) if isinstance(x, list) and x).lower()

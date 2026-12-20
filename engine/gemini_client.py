@@ -48,7 +48,14 @@ def _extract_json(text):
                     return json.loads(raw[i:j + 1])
                 except json.JSONDecodeError:
                     pass
-        raise GeminiError('Gemini did not return valid JSON (first 300 chars): %r' % raw[:300])
+        # Repairs for the slips Gemini makes in long answers: raw newlines/tabs inside strings, trailing commas,
+        # and \' escapes. Then report where it still breaks, so a failed run says why.
+        fixed = re.sub(r',(\s*[}\]])', r'\1', raw.replace("\\'", "'"))
+        try:
+            return json.loads(fixed, strict=False)
+        except json.JSONDecodeError as e:
+            where = ' at char %d of %d: ...%r...' % (e.pos, len(fixed), fixed[max(0, e.pos - 80):e.pos + 40])
+            raise GeminiError('Gemini did not return valid JSON (%s%s); starts %r' % (e.msg, where, raw[:120]))
 
 
 def _post_generate(model, payload, timeout=90, retries=3):
