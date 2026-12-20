@@ -694,7 +694,14 @@ def main():
         qa_results = []
 
         # Visual QA Gate #1A: Drawing example still
-        still_imgs = sorted(glob.glob(os.path.join(build_dir, 'stills', '*.jpg')))
+        # Mid-scene stills from the first two chapters (the intro's first second is often an empty background).
+        ch_first = [sc['id'] for sc in script['scenes'][1:3]]
+        still_imgs = []
+        for sid in ch_first:
+            shots = sorted(glob.glob(os.path.join(build_dir, 'stills', '%s_*.jpg' % sid)))
+            if shots:
+                still_imgs.append(shots[len(shots) // 2])
+        still_imgs = still_imgs or sorted(glob.glob(os.path.join(build_dir, 'stills', '*.jpg')))
         qa_results.append(run_vision_qa(
             'drawing_example',
             f'Inspect this clean drawing example frame for {CHANNEL["channel"]}: "{meta["title"]}". '
