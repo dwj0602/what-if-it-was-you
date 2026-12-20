@@ -522,6 +522,8 @@ from scenekit import *
             ...
         return draw
   Copy how the reference file splits a scene into timed shots and which helpers it calls (with the same arguments).
+- Draw things that belong to THIS topic. Space helpers (draw_earth, draw_moon, rocket_*, person(suit=True or
+  helmet=True)) are from an older astronaut episode: use them only if this topic is about space.
 - Never draw captions, the HUD or fact cards, and never call hud, fact_card, caption_chunks or draw_caption:
   render.py adds them on top of your drawing. Spoken words are not available inside scenes.py; put the scene's
   text straight into your code as string literals.
@@ -642,7 +644,8 @@ QA_RULES = (
     'caption wording or spacing. Next-episode teasers in the outro are intended. '
     'A BLOCKER is only: a black, blank or corrupt frame; drawn text that is garbled, misspelled, cut off by the frame '
     'edge, or covering the caption zone or the HUD; a broken or missing drawing where a scene should show one; anything '
-    'graphic, a brand name, or a break of the channel content rules. Everything else is MINOR (style, taste, clutter).\n'
+    'graphic, a brand name, or a break of the channel content rules; imagery that clearly belongs to a different topic '
+    '(for example an astronaut in a video about avalanches). Everything else is MINOR (style, taste, clutter).\n'
     'Return JSON: {"blockers": ["..."], "minor": ["..."], "summary": "one sentence"}'
 )
 
