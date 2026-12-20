@@ -664,6 +664,8 @@ def main():
         qa_results.append(run_vision_qa(
             'contact_sheets_%d' % (idx // 3 + 1),
             f'Inspect these contact sheets (3 frames per scene) for {CHANNEL["channel"]}: "{meta["title"]}". '
+            f'The outro naming the next episode ("Next time: {script.get("next_topic", "")}") is expected, not an error. '
+            'Judge visual defects and content-rule breaks only; the script wording was already checked. '
             'Check every scene for: clear readable captions (bottom center), HUD top-left clear of drawn text, '
             'no broken drawings/black frames/overlapping text, and compliance with channel visual rules'
             + (' (nothing graphic, no brands, no body-shape visuals).' if IS_QUIT else '.'),
