@@ -56,7 +56,7 @@ def _post_generate(model, payload, timeout=90, retries=3):
     url = '%s/%s:generateContent?key=%s' % (API_BASE, model, key)
     body = json.dumps(payload).encode('utf-8')
     last_err = None
-    for attempt in range(retries):
+    for attempt in range(max(retries, 4)):
         req = urllib.request.Request(
             url,
             data=body,
@@ -77,12 +77,21 @@ def _post_generate(model, payload, timeout=90, retries=3):
         except urllib.error.HTTPError as e:
             err_body = ''
             try:
-                err_body = e.read().decode('utf-8', 'ignore')[:300]
+                err_body = e.read().decode('utf-8', 'ignore')[:3000]
             except Exception:  # noqa: BLE001
                 pass
             # Never include the URL (which has the query-param key) in error messages
-            last_err = GeminiError('HTTP %d from %s: %s' % (e.code, model, err_body))
-            if e.code in (429, 500, 502, 503, 504) and attempt + 1 < retries:
+            last_err = GeminiError('HTTP %d from %s: %s' % (e.code, model, err_body[:300]))
+            if e.code == 429 and 'PerDay' in err_body:
+                raise last_err from None   # daily free quota is spent: waiting will not help, use the fallback model
+            if e.code == 429 and attempt + 1 < max(retries, 4):
+                # Free-tier per-minute quota: wait out the window Google asks for (or ~35 s) instead of 2-4 s.
+                m = re.search(r'"retryDelay":\s*"(\d+)', err_body)
+                wait = min(90, int(m.group(1)) + 3) if m else 35
+                print('[gemini] %s rate-limited; waiting %d s' % (model, wait), flush=True)
+                time.sleep(wait)
+                continue
+            if e.code in (500, 502, 503, 504) and attempt + 1 < retries:
                 time.sleep(2 ** (attempt + 1))
                 continue
             raise last_err from None
@@ -126,6 +135,23 @@ def generate_json(prompt, system=None, temperature=0.7, max_output_tokens=8192, 
             print('[gemini] %s failed (%s); trying fallback if available' % (m, e), flush=True)
     raise last_err
 
+
+def generate_text(prompt, system=None, temperature=0.4, max_output_tokens=32768, model=None, timeout=240):
+    """Call Gemini and return its raw text (for code, which breaks easily when escaped inside JSON)."""
+    payload = {
+        'contents': [{'role': 'user', 'parts': [{'text': prompt}]}],
+        'generationConfig': {'temperature': temperature, 'maxOutputTokens': max_output_tokens},
+    }
+    if system:
+        payload['systemInstruction'] = {'parts': [{'text': system}]}
+    last_err = None
+    for m in _models_to_try(model):
+        try:
+            return _post_generate(m, payload, timeout=timeout)
+        except GeminiError as e:
+            last_err = e
+            print('[gemini] %s failed (%s); trying fallback if available' % (m, e), flush=True)
+    raise last_err
 
 INSPECT_MAX_PX = 1024    # longest side of the copy sent to Gemini Vision
 INSPECT_JPEG_QUALITY = 75
