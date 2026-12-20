@@ -453,10 +453,14 @@ def engine_api_reference():
 
 def _code_block(text, name):
     """Pull the fenced code block whose first line is the marker '# FILE: <name>' (or the n-th python block)."""
-    blocks = re.findall(r"```(?:python|py)?\s*\n(.*?)```", text, re.S)
+    blocks = re.findall(r"```(?:python|py)?\s*\n(.*?)(?:```|\Z)", text, re.S)   # \Z: tolerate a missing closing fence
     for b in blocks:
         if b.lstrip().startswith('# FILE: %s' % name):
             return b
+    marker = '# FILE: %s' % name
+    if marker in text:   # no fences at all: take everything from the marker to the next marker
+        rest = text.split(marker, 1)[1]
+        return marker + rest.split('# FILE: ', 1)[0].split('```', 1)[0]
     idx = {'scenes.py': 0, 'sfx.py': 1}[name]
     return blocks[idx] if len(blocks) > idx else ''
 
@@ -467,7 +471,7 @@ SCENE_ATTEMPTS = 5
 def generate_scenes_and_sfx(ep_dir, script, timeline, qa_feedback=''):
     """Ask Gemini to write scenes.py and sfx.py as plain code, then compile + smoke-render one still of EVERY scene.
 
-    Retries with the exact error. Uses GEMINI_CODE_MODEL (default gemini-flash-latest, falling back to flash-lite)."""
+    Retries with the exact error. Uses GEMINI_CODE_MODEL if set, else GEMINI_MODEL, falling back to flash-lite-latest."""
     scenes_ref, sfx_ref = sample_reference_scenes()
     kit_import = 'from quitkit import *\n' if IS_QUIT else ''
     scene_summary = [
@@ -478,7 +482,9 @@ def generate_scenes_and_sfx(ep_dir, script, timeline, qa_feedback=''):
         for s, ts in zip(script['scenes'], timeline['scenes'])
     ]
     ids = [s['id'] for s in script['scenes']]
-    code_model = os.environ.get('GEMINI_CODE_MODEL') or 'gemini-flash-latest'
+    # Default: the same free flash-lite model (it wrote working scenes in the Dec 20 dry runs once given the real
+    # engine contract); gemini-flash-latest's free quota ran out after a few calls. Override with GEMINI_CODE_MODEL.
+    code_model = os.environ.get('GEMINI_CODE_MODEL') or None
 
     system = (
         'You are a senior Python + skia-python motion-graphics engineer working inside an existing video engine. '
