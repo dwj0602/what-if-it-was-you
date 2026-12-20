@@ -18,7 +18,6 @@ import re
 import subprocess
 import sys
 
-from PIL import Image, ImageDraw
 
 ENGINE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(ENGINE)
@@ -97,6 +96,47 @@ def channel_rules_text():
     )
 
 
+
+def engagement_rules_text():
+    """High-retention formats Daniel approved on Dec 20, 2026 (on top of the channel's content rules)."""
+    common = (
+        'ENGAGEMENT RULES (Dec 20, 2026):\n'
+        '- Every chapter listed in "shorts" ends on an open loop: its last line is a cliffhanger the viewer can only close by '
+        'watching the full video (for example "What happens next is in the full video."), never a closed summary.\n'
+        '- BRAIN TRICK, ONLY WHEN RELEVANT: if it fits this topic naturally, add ONE short "try it right now" brain trick or '
+        'psychology experiment (a quick illusion, memory or attention test, or a "your brain is lying to you right now" moment) '
+        'that the viewer does in real time, with a short pause line ("Try it. Three seconds.") and then the reveal of why it works. '
+        'It must be a real, well-documented effect named in meta.sources, safe to try anywhere, and make no medical claims. '
+        'Mark that chapter with "beat": "brain_trick". Skip it entirely when it would feel forced; never more than one per video.\n'
+    )
+    if IS_QUIT:
+        return common + (
+            '- LEVEL UNLOCKED LADDER: frame every day or milestone as a visible level the viewer unlocks ("DAY 3 UNLOCKED"). '
+            'Put the milestone in each chapter\'s "tag", escalate so the biggest change comes last, and tease that final level '
+            'in the intro. Mark each chapter "beat": "level_unlocked". All health rules above still apply.\n'
+        )
+    if IS_INSIDE_OUT:
+        return common + (
+            '- CURIOSITY GAP / X-RAY REVEAL: open each chapter with a question most viewers cannot answer about the machine, '
+            'hold it for a line or two, then reveal the hidden mechanism with an X-ray cutaway ("wait, THAT\'s how it works?"). '
+            'Mark these chapters "beat": "xray_reveal". Favour the most extreme, surprising mechanisms in the machine.\n'
+        )
+    return common + (
+        '- DECISION GAMES: in 2 or 3 chapters, put the viewer in the driver\'s seat with a real choice and a visible countdown '
+        '("You have 10 seconds. Door A or Door B?"), then reveal what actually happens and why, with the real fact behind it. '
+        'Ask viewers to comment their choice once in the video. Mark those chapters "beat": "decision" and put the two options '
+        'in "choices": ["A: ...", "B: ..."]. No gore, and never a choice that rewards something dangerous.\n'
+    )
+
+def topic_lean_text():
+    if IS_QUIT:
+        return 'Favour habits with a clear day-by-day ladder of changes the viewer can feel. '
+    if IS_INSIDE_OUT:
+        return ('Favour extreme or secretive machines and everyday mechanisms with a "wait, THAT\'s how it works?" reveal '
+                '(nuclear subs, stealth jets, bank vaults, casino tricks, lock mechanisms). ')
+    return 'Favour scenarios with real survival decisions the viewer can make ("would you survive", "door A or door B"). '
+
+
 def replenish_topics_if_needed(topics_path):
     """If fewer than 5 todo topics remain, ask Gemini to append 10 fresh channel-fit topics."""
     topics = json.load(open(topics_path))
@@ -108,6 +148,7 @@ def replenish_topics_if_needed(topics_path):
     prompt = (
         f'{channel_rules_text()}\n'
         f'Generate 10 new, high-search-interest YouTube video topics for {CHANNEL["channel"]}. '
+        f'{topic_lean_text()}'
         f'Do NOT reuse any of these slugs: {json.dumps(existing_slugs)}.\n'
         'Return JSON: {"topics": [{"slug": "kebab-case", "topic": "Short Topic Name", "angle": "compelling arc", "status": "todo"}]}'
     )
@@ -267,7 +308,7 @@ Angle: {topic_obj.get('angle', topic_obj['topic'])}
 Next episode to tease in outro: "{next_name}"
 
 {channel_rules_text()}
-
+{engagement_rules_text()}
 HOOK & PACING RULES (strict):
 - First 5-10 seconds (intro lines 1-2): open IMMEDIATELY on the stakes/hook with a concrete number or vivid moment - NO slow intro, preview the biggest payoff.
 - Pacing: structure each chapter with 7-10 crisp spoken lines (~35-55 seconds per chapter) so total video runtime is 5-8 minutes (~750-1150 words total).
@@ -355,7 +396,8 @@ def generate_scenes_and_sfx(ep_dir, script, timeline):
     scene_summary = [
         {'id': s['id'], 'level': s.get('level'), 'tag': s.get('tag'), 'name': s.get('name'),
          'fact': s.get('fact', ''), 'dur': round(ts['end'] - ts['start'], 1),
-         'n_lines': len(s['lines']), 'first_line': s['lines'][0][0]}
+         'n_lines': len(s['lines']), 'first_line': s['lines'][0][0],
+         'beat': s.get('beat', ''), 'choices': s.get('choices', [])}
         for s, ts in zip(script['scenes'], timeline['scenes'])
     ]
     first_ch_id = script['scenes'][1]['id']
@@ -365,6 +407,9 @@ def generate_scenes_and_sfx(ep_dir, script, timeline):
         'Write clean, bug-free, self-contained scenes.py and sfx.py for our 1920x1080 30fps Skia video engine. '
         'Every scene MUST have 2-4 animated shots with visual changes every 15-20 seconds, keep captions zone (y > 900 center) '
         'and HUD zone (top-left x < 640, y < 130) completely clear, and never crash on any timestamp t >= 0. '
+        'Draw each scene\'s "beat" when it has one: "decision" = the two choices as big cards with a 10-to-0 countdown ring; '
+        '"level_unlocked" = a bold LEVEL UNLOCKED / DAY badge pop with a progress bar; "xray_reveal" = an X-ray sweep that '
+        'uncovers the hidden mechanism; "brain_trick" = the illusion or test itself, full frame, with a short on-screen timer. '
         'Return strictly valid JSON: {"scenes_py": "...", "sfx_py": "..."}.'
     )
     base_prompt = f"""Write scenes.py and sfx.py for Episode {script['episode']}: "{script['title']}".
@@ -420,6 +465,9 @@ Return JSON: {{"scenes_py": "<full python file>", "sfx_py": "<full python file>"
 
 
 def make_contact_sheet(image_paths, out_path, cols=4, thumb_w=420):
+    # Imported here, not at the top, so Step 0 (--check-only) runs before setup.sh installs Pillow.
+    from PIL import Image, ImageDraw
+
     imgs = []
     for p in image_paths:
         if not os.path.exists(p):
@@ -444,6 +492,10 @@ def make_contact_sheet(image_paths, out_path, cols=4, thumb_w=420):
     return out_path
 
 
+# Downscaled inspection copies (1024px JPEG q75) land here; the workflow uploads them as an artifact.
+QA_DIR = None
+
+
 def run_vision_qa(label, prompt, image_paths):
     valid = [p for p in image_paths if p and os.path.exists(p)]
     if not valid:
@@ -453,6 +505,7 @@ def run_vision_qa(label, prompt, image_paths):
         prompt + '\nReturn JSON: {"pass": true/false, "issues": ["..."], "summary": "one sentence"}',
         valid,
         temperature=0.1,
+        save_dir=QA_DIR,
     )
     passed = bool(res.get('pass'))
     issues = res.get('issues') or []
@@ -489,6 +542,8 @@ def main():
     next_ep = (max(e['episode'] for e in ep_log) + 1) if ep_log else 1
     ep_dir = os.path.join(REPO, 'episodes', 'ep%02d-%s' % (next_ep, topic_obj['slug']))
     build_dir = os.path.join(ep_dir, 'build')
+    global QA_DIR
+    QA_DIR = os.path.join(build_dir, 'qa')
     os.makedirs(build_dir, exist_ok=True)
     print('Building %s Episode %d (%s) -> %s' % (CHANNEL['channel'], next_ep, topic_obj['slug'], ep_dir), flush=True)
 
