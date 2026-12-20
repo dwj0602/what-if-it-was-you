@@ -331,6 +331,9 @@ as its own Short (build/short_door_a.mp4, short_door_b.mp4) in a mini episode un
 them first and schedules them at the same minute as the long video, plus 3 chapter Shorts (6 uploads, as before).
 The long video's description names both endings and links the channel's Shorts tab. End screens, a pinned comment
 and the Shorts' "related video" link are not in YouTube's upload API, so those stay manual in Studio.
+Make (What If upload, Dec 20): after Door B uploads, modules 21-23 store both door Short ids and rewrite the long
+video's description from episode.json "description_doors" (DOOR_A_ID / DOOR_B_ID swapped for the ids), so each
+door links straight to its Short. If that step fails, the first description (Shorts tab link) stays.
 
 ### Brain tricks and psychology experiments, only when relevant
 When it fits the topic naturally, add ONE short "try it right now" moment the viewer does in real time: a quick illusion,

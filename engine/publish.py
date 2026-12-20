@@ -97,6 +97,14 @@ desc += '\n\nNarrated with a computer-generated voice.'
 desc = desc.replace('<', '').replace('>', '')
 if len(desc) > 4900:
     desc = desc[:4900].rsplit('\n', 1)[0]
+# Make's What If upload swaps DOOR_A_ID / DOOR_B_ID for the door Shorts' video ids once both are uploaded and
+# rewrites the long video's description with this version, so each door links straight to its ending.
+desc_doors = ''
+if S.get('doors'):
+    lines = desc.split('\n')
+    for k in ('A', 'B'):
+        lines = [ln + ' https://youtube.com/shorts/DOOR_%s_ID' % k if ln.startswith('Door %s (' % k) else ln for ln in lines]
+    desc_doors = '\n'.join(lines).replace('PICK A DOOR. Both endings are Shorts on the channel: ' + SHORTS_TAB, 'PICK A DOOR. Both endings are Shorts:')
 title = M['title'].replace('<', '').replace('>', '')[:100]
 
 # Shorts: spread evenly over the two days until this channel's next video, 8 AM-9 PM New York (engine/schedule.py)
@@ -124,6 +132,7 @@ info = {
     'slug': S['slug'],
     'title': title,
     'description': desc,
+    'description_doors': desc_doors,
     'tags': M.get('tags', [])[:30],
     'publish_at': publish_utc,
     'publish_at_local': publish_at.strftime('%a %b %d %Y %I:%M %p ET'),
