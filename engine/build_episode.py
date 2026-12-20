@@ -630,6 +630,10 @@ def run_vision_qa(label, prompt, image_paths):
         temperature=0.1,
         save_dir=QA_DIR,
     )
+    if isinstance(res, list):   # Gemini sometimes wraps the object in a list
+        res = next((x for x in res if isinstance(x, dict)), {})
+    if not isinstance(res, dict):
+        res = {}
     passed = bool(res.get('pass'))
     issues = res.get('issues') or []
     print('[QA] %s -> %s | %s' % (label, 'PASS' if passed else 'FAIL', res.get('summary', '')), flush=True)
@@ -678,9 +682,10 @@ def main():
     timeline = json.load(open(os.path.join(build_dir, 'timeline.json')))
 
     # Step 4: Generate scenes.py & sfx.py, then pre-render visual QA. A failed check goes back to Gemini once
-    # with the exact issues (like the RUNBOOK's two rounds of looking), before the build gives up.
+    # with the exact issues, up to 3 rounds (the RUNBOOK asks for at least two rounds of looking), before giving up.
     qa_feedback = ''
-    for qa_round in (1, 2):
+    QA_ROUNDS = 3
+    for qa_round in range(1, QA_ROUNDS + 1):
         for d in ('stills', 'sheets'):
             for f in glob.glob(os.path.join(build_dir, d, '*.jpg')):
                 os.remove(f)
@@ -718,7 +723,8 @@ def main():
         if all(r['pass'] for r in qa_results):
             break
         qa_feedback = '\n'.join('- %s: %s' % (r['label'], i) for r in qa_results if not r['pass'] for i in (r['issues'] or [r['summary']]))
-        print('Pre-render QA round %d failed; regenerating scenes with the issues.' % qa_round, flush=True)
+        if qa_round < QA_ROUNDS:
+            print('Pre-render QA round %d failed; regenerating scenes with the issues.' % qa_round, flush=True)
 
     if not all(r['pass'] for r in qa_results):
         report_path = os.path.join(build_dir, 'qa_report.json')
