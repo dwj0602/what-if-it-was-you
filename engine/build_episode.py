@@ -139,7 +139,7 @@ DOOR_RULES = (
     'Write both endings in top-level "doors": {"A": {...}, "B": {...}}, each with "label" (the choice, under 28 chars), '
     '"title" (the ending Short title, under 60 chars, a curiosity hook, no "Door A" in it) and "lines" (6-9 spoken lines, '
     '30-45 seconds, same format as chapter lines) that open by naming the choice ("You picked Door A: ..."), play the '
-    'outcome out with real consequences, and end on a twist plus "Watch the full video on the channel." Both endings '
+    'outcome out with real consequences, and end on a twist. Both endings '
     'must be satisfying and different; neither is a cheap fake-out.\n'
 )
 
@@ -671,12 +671,17 @@ def build_door_shorts(ep_dir, script, jobs):
         sid = 'door_' + key.lower()
         sub = os.path.join(build_dir, 'doors', 'ep%02d-%s' % (int(script['episode']), sid))   # ep number: same music
         os.makedirs(os.path.join(sub, 'build'), exist_ok=True)
-        sub_script = {k: script[k] for k in ('episode', 'slug', 'topic', 'title', 'next_topic', 'highlight') if k in script}
-        sub_script.update({
+        sub_script = {k: script[k] for k in ('episode', 'slug', 'topic', 'title', 'next_topic', 'highlight', 'voice', 'speed', 'tts')
+                      if k in script}
+        sub_script.update({   # same shape as reference/standalone-short: open, one chapter, close
             'short_kicker': 'DOOR %s' % key, 'short_card': 'DOOR %s: %s' % (key, d['label']),
-            'shorts': [sid], 'shorts_count': 1,
-            'scenes': [{'id': sid, 'level': 1, 'tag': 'DOOR %s' % key, 'name': d['label'], 'beat': 'door_outcome',
-                        'lines': d['lines']}],
+            'short_cta': 'OTHER DOOR + FULL VIDEO ON THE CHANNEL', 'shorts': [sid], 'shorts_count': 1,
+            'scenes': [
+                {'id': 'open', 'level': 0, 'name': 'Cold open', 'fact': None, 'fact_at': None, 'lines': [['Door %s.' % key]]},
+                {'id': sid, 'level': 1, 'tag': 'DOOR %s' % key, 'name': d['label'], 'beat': 'door_outcome', 'lines': d['lines']},
+                {'id': 'close', 'level': 99, 'name': 'Close', 'fact': None, 'fact_at': None,
+                 'lines': [['The other door and the full video are on the channel.']]},
+            ],
         })
         json.dump(sub_script, open(os.path.join(sub, 'script.json'), 'w'), indent=1, ensure_ascii=False)
         print('Door %s ending Short: "%s"' % (key, d['title']), flush=True)
