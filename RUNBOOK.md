@@ -332,8 +332,9 @@ seconds.") and then why it works. It must be a real, well-documented effect list
 anywhere, and make no medical claims. Skip it when it would feel forced; never more than one per video.
 
 ### Shorts end on an open loop
-The last line of every chapter picked for `"shorts"` is a cliffhanger only the full video closes (it is linked as the
-Related video), never a closed summary.
+The last line of every chapter picked for `"shorts"` teases the next reveal in the story's own words ("But the river was
+about to fight back."), so only the full video (linked as the Related video) closes it. Never a line about the video
+itself ("watch the full video"), because the same lines play in the long video, and never the same line twice.
 
 ## Automated builds (GitHub Actions + Gemini)
 Routine builds can run automatically via `.github/workflows/build-video.yml` and `engine/build_episode.py` using Google Gemini (`GEMINI_API_KEY` secret) for scriptwriting, scene code, and all visual QA checks. See `GEMINI_ACTIONS.md` for maintenance details.

@@ -127,6 +127,23 @@ def generate_json(prompt, system=None, temperature=0.7, max_output_tokens=8192, 
     raise last_err
 
 
+def generate_text(prompt, system=None, temperature=0.4, max_output_tokens=32768, model=None, timeout=240):
+    """Call Gemini and return its raw text (for code, which breaks easily when escaped inside JSON)."""
+    payload = {
+        'contents': [{'role': 'user', 'parts': [{'text': prompt}]}],
+        'generationConfig': {'temperature': temperature, 'maxOutputTokens': max_output_tokens},
+    }
+    if system:
+        payload['systemInstruction'] = {'parts': [{'text': system}]}
+    last_err = None
+    for m in _models_to_try(model):
+        try:
+            return _post_generate(m, payload, timeout=timeout)
+        except GeminiError as e:
+            last_err = e
+            print('[gemini] %s failed (%s); trying fallback if available' % (m, e), flush=True)
+    raise last_err
+
 INSPECT_MAX_PX = 1024    # longest side of the copy sent to Gemini Vision
 INSPECT_JPEG_QUALITY = 75
 
