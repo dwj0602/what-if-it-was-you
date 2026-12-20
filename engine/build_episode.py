@@ -445,6 +445,14 @@ def engine_api_reference():
             if isinstance(node, ast.FunctionDef) and not node.name.startswith('_'):
                 doc = (ast.get_docstring(node) or '').strip().splitlines()
                 out.append('%s(%s)%s' % (node.name, ast.unparse(node.args), ('  # ' + doc[0][:90]) if doc else ''))
+            elif isinstance(node, ast.ClassDef) and not node.name.startswith('_'):
+                # e.g. Ctx, the C passed to every builder: list exactly what it has, so Gemini stops guessing
+                attrs = sorted({t.attr for f in node.body if isinstance(f, ast.FunctionDef) and f.name == '__init__'
+                                for st in ast.walk(f) if isinstance(st, ast.Assign) for t in st.targets
+                                if isinstance(t, ast.Attribute) and isinstance(t.value, ast.Name) and t.value.id == 'self'})
+                meths = ['%s(%s)' % (f.name, ast.unparse(f.args)) for f in node.body
+                         if isinstance(f, ast.FunctionDef) and not f.name.startswith('_')]
+                out.append('class %s: attributes %s; methods %s  (nothing else exists on it)' % (node.name, ', '.join(attrs), ', '.join(meths)))
             elif isinstance(node, ast.Assign) and len(node.targets) == 1 and isinstance(node.targets[0], ast.Name):
                 n = node.targets[0].id
                 if n.isupper() and len(ast.unparse(node.value)) < 40:
@@ -516,7 +524,8 @@ from scenekit import *
   uncovers the hidden mechanism; "brain_trick" = the illusion or test itself, full frame, with a short on-screen timer.
 - sfx.py defines def cues(m): and calls m.put(effect, time) with effects m.whoosh(), m.boom(), m.ding(), m.beep(),
   m.rumble(d), m.clunk(), m.splash(), m.buzz(), m.popfx(), m.crackle(d) and times from m.L(scene_id, line_index).
-  Use 15-22 cues. It returns nothing.
+  Use 15-22 cues, and put a hit (m.boom() or m.ding()) on the line of every reveal: each decision outcome, each
+  LEVEL UNLOCKED, each X-ray reveal and the brain-trick answer. It returns nothing.
 
 ONLY these engine helpers exist. Call them with exactly these parameters (no other keyword arguments);
 anything else you need, define yourself in scenes.py:
@@ -629,6 +638,22 @@ QA_RULES = (
     'Return JSON: {"blockers": ["..."], "minor": ["..."], "summary": "one sentence"}'
 )
 
+
+def short_label(text, max_chars=12):
+    """First 1-2 words of a tag, at most max_chars, upper case (for the thumbnail's corner labels)."""
+    up = str(text).upper()
+    m = re.search(r'\b(DAY|WEEK|MONTH|YEAR|HOUR)S?\s+\d+', up)
+    if m:
+        return m.group(0)[:max_chars]
+    stop = {'THE', 'A', 'AN', 'OF', 'TO', 'AND', 'IN', 'ON', 'FOR', 'WITH', 'YOUR'}
+    words = [w for w in re.sub(r'[^A-Z0-9\- ]+', ' ', up).split() if w not in stop]
+    out = ''
+    for w in words[:2]:
+        cand = (out + ' ' + w).strip()
+        if len(cand) > max_chars:
+            break
+        out = cand
+    return out or (words[0][:max_chars] if words else '')
 
 def run_vision_qa(label, prompt, image_paths):
     """Gemini Vision check. Only blockers fail the build; minor notes are kept in qa_report.json for review.
@@ -759,6 +784,14 @@ def main():
     run([sys.executable, 'engine/render.py', ep_dir, '--jobs', str(args.jobs)])
     run([sys.executable, 'engine/mix.py', ep_dir])
     run([sys.executable, 'engine/assemble.py', ep_dir])
+    # thumb.py writes each half's chapter tag at 84 px; a long tag ran into the other half and read as garbled
+    # text in the Inside Out dry run, so keep the labels to 2 words / 12 characters.
+    tags = {sc['id']: str(sc.get('tag') or '') for sc in script['scenes']}
+    for side in ('left', 'right'):
+        sid = (script.get('thumb') or {}).get(side, [''])[0]
+        if sid in tags and not script['thumb'].get(side + '_label'):
+            script['thumb'][side + '_label'] = short_label(tags[sid])
+    json.dump(script, open(os.path.join(ep_dir, 'script.json'), 'w'), indent=1, ensure_ascii=False)
     run([sys.executable, 'engine/thumb.py', ep_dir])
     run([sys.executable, 'engine/shorts.py', ep_dir])
     run([sys.executable, 'engine/validate.py', ep_dir])
@@ -819,8 +852,9 @@ def main():
                     f'These are labelled frames from the video "{meta["title"]}". The thumbnail failed QA: '
                     f'{json.dumps(thumb_qa["issues"])}. Pick the two frames with ONE big, clear subject and the least '
                     'on-screen text: "left" should show the start of the story, "right" the most dramatic moment. '
-                    'Also give a shorter uppercase thumbnail word (1-2 words, max 14 chars). '
-                    'Return JSON: {"left": "<label>", "right": "<label>", "word": "..."}',
+                    'Also give a shorter uppercase thumbnail word (2-4 words, max 18 chars) and a 1-2 word label for each '
+                    'half (max 12 chars). '
+                    'Return JSON: {"left": "<label>", "right": "<label>", "word": "...", "left_label": "...", "right_label": "..."}',
                     [sheet], temperature=0.2, save_dir=QA_DIR)
             else:
                 pick = gemini_client.generate_json(
@@ -834,8 +868,12 @@ def main():
             m = re.match(r'(.+)_(\d+(?:\.\d+)?)_clean(?:\.jpg)?$', lab)
             if m and m.group(1) in ch_ids:
                 script['thumb'][side] = [m.group(1), float(m.group(2))]
+            if pick.get(side + '_label'):
+                script['thumb'][side + '_label'] = short_label(pick[side + '_label'])
+            elif script['thumb'].get(side):
+                script['thumb'][side + '_label'] = short_label(tags.get(script['thumb'][side][0], ''))
         if pick.get('word'):
-            script['thumb']['word'] = str(pick['word']).strip().upper()[:14]
+            script['thumb']['word'] = str(pick['word']).strip().upper()[:18]
         json.dump(script, open(os.path.join(ep_dir, 'script.json'), 'w'), indent=1, ensure_ascii=False)
         print('Thumbnail retry with %s' % json.dumps(script['thumb']), flush=True)
         run([sys.executable, 'engine/thumb.py', ep_dir])
@@ -867,7 +905,12 @@ def main():
         r = subprocess.run(pub_cmd, cwd=REPO, capture_output=True, text=True)
         sys.stdout.write(r.stdout)
         sys.stderr.write(r.stderr)
-        if 'Dry run: nothing pushed.' not in (r.stdout + r.stderr):
+        both = r.stdout + r.stderr
+        if 'Make has not checked since' in both:
+            # The media branch still holds the queued video; a real run only builds after it went public, so this
+            # guard is expected in a dry run made while a video is queued. Everything before publish passed.
+            print('Dry run: publish.py would wait for Make to pick up the queued video first (expected).', flush=True)
+        elif 'Dry run: nothing pushed.' not in both:
             raise SystemExit('Dry-run publish failed (rc=%d).' % r.returncode)
         print('DRY RUN COMPLETE: %s Episode %d "%s" passed all QA & validation (nothing pushed).' % (CHANNEL['channel'], next_ep, meta['title']), flush=True)
         return
