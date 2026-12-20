@@ -534,16 +534,18 @@ the second with "# FILE: sfx.py"."""
             print(err_feedback, flush=True)
             continue
 
-        # Smoke-render one still per scene so a broken builder anywhere is caught before the long render.
+        # Smoke-render 6 stills spread across EVERY scene in one call, so a shot that only starts late in a scene
+        # (and calls a helper that does not exist) is caught here, not in the contact sheets or the long render.
+        probes = []
+        for x in scene_summary:
+            d = max(1.0, float(x['dur']))
+            probes += ['%s:%.1f' % (x['id'], d * (k + 0.5) / 6) for k in range(6)]
+        r = run([sys.executable, 'engine/render.py', ep_dir, '--still', ','.join(probes), '--clean'], capture=True)
         bad = ''
-        for sid in ids:
-            mid = max(0.5, round(next(x['dur'] for x in scene_summary if x['id'] == sid) / 2, 1))
-            r = run([sys.executable, 'engine/render.py', ep_dir, '--still', '%s:%s' % (sid, mid), '--clean'], capture=True)
-            if r.returncode != 0:
-                bad = 'render.py --still %s:%s failed (rc=%d):\n%s\n%s' % (sid, mid, r.returncode, r.stdout[-600:], r.stderr[-1500:])
-                break
+        if r.returncode != 0:
+            bad = 'render.py --still (6 times in every scene) failed (rc=%d):\n%s\n%s' % (r.returncode, r.stdout[-600:], r.stderr[-1500:])
         if not bad:
-            print('scenes.py & sfx.py compiled and rendered a still of every scene cleanly!', flush=True)
+            print('scenes.py & sfx.py compiled and rendered 6 stills of every scene cleanly!', flush=True)
             return
         err_feedback = bad
         print(err_feedback, flush=True)
