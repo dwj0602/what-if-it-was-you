@@ -308,3 +308,11 @@ Must end with `PUBLISHED`.
 
 Episode number, title, when it goes public, runtime, the next topic, and anything you were not happy with.
 If you stopped without publishing, say exactly why.
+
+## Hook & Pacing Upgrades (Dec 2026)
+- **First 5-10 seconds:** open immediately on the stakes/payoff (concrete number or vivid moment) and skip any slow setup.
+- **Pacing:** add a visual or audio change every 15-20 seconds (new shot, camera move, counter/graphic pop, or SFX cue) to hold retention.
+- **Bridge Shorts to the full video:** end every Short on a punchy payoff or cliffhanger pointing viewers to the full episode (Related video).
+
+## Automated builds (GitHub Actions + Gemini)
+Routine builds can run automatically via `.github/workflows/build-video.yml` and `engine/build_episode.py` using Google Gemini (`GEMINI_API_KEY` secret) for scriptwriting, scene code, and all visual QA checks. See `GEMINI_ACTIONS.md` for maintenance details.

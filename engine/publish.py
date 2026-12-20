@@ -155,8 +155,12 @@ run(g + ['checkout', '-q', '--orphan', 'media'])
 run(g + ['-c', 'user.name=Claude', '-c', 'user.email=noreply@anthropic.com', 'add', '-A'])
 run(g + ['-c', 'user.name=Claude', '-c', 'user.email=noreply@anthropic.com', 'commit', '-qm',
          'Episode %d: %s' % (info['episode'], title)])
+push_remote = REMOTE
+gh_token = os.environ.get('GITHUB_TOKEN', '').strip()
+if gh_token and REMOTE.startswith('https://'):
+    push_remote = 'https://x-access-token:%s@%s.git' % (gh_token, REMOTE[len('https://'):].rstrip('.git'))
 for attempt in range(3):
-    if subprocess.run(g + ['push', '-f', REMOTE, 'media:media']).returncode == 0:
+    if subprocess.run(g + ['push', '-f', push_remote, 'media:media']).returncode == 0:
         break
     time.sleep(20)
 else:

@@ -1,0 +1,124 @@
+name: Build & Publish What If It Was You Video (Gemini)
+
+on:
+  schedule:
+    # Daily at 09:28 UTC (4:28 AM EST / 5:28 AM EDT), staggered 15 min after Quit so free-tier Gemini RPM never contends.
+    # Step 0 checks episodes.json BEFORE installing dependencies; on off-days (QUEUED)
+    # the run exits in ~5 seconds with zero Gemini calls and zero wasted runner minutes.
+    - cron: '28 9 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run (build + full Gemini visual QA + validate, skip media-branch push and main commit)'
+        type: boolean
+        default: false
+      force:
+        description: 'Bypass Step 0 QUEUED check'
+        type: boolean
+        default: false
+      slug:
+        description: 'Optional topic slug from topics.json (blank = next todo)'
+        type: string
+        default: ''
+      gemini_model:
+        description: 'Gemini model name override'
+        type: string
+        default: 'gemini-3.5-flash-lite'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-video
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Step 0 - Check QUEUED status
+        id: queue
+        run: |
+          STATUS=$(python3 engine/build_episode.py --check-only)
+          echo "$STATUS"
+          if [[ "$STATUS" == "BUILD" ]] || [[ "${{ github.event.inputs.force }}" == "true" ]]; then
+            echo "should_build=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_build=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Set up Python
+        if: steps.queue.outputs.should_build == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Cache Kokoro voice models
+        if: steps.queue.outputs.should_build == 'true'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/tlu-models
+          key: tlu-kokoro-v1.0
+
+      - name: Install system packages (ffmpeg, libegl1)
+        if: steps.queue.outputs.should_build == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libegl1 fontconfig
+
+      - name: Run setup.sh (Python deps, Kokoro voices, fonts)
+        if: steps.queue.outputs.should_build == 'true'
+        run: bash setup.sh
+
+      - name: Build, Visually QA (Gemini Vision), Validate, and Publish
+        if: steps.queue.outputs.should_build == 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ github.event.inputs.gemini_model || 'gemini-3.5-flash-lite' }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ARGS=("--jobs" "4")
+          if [[ "${{ github.event.inputs.dry_run }}" == "true" ]]; then
+            ARGS+=("--dry-run")
+          fi
+          if [[ "${{ github.event.inputs.force }}" == "true" ]]; then
+            ARGS+=("--force")
+          fi
+          if [[ -n "${{ github.event.inputs.slug }}" ]]; then
+            ARGS+=("--slug" "${{ github.event.inputs.slug }}")
+          fi
+          python3 engine/build_episode.py "${ARGS[@]}"
+
+      - name: Upload Visual QA Report & Frames
+        if: always() && steps.queue.outputs.should_build == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: visual-qa-${{ github.run_id }}
+          path: |
+            episodes/*/build/qa_report.json
+            episodes/*/build/stills/**
+            episodes/*/build/sheets/**
+            episodes/*/build/check/**
+            episodes/*/build/thumbnail.jpg
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Commit any remaining topic updates to main
+        if: steps.queue.outputs.should_build == 'true' && github.event.inputs.dry_run != 'true'
+        run: |
+          git add topics.json episodes.json
+          if git diff --cached --quiet; then
+            echo "All metadata already committed by publish.py."
+            exit 0
+          fi
+          git commit -m "Update topics.json after Gemini Actions publish"
+          git push origin HEAD:main

@@ -1,0 +1,160 @@
+"""Minimal, zero-dependency Google Gemini API client (text + vision JSON) for GitHub Actions.
+
+Uses stdlib urllib.request so no extra pip packages are required.
+Reads GEMINI_API_KEY from the environment and NEVER logs or prints the key.
+Default model: gemini-3.5-flash-lite (verified working on the free tier for both text & vision JSON),
+with automatic fallback to gemini-flash-lite-latest and exponential backoff on 429/5xx.
+"""
+import base64
+import json
+import mimetypes
+import os
+import re
+import time
+import urllib.error
+import urllib.request
+
+DEFAULT_MODEL = 'gemini-3.5-flash-lite'
+FALLBACK_MODELS = ('gemini-flash-lite-latest',)
+API_BASE = 'https://generativelanguage.googleapis.com/v1beta/models'
+
+
+class GeminiError(RuntimeError):
+    """Raised when a Gemini API call fails after retries."""
+
+
+def _api_key():
+    key = os.environ.get('GEMINI_API_KEY', '').strip()
+    if not key:
+        raise GeminiError('GEMINI_API_KEY environment variable is not set.')
+    return key
+
+
+def _extract_json(text):
+    """Parse JSON from a model response, tolerating markdown code fences if present."""
+    raw = text.strip()
+    if raw.startswith('```'):
+        raw = re.sub(r'^```(?:json)?\s*', '', raw)
+        raw = re.sub(r'\s*```$', '', raw).strip()
+    try:
+        return json.loads(raw)
+    except json.JSONDecodeError:
+        # Fallback: locate the first top-level JSON object or array
+        for open_ch, close_ch in (('{', '}'), ('[', ']')):
+            i = raw.find(open_ch)
+            j = raw.rfind(close_ch)
+            if i != -1 and j > i:
+                try:
+                    return json.loads(raw[i:j + 1])
+                except json.JSONDecodeError:
+                    pass
+        raise GeminiError('Gemini did not return valid JSON (first 300 chars): %r' % raw[:300])
+
+
+def _post_generate(model, payload, timeout=90, retries=3):
+    key = _api_key()
+    url = '%s/%s:generateContent?key=%s' % (API_BASE, model, key)
+    body = json.dumps(payload).encode('utf-8')
+    last_err = None
+    for attempt in range(retries):
+        req = urllib.request.Request(
+            url,
+            data=body,
+            headers={'Content-Type': 'application/json'},
+            method='POST',
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                data = json.loads(resp.read().decode('utf-8'))
+            cands = data.get('candidates') or []
+            if not cands:
+                raise GeminiError('Empty candidates from %s: %s' % (model, json.dumps(data)[:300]))
+            parts = cands[0].get('content', {}).get('parts', [])
+            texts = [p.get('text', '') for p in parts if 'text' in p]
+            if not texts:
+                raise GeminiError('No text parts in response from %s' % model)
+            return ''.join(texts)
+        except urllib.error.HTTPError as e:
+            err_body = ''
+            try:
+                err_body = e.read().decode('utf-8', 'ignore')[:300]
+            except Exception:  # noqa: BLE001
+                pass
+            # Never include the URL (which has the query-param key) in error messages
+            last_err = GeminiError('HTTP %d from %s: %s' % (e.code, model, err_body))
+            if e.code in (429, 500, 502, 503, 504) and attempt + 1 < retries:
+                time.sleep(2 ** (attempt + 1))
+                continue
+            raise last_err from None
+        except (urllib.error.URLError, TimeoutError) as e:
+            last_err = GeminiError('Network/timeout error calling %s: %s' % (model, type(e).__name__))
+            if attempt + 1 < retries:
+                time.sleep(2 ** (attempt + 1))
+                continue
+            raise last_err from None
+    raise last_err
+
+
+def _models_to_try(model=None):
+    primary = (model or os.environ.get('GEMINI_MODEL') or DEFAULT_MODEL).strip()
+    seen = [primary]
+    for fb in FALLBACK_MODELS:
+        if fb not in seen:
+            seen.append(fb)
+    return seen
+
+
+def generate_json(prompt, system=None, temperature=0.7, max_output_tokens=8192, model=None, timeout=90):
+    """Call Gemini with a text prompt and return parsed JSON."""
+    payload = {
+        'contents': [{'role': 'user', 'parts': [{'text': prompt}]}],
+        'generationConfig': {
+            'responseMimeType': 'application/json',
+            'temperature': temperature,
+            'maxOutputTokens': max_output_tokens,
+        },
+    }
+    if system:
+        payload['systemInstruction'] = {'parts': [{'text': system}]}
+    last_err = None
+    for m in _models_to_try(model):
+        try:
+            txt = _post_generate(m, payload, timeout=timeout)
+            return _extract_json(txt)
+        except GeminiError as e:
+            last_err = e
+            print('[gemini] %s failed (%s); trying fallback if available' % (m, e), flush=True)
+    raise last_err
+
+
+def inspect_images_json(prompt, image_paths, system=None, temperature=0.1, max_output_tokens=4096, model=None, timeout=120):
+    """Send one or more local images (JPG/PNG) with a QA prompt to Gemini Vision and return parsed JSON."""
+    parts = [{'text': prompt}]
+    for p in image_paths:
+        mime, _ = mimetypes.guess_type(p)
+        if not mime:
+            mime = 'image/jpeg' if p.lower().endswith(('.jpg', '.jpeg')) else 'image/png'
+        with open(p, 'rb') as f:
+            b64 = base64.b64encode(f.read()).decode('ascii')
+        parts.append({'text': 'Image: %s' % os.path.basename(p)})
+        parts.append({'inlineData': {'mimeType': mime, 'data': b64}})
+
+    payload = {
+        'contents': [{'role': 'user', 'parts': parts}],
+        'generationConfig': {
+            'responseMimeType': 'application/json',
+            'temperature': temperature,
+            'maxOutputTokens': max_output_tokens,
+        },
+    }
+    if system:
+        payload['systemInstruction'] = {'parts': [{'text': system}]}
+    last_err = None
+    for m in _models_to_try(model):
+        try:
+            txt = _post_generate(m, payload, timeout=timeout)
+            return _extract_json(txt)
+        except GeminiError as e:
+            last_err = e
+            print('[gemini] vision %s failed (%s); trying fallback if available' % (m, e), flush=True)
+    raise last_err

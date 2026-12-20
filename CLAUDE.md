@@ -16,3 +16,4 @@ This repo makes videos for the What If It Was You YouTube channel ("What If You 
 - Generated files go in `episodes/*/build/` (git-ignored). Never commit video, audio or model files to `main`.
 - The `media` branch holds only the latest video and is force-pushed by `engine/publish.py`. Make.com reads it.
 - Never put passwords, API keys or tokens in this public repo.
+- Automated GitHub Actions + Gemini builds live in `.github/workflows/build-video.yml` and `engine/build_episode.py` (see `GEMINI_ACTIONS.md`).

@@ -1,0 +1,630 @@
+"""Automated episode builder powered by Google Gemini (text + vision QA) for the shared engine/ pipeline.
+
+Follows RUNBOOK.md step-by-step so GitHub Actions can build, visually inspect, and publish episodes
+automatically while keeping everything clean and maintainable for Claude long-term.
+
+Usage:
+  python3 engine/build_episode.py --check-only
+  python3 engine/build_episode.py --dry-run [--force] [--slug ...] [--jobs 4]
+  python3 engine/build_episode.py [--force] [--slug ...] [--jobs 4]
+"""
+import argparse
+import datetime as dt
+import glob
+import json
+import os
+import py_compile
+import re
+import subprocess
+import sys
+
+from PIL import Image, ImageDraw
+
+ENGINE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.dirname(ENGINE)
+sys.path.insert(0, ENGINE)
+
+import gemini_client  # noqa: E402
+from common import CHANNEL  # noqa: E402
+
+IS_QUIT = 'quit' in CHANNEL.get('channel', '').lower()
+IS_INSIDE_OUT = 'inside out' in CHANNEL.get('channel', '').lower()
+IS_WHAT_IF = 'what if' in CHANNEL.get('channel', '').lower()
+
+# Exact brand & diet/body-shape rules mirrored from what-happens-when-you-quit/engine/validate.py
+QUIT_BRANDS = [
+    'Marlboro', 'Camel', 'Newport', 'Juul', 'JUUL', 'Vuse', 'NJOY', 'Elf Bar', 'Elfbar', 'Geek Bar', 'Zyn', 'ZYN',
+    'IQOS', 'Nicorette', 'Chantix', 'Champix', 'Zyban', 'Red Bull', 'Monster Energy', 'Starbucks', 'Dunkin',
+    'Coca-Cola', 'Pepsi', 'Instagram', 'TikTok', 'Facebook', 'Snapchat', 'Twitter', 'Reddit', 'Netflix',
+    'Fortnite', 'Roblox', 'Call of Duty', 'DraftKings', 'FanDuel', 'Budweiser', 'Heineken', 'Smirnoff',
+    'Bacardi', 'Jack Daniel', 'iPhone', 'Samsung', 'Fitbit', 'Apple Watch',
+]
+QUIT_BODY_RE = re.compile(
+    r'\b(weight|calorie|calories|belly|slim|slimmer|skinny|diet|dieting|pounds|lbs|kilos|body fat|burn fat|waist|six-pack|glow[- ]up)\b',
+    re.I,
+)
+LANGS = ('es', 'pt', 'hi', 'fr', 'de')
+
+
+def run(cmd, cwd=REPO, capture=False):
+    print('+', ' '.join(cmd), flush=True)
+    if capture:
+        return subprocess.run(cmd, cwd=cwd, capture_output=True, text=True)
+    return subprocess.run(cmd, cwd=cwd, check=True)
+
+
+def check_queue_status():
+    """Exact Step 0 guard from CLAUDE.md. Returns (status_code, message)."""
+    ep_path = os.path.join(REPO, 'episodes.json')
+    episodes = json.load(open(ep_path)) if os.path.exists(ep_path) else []
+    with_pub = [e for e in episodes if e.get('publish_at')]
+    latest = max(with_pub, key=lambda x: x['publish_at']) if with_pub else None
+    if latest:
+        pub_dt = dt.datetime.fromisoformat(latest['publish_at'].replace('Z', '+00:00'))
+        if pub_dt > dt.datetime.now(dt.timezone.utc):
+            return 'QUEUED', 'QUEUED: Video %d goes public %s' % (latest['episode'], latest.get('publish_at_local', latest['publish_at']))
+    return 'BUILD', 'BUILD'
+
+
+def channel_rules_text():
+    if IS_QUIT:
+        return (
+            'CHANNEL: What Happens When You Quit (day-by-day timeline of what changes in your body and life when you quit a habit).\n'
+            'STRICT HEALTH CONTENT RULES (mandatory - validate.py will block violations):\n'
+            '- Accurate science ONLY from health agencies (CDC, NIH, NCI, NIDA, NIAAA, FDA, WHO, NHS) or peer-reviewed studies. List >= 3 real URLs in meta.sources.\n'
+            '- NOT medical advice: the script MUST say once in plain words to talk to a doctor or pharmacist about the best way to quit.\n'
+            '- ALCOHOL / DANGEROUS WITHDRAWAL: if topic involves alcohol/drinking/beer/wine/liquor/sober, the first 90 seconds MUST say: '
+            '"If you drink heavily every day, stopping suddenly can be dangerous. Talk to a doctor before you stop." AND put that exact sentence in meta.safety.\n'
+            '- HELP LINES: for smoking/vaping/nicotine/alcohol/cannabis/gambling, include meta.help with free confidential help (e.g. 1-800-QUIT-NOW / smokefree.gov or SAMHSA 1-800-662-4357).\n'
+            '- NO diet or body-shape content: NEVER use words like weight, calories, belly, slim, skinny, diet, pounds, body fat, burn fat, waist, six-pack, glow-up.\n'
+            '- NO brand names: NEVER name any cigarette, vape, drink, app, drug, or phone brand.\n'
+            '- NOTHING graphic: no diseased organs, tumors, surgery, blood, needles, vomiting, hospital beds, or death. Stylised quitkit visuals only.\n'
+        )
+    if IS_INSIDE_OUT:
+        return (
+            'CHANNEL: Inside Out ("How a ___ Actually Works", blueprint-style cutaways of remarkable machines).\n'
+            'CONTENT RULES:\n'
+            '- Real, sourced engineering facts only (list >= 3 authoritative sources/URLs in meta.sources). Never invent specs or claim classified secrets.\n'
+            '- Blueprint cutaway style: crisp light-blue line art (#cfe8ff) on deep blueprint navy, glowing accent (#FF8A1F) on the active subsystem.\n'
+            '- Line 1 of EVERY chapter names the machine/subject in plain words so each Short stands alone.\n'
+        )
+    return (
+        'CHANNEL: What If It Was You ("What If You Were ___?", second-person immersive survival/scenario).\n'
+        'CONTENT RULES:\n'
+        '- Real, sourced physics, biology, safety, or historical facts (list >= 3 authoritative sources/URLs in meta.sources).\n'
+        '- Vivid second-person storytelling ("You wake up...", "Your heart rate jumps..."). No gore or self-harm.\n'
+        '- Line 1 of EVERY chapter names the scenario/subject in plain words so each Short stands alone.\n'
+    )
+
+
+def replenish_topics_if_needed(topics_path):
+    """If fewer than 5 todo topics remain, ask Gemini to append 10 fresh channel-fit topics."""
+    topics = json.load(open(topics_path))
+    todo = [t for t in topics if t.get('status') == 'todo']
+    if len(todo) >= 5:
+        return topics
+    existing_slugs = [t['slug'] for t in topics]
+    print('Only %d todo topics left; asking Gemini for 10 fresh topics...' % len(todo), flush=True)
+    prompt = (
+        f'{channel_rules_text()}\n'
+        f'Generate 10 new, high-search-interest YouTube video topics for {CHANNEL["channel"]}. '
+        f'Do NOT reuse any of these slugs: {json.dumps(existing_slugs)}.\n'
+        'Return JSON: {"topics": [{"slug": "kebab-case", "topic": "Short Topic Name", "angle": "compelling arc", "status": "todo"}]}'
+    )
+    res = gemini_client.generate_json(prompt, temperature=0.8)
+    added = 0
+    for item in res.get('topics', []):
+        slug = re.sub(r'[^a-z0-9-]+', '-', str(item.get('slug', '')).lower()).strip('-')
+        topic = str(item.get('topic', '')).strip()
+        angle = str(item.get('angle', '')).strip()
+        if slug and topic and slug not in existing_slugs:
+            topics.append({'slug': slug, 'topic': topic, 'angle': angle, 'status': 'todo'})
+            existing_slugs.append(slug)
+            added += 1
+    if added:
+        json.dump(topics, open(topics_path, 'w'), indent=1, ensure_ascii=False)
+        print('Added %d new topics to topics.json' % added, flush=True)
+    return topics
+
+
+def pick_topic(topics, requested_slug=None):
+    todo = [t for t in topics if t.get('status') == 'todo']
+    if requested_slug:
+        for t in topics:
+            if t['slug'] == requested_slug:
+                nxt = next((x for x in todo if x['slug'] != requested_slug), None)
+                return t, nxt
+        raise SystemExit('Slug %r not found in topics.json' % requested_slug)
+    if not todo:
+        raise SystemExit('No todo topics left in topics.json')
+    return todo[0], (todo[1] if len(todo) > 1 else None)
+
+
+def validate_script_and_meta(script, meta, translations, episode_num, topic_obj):
+    """Validate script.json, meta.json, and translations.json before voiceover/render."""
+    errors = []
+    if not isinstance(script, dict) or not isinstance(meta, dict) or not isinstance(translations, dict):
+        return ['script, meta, and translations must all be JSON objects']
+
+    scenes = script.get('scenes')
+    min_ch = int(CHANNEL.get('min_chapters', 6))
+    max_ch = int(CHANNEL.get('max_chapters', 10))
+    if not isinstance(scenes, list) or len(scenes) < min_ch + 2 or len(scenes) > max_ch + 2:
+        errors.append('scenes must have intro + %d..%d chapters + outro (got %s)' % (min_ch, max_ch, len(scenes) if isinstance(scenes, list) else 0))
+        return errors
+
+    chapters = scenes[1:-1]
+    n_ch = len(chapters)
+    for i, sc in enumerate(chapters, 1):
+        sc['level'] = i
+        if not sc.get('tag'):
+            errors.append('chapter %d (%s) missing "tag"' % (i, sc.get('id')))
+    scenes[0]['level'] = 0
+    scenes[-1]['level'] = n_ch + 1
+
+    seen_ids = set()
+    for sc in scenes:
+        sid = re.sub(r'[^a-z0-9_]+', '_', str(sc.get('id', '')).lower()).strip('_')
+        if not sid or sid in seen_ids:
+            errors.append('duplicate or empty scene id %r' % sc.get('id'))
+        sc['id'] = sid
+        seen_ids.add(sid)
+        lines = sc.get('lines')
+        if not isinstance(lines, list) or len(lines) < 3:
+            errors.append('scene %s must have at least 3 lines' % sid)
+            continue
+        norm_lines = []
+        for ln in lines:
+            if isinstance(ln, str) and ln.strip():
+                norm_lines.append([ln.strip()])
+            elif isinstance(ln, list) and ln and isinstance(ln[0], str) and ln[0].strip():
+                norm_lines.append([ln[0].strip()] + ([str(ln[1]).strip()] if len(ln) > 1 and ln[1] else []))
+            else:
+                errors.append('scene %s has invalid line entry %r' % (sid, ln))
+        sc['lines'] = norm_lines
+
+    script['episode'] = int(episode_num)
+    script['slug'] = topic_obj['slug']
+    script['topic'] = topic_obj['topic']
+    script['title'] = str(meta.get('title', '')).strip()
+    if not script.get('short_kicker'):
+        script['short_kicker'] = script['title'].upper()[:48]
+    shorts_ids = script.get('shorts')
+    ch_ids = [s['id'] for s in chapters]
+    shorts_n = int(CHANNEL.get('shorts_count', 5))
+    if not isinstance(shorts_ids, list) or not all(x in ch_ids for x in shorts_ids) or len(shorts_ids) < min(3, len(ch_ids)):
+        script['shorts'] = ch_ids[:min(shorts_n, len(ch_ids))]
+    if not isinstance(script.get('thumb'), dict) or script['thumb'].get('left', [''])[0] not in seen_ids or script['thumb'].get('right', [''])[0] not in seen_ids:
+        script['thumb'] = {'left': [ch_ids[0], 6.0], 'right': [ch_ids[-1], 6.0], 'word': topic_obj['topic'].upper()[:18]}
+
+    title = str(meta.get('title', '')).strip()
+    if not (10 <= len(title) <= 100) or '<' in title or '>' in title:
+        errors.append('meta.title must be 10..100 chars with no < or >')
+    desc = str(meta.get('description', '')).strip()
+    if not (40 <= len(desc) <= 1500) or '<' in desc or '>' in desc:
+        errors.append('meta.description must be 40..1500 chars with no < or >')
+    tags = meta.get('tags') or []
+    if not isinstance(tags, list) or sum(len(str(t)) for t in tags) >= 450:
+        meta['tags'] = [str(t) for t in tags[:12]]
+        while sum(len(t) for t in meta['tags']) >= 440 and meta['tags']:
+            meta['tags'].pop()
+    sources = meta.get('sources') or []
+    if not isinstance(sources, list) or len(sources) < 3:
+        errors.append('meta.sources must list at least 3 authoritative sources with URLs')
+
+    if IS_QUIT:
+        spoken = [ln[0] for sc in scenes for ln in sc['lines']]
+        shown = [(ln[1] if len(ln) > 1 and ln[1] else ln[0]) for sc in scenes for ln in sc['lines']]
+        shown += [sc.get('name') or '' for sc in scenes] + [sc.get('fact') or '' for sc in scenes]
+        shown += [script.get('title', ''), script.get('short_kicker', ''), script.get('next_topic', ''), (script.get('thumb') or {}).get('word', '')]
+        meta_text = ' '.join([title, desc, str(meta.get('safety', ''))] + [str(t) for t in meta.get('tags', [])] + [str(t) for t in meta.get('title_tests', [])])
+        everything = '\n'.join(spoken + shown) + '\n' + meta_text
+        brand_hits = sorted({b for b in QUIT_BRANDS if re.search(r'(?<![A-Za-z])%s(?![A-Za-z])' % re.escape(b), everything)})
+        if brand_hits:
+            errors.append('QUIT RULE: brand names forbidden: %s' % brand_hits)
+        body_hits = sorted({m.group(0).lower() for m in QUIT_BODY_RE.finditer(everything)})
+        if body_hits:
+            errors.append('QUIT RULE: diet/body-shape words forbidden: %s' % body_hits)
+        spoken_all = ' '.join(spoken).lower()
+        if 'doctor' not in spoken_all and 'pharmacist' not in spoken_all:
+            errors.append('QUIT RULE: script must say once to talk to a doctor or pharmacist')
+        topic_text = ' '.join([topic_obj.get('topic', ''), title]).lower()
+        if re.search(r'alcohol|drink|beer|wine|liquor|booze|sober', topic_text):
+            early_spoken = ' '.join(ln[0] for sc in scenes[:2] for ln in sc['lines']).lower()
+            if 'doctor' not in early_spoken:
+                errors.append('QUIT RULE: alcohol topic must include the doctor safety note in the first 90 seconds (intro or chapter 1)')
+            if 'doctor' not in str(meta.get('safety', '')).lower():
+                errors.append('QUIT RULE: alcohol topic must include safety note in meta.safety')
+        if re.search(r'smok|vap|nicotine|tobacco|cigar|alcohol|drink|sober|gambl|betting|cannabis|weed|marijuana', topic_text):
+            if not meta.get('help'):
+                errors.append('QUIT RULE: substance/habit topic requires meta.help with free helpline info')
+
+    expected_ch_count = n_ch + 2
+    for lang in LANGS:
+        tr = translations.get(lang)
+        if not isinstance(tr, dict) or not tr.get('title') or not tr.get('intro') or not isinstance(tr.get('chapters'), list):
+            errors.append('translations.%s missing title, intro, or chapters list' % lang)
+        elif len(tr['chapters']) != expected_ch_count:
+            errors.append('translations.%s.chapters has %d items, expected %d (intro + %d chapters + outro)' % (lang, len(tr['chapters']), expected_ch_count, n_ch))
+
+    return errors
+
+
+def generate_script_bundle(ep_dir, episode_num, topic_obj, next_topic_obj):
+    """Ask Gemini for script.json, meta.json, and translations.json; validate & retry up to 3 times."""
+    min_ch = int(CHANNEL.get('min_chapters', 6))
+    max_ch = int(CHANNEL.get('max_chapters', 10))
+    target_ch = min(max_ch, max(min_ch, 8))
+    next_name = next_topic_obj['topic'] if next_topic_obj else 'our next topic'
+    system = (
+        f'You are the lead scriptwriter for the YouTube channel "{CHANNEL["channel"]}". '
+        'Write crisp, vivid, deeply researched narration in short punchy lines (8-18 words per line) '
+        'that works great both as a 6-8 minute YouTube video and as standalone vertical Shorts. '
+        'Return strictly valid JSON.'
+    )
+    base_prompt = f"""Write Episode {episode_num} for topic "{topic_obj['topic']}" (slug: "{topic_obj['slug']}").
+Angle: {topic_obj.get('angle', topic_obj['topic'])}
+Next episode to tease in outro: "{next_name}"
+
+{channel_rules_text()}
+
+HOOK & PACING RULES (strict):
+- First 5-10 seconds (intro lines 1-2): open IMMEDIATELY on the stakes/hook with a concrete number or vivid moment - NO slow intro, preview the biggest payoff.
+- Pacing: structure each chapter with 7-10 crisp spoken lines (~35-55 seconds per chapter) so total video runtime is 5-8 minutes (~750-1150 words total).
+- Include a mid-video re-hook around chapter {target_ch // 2} teasing why the best part is still coming.
+- Line 1 of EVERY chapter MUST name the subject ("{topic_obj['topic']}") in plain words so viewers arriving on a Short immediately know what it is about.
+- End each chapter on a punchy payoff or cliffhanger/tease that bridges viewers to the full video (Related video).
+- Include {target_ch} chapters (between {min_ch} and {max_ch}), plus 1 intro scene (id "intro", level 0) and 1 outro scene (id "outro", level {target_ch + 1}).
+- Select the 5 strongest, most visual chapter IDs for "shorts".
+- Provide "translations" for all 5 languages ("es", "pt", "hi", "fr", "de"), each with "title", "intro", and "chapters" (EXACTLY {target_ch + 2} translated chapter names matching intro + {target_ch} chapters + outro in order).
+
+Return JSON with top-level keys "script", "meta", "translations":
+{{
+  "script": {{
+    "episode": {episode_num},
+    "slug": "{topic_obj['slug']}",
+    "topic": "{topic_obj['topic']}",
+    "title": "...",
+    "short_kicker": "UPPERCASE SHORT KICKER",
+    "next_topic": "{next_name}",
+    "shorts": ["c1", "c2", "c3", "c4", "c5"],
+    "thumb": {{"left": ["c1", 6.0], "right": ["c{target_ch}", 6.0], "word": "SHORT WORD"}},
+    "scenes": [
+      {{"id": "intro", "level": 0, "tag": "INTRO", "name": "Hook", "lines": [["Spoken line 1."], ["Spoken line 2."], ["Spoken line 3."], ["Spoken line 4."]]}},
+      {{"id": "c1", "level": 1, "tag": "SHORT TAG", "name": "Chapter Name", "fact": "Short fact under 60 chars", "fact_at": 3, "lines": [["Line 1 naming {topic_obj['topic']}."], ["..."]]}},
+      {{"id": "outro", "level": {target_ch + 1}, "tag": "NEXT", "name": "{CHANNEL.get('close_chapter', 'Next time')}", "lines": [["Payoff line."], ["{CHANNEL.get('comment_prompt', 'Tell me in the comments.')}"], ["Next time: {next_name}."]]}}
+    ]
+  }},
+  "meta": {{
+    "title": "...",
+    "title_tests": ["...", "...", "..."],
+    "description": "2-3 gripping sentences with a concrete fact.",
+    "tags": ["..."],
+    "hashtags": ["#..."],
+    "sources": ["Source label: https://...", "Source 2: https://...", "Source 3: https://..."]
+  }},
+  "translations": {{
+    "es": {{"title": "...", "intro": "...", "chapters": ["..."]}},
+    "pt": {{"title": "...", "intro": "...", "chapters": ["..."]}},
+    "hi": {{"title": "...", "intro": "...", "chapters": ["..."]}},
+    "fr": {{"title": "...", "intro": "...", "chapters": ["..."]}},
+    "de": {{"title": "...", "intro": "...", "chapters": ["..."]}}
+  }}
+}}"""
+
+    feedback = []
+    for attempt in range(1, 4):
+        prompt = base_prompt + ('\n\nFIX THESE ERRORS FROM PREVIOUS ATTEMPT:\n- ' + '\n- '.join(feedback) if feedback else '')
+        print('Generating script.json, meta.json, translations.json with Gemini (attempt %d/3)...' % attempt, flush=True)
+        out = gemini_client.generate_json(prompt, system=system, temperature=0.7, max_output_tokens=16384, timeout=150)
+        script = out.get('script')
+        meta = out.get('meta')
+        translations = out.get('translations')
+        errs = validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
+        if not errs:
+            os.makedirs(ep_dir, exist_ok=True)
+            json.dump(script, open(os.path.join(ep_dir, 'script.json'), 'w'), indent=1, ensure_ascii=False)
+            json.dump(meta, open(os.path.join(ep_dir, 'meta.json'), 'w'), indent=1, ensure_ascii=False)
+            json.dump(translations, open(os.path.join(ep_dir, 'translations.json'), 'w'), indent=1, ensure_ascii=False)
+            print('Script, meta & 5-language translations validated: "%s"' % meta['title'], flush=True)
+            return script, meta, translations
+        print('Validation errors on attempt %d: %s' % (attempt, errs), flush=True)
+        feedback = errs
+    raise SystemExit('Failed to generate valid script/meta/translations after 3 attempts: %s' % feedback)
+
+
+def sample_reference_scenes():
+    """Grab a short reference excerpt from the latest episode's scenes.py & sfx.py for Gemini."""
+    eps = sorted(glob.glob(os.path.join(REPO, 'episodes', 'ep*')))
+    scenes_ref, sfx_ref = '', ''
+    for ep in reversed(eps):
+        sp = os.path.join(ep, 'scenes.py')
+        xp = os.path.join(ep, 'sfx.py')
+        if os.path.exists(sp):
+            scenes_ref = open(sp).read()[:3500]
+            if os.path.exists(xp):
+                sfx_ref = open(xp).read()[:1800]
+            break
+    return scenes_ref, sfx_ref
+
+
+def generate_scenes_and_sfx(ep_dir, script, timeline):
+    """Ask Gemini to write scenes.py and sfx.py, then compile + smoke-render a clean still (up to 3 retries)."""
+    scenes_ref, sfx_ref = sample_reference_scenes()
+    kit_import = 'from quitkit import *\n' if IS_QUIT else ''
+    scene_summary = [
+        {'id': s['id'], 'level': s.get('level'), 'tag': s.get('tag'), 'name': s.get('name'),
+         'fact': s.get('fact', ''), 'dur': round(ts['end'] - ts['start'], 1),
+         'n_lines': len(s['lines']), 'first_line': s['lines'][0][0]}
+        for s, ts in zip(script['scenes'], timeline['scenes'])
+    ]
+    first_ch_id = script['scenes'][1]['id']
+
+    system = (
+        'You are a senior Python + skia-python motion-graphics engineer. '
+        'Write clean, bug-free, self-contained scenes.py and sfx.py for our 1920x1080 30fps Skia video engine. '
+        'Every scene MUST have 2-4 animated shots with visual changes every 15-20 seconds, keep captions zone (y > 900 center) '
+        'and HUD zone (top-left x < 640, y < 130) completely clear, and never crash on any timestamp t >= 0. '
+        'Return strictly valid JSON: {"scenes_py": "...", "sfx_py": "..."}.'
+    )
+    base_prompt = f"""Write scenes.py and sfx.py for Episode {script['episode']}: "{script['title']}".
+Channel accent: {CHANNEL.get('accent', '#FF8A1F')}
+{channel_rules_text()}
+
+Scenes to implement (BUILDERS must map EVERY scene id below to a builder(C) -> draw(c, t)):
+{json.dumps(scene_summary, indent=1)}
+
+Required imports for scenes.py:
+import math
+import skia
+from engine import *
+from scenekit import *
+{kit_import}
+Keep scenes.py concise, visually rich, and 100% free of undefined symbols. Only call helpers that exist in engine.py, scenekit.py{', quitkit.py' if IS_QUIT else ''}, or functions you define inside scenes.py.
+For sfx.py: define def cues(T): returning 15-22 tuples (time_sec, kind, gain) using valid kinds from engine/mix.py (e.g. 'whoosh', 'ping', 'thud', 'boom', 'click', 'chime', 'rise').
+
+Reference scenes.py excerpt from this repo:
+{scenes_ref}
+
+Reference sfx.py excerpt from this repo:
+{sfx_ref}
+
+Return JSON: {{"scenes_py": "<full python file>", "sfx_py": "<full python file>"}}"""
+
+    err_feedback = ''
+    for attempt in range(1, 4):
+        prompt = base_prompt + ('\n\nFIX THIS ERROR FROM PREVIOUS ATTEMPT:\n' + err_feedback if err_feedback else '')
+        print('Generating scenes.py & sfx.py with Gemini (attempt %d/3)...' % attempt, flush=True)
+        out = gemini_client.generate_json(prompt, system=system, temperature=0.4, max_output_tokens=16384, timeout=180)
+        scenes_code = out.get('scenes_py', '')
+        sfx_code = out.get('sfx_py', '')
+        sp = os.path.join(ep_dir, 'scenes.py')
+        xp = os.path.join(ep_dir, 'sfx.py')
+        open(sp, 'w').write(scenes_code)
+        open(xp, 'w').write(sfx_code)
+        try:
+            py_compile.compile(sp, doraise=True)
+            py_compile.compile(xp, doraise=True)
+        except Exception as e:  # noqa: BLE001
+            err_feedback = 'Syntax error: %s' % e
+            print(err_feedback, flush=True)
+            continue
+
+        r = run([sys.executable, 'engine/render.py', ep_dir, '--still', '%s:2.0' % first_ch_id, '--clean'], capture=True)
+        if r.returncode == 0:
+            print('scenes.py & sfx.py compiled and rendered drawing example cleanly!', flush=True)
+            return
+        err_feedback = 'render.py --still failed (rc=%d):\n%s\n%s' % (r.returncode, r.stdout[-800:], r.stderr[-1200:])
+        print(err_feedback, flush=True)
+    raise SystemExit('Failed to generate working scenes.py/sfx.py after 3 attempts:\n%s' % err_feedback)
+
+
+def make_contact_sheet(image_paths, out_path, cols=4, thumb_w=420):
+    imgs = []
+    for p in image_paths:
+        if not os.path.exists(p):
+            continue
+        im = Image.open(p).convert('RGB')
+        h = int(im.height * (thumb_w / im.width))
+        imgs.append((os.path.basename(p), im.resize((thumb_w, h), Image.Resampling.LANCZOS)))
+    if not imgs:
+        return None
+    cell_w = thumb_w + 16
+    cell_h = max(im.height for _, im in imgs) + 32
+    rows = (len(imgs) + cols - 1) // cols
+    sheet = Image.new('RGB', (cols * cell_w, rows * cell_h), (16, 18, 28))
+    draw = ImageDraw.Draw(sheet)
+    for idx, (label, im) in enumerate(imgs):
+        r, c = divmod(idx, cols)
+        x = c * cell_w + 8
+        y = r * cell_h + 24
+        draw.text((x, r * cell_h + 6), label[:40], fill=(255, 210, 31))
+        sheet.paste(im, (x, y))
+    sheet.save(out_path, quality=85)
+    return out_path
+
+
+def run_vision_qa(label, prompt, image_paths):
+    valid = [p for p in image_paths if p and os.path.exists(p)]
+    if not valid:
+        return {'label': label, 'pass': False, 'issues': ['No images found to inspect'], 'summary': 'Missing QA images', 'images': []}
+    print('[QA] Inspecting %s (%d image(s)) with Gemini Vision...' % (label, len(valid)), flush=True)
+    res = gemini_client.inspect_images_json(
+        prompt + '\nReturn JSON: {"pass": true/false, "issues": ["..."], "summary": "one sentence"}',
+        valid,
+        temperature=0.1,
+    )
+    passed = bool(res.get('pass'))
+    issues = res.get('issues') or []
+    print('[QA] %s -> %s | %s' % (label, 'PASS' if passed else 'FAIL', res.get('summary', '')), flush=True)
+    for iss in issues:
+        print('     - %s' % iss, flush=True)
+    return {'label': label, 'pass': passed, 'issues': issues, 'summary': res.get('summary', ''), 'images': [os.path.basename(p) for p in valid]}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--check-only', action='store_true', help='Run Step 0 QUEUED check and exit')
+    ap.add_argument('--dry-run', action='store_true', help='Build + full visual QA + dry-run publish (no push)')
+    ap.add_argument('--force', action='store_true', help='Bypass Step 0 QUEUED check')
+    ap.add_argument('--slug', default='', help='Build a specific topic slug from topics.json')
+    ap.add_argument('--jobs', type=int, default=4, help='Parallel render workers for engine/render.py')
+    args = ap.parse_args()
+
+    # Step 0: QUEUED guard
+    status, msg = check_queue_status()
+    print(msg, flush=True)
+    if args.check_only:
+        sys.exit(0)
+    if status != 'BUILD' and not args.force:
+        print('Nothing to do.', flush=True)
+        sys.exit(0)
+
+    # Step 1: Pick topic & next episode number
+    topics_path = os.path.join(REPO, 'topics.json')
+    topics = replenish_topics_if_needed(topics_path)
+    topic_obj, next_topic_obj = pick_topic(topics, args.slug or None)
+    ep_log_path = os.path.join(REPO, 'episodes.json')
+    ep_log = json.load(open(ep_log_path)) if os.path.exists(ep_log_path) else []
+    next_ep = (max(e['episode'] for e in ep_log) + 1) if ep_log else 1
+    ep_dir = os.path.join(REPO, 'episodes', 'ep%02d-%s' % (next_ep, topic_obj['slug']))
+    build_dir = os.path.join(ep_dir, 'build')
+    os.makedirs(build_dir, exist_ok=True)
+    print('Building %s Episode %d (%s) -> %s' % (CHANNEL['channel'], next_ep, topic_obj['slug'], ep_dir), flush=True)
+
+    # Step 2: Generate script.json, meta.json, translations.json
+    script, meta, _ = generate_script_bundle(ep_dir, next_ep, topic_obj, next_topic_obj)
+
+    # Step 3: Voiceover
+    run([sys.executable, 'engine/make_vo.py', ep_dir])
+    timeline = json.load(open(os.path.join(build_dir, 'timeline.json')))
+
+    # Step 4: Generate scenes.py & sfx.py + smoke-render drawing example still
+    generate_scenes_and_sfx(ep_dir, script, timeline)
+
+    qa_results = []
+
+    # Visual QA Gate #1A: Drawing example still
+    still_imgs = sorted(glob.glob(os.path.join(build_dir, 'stills', '*.jpg')))
+    qa_results.append(run_vision_qa(
+        'drawing_example',
+        f'Inspect this clean drawing example frame for {CHANNEL["channel"]}: "{meta["title"]}". '
+        'Check: crisp vector graphics, readable labels (no garbled text or boxes), high contrast, '
+        'no blank/black blowout, and full compliance with channel visual rules'
+        + (' (nothing graphic, no brands, no body-shape visuals).' if IS_QUIT else '.'),
+        still_imgs[:2],
+    ))
+
+    # Visual QA Gate #1B: Contact sheets for ALL scenes (engine/render.py --sheet)
+    run([sys.executable, 'engine/render.py', ep_dir, '--sheet'])
+    sheets = sorted(glob.glob(os.path.join(build_dir, 'sheets', 'sheet_*.jpg')))
+    for idx in range(0, len(sheets), 3):
+        batch = sheets[idx:idx + 3]
+        qa_results.append(run_vision_qa(
+            'contact_sheets_%d' % (idx // 3 + 1),
+            f'Inspect these contact sheets (3 frames per scene) for {CHANNEL["channel"]}: "{meta["title"]}". '
+            'Check every scene for: clear readable captions (bottom center), HUD top-left clear of drawn text, '
+            'no broken drawings/black frames/overlapping text, and compliance with channel visual rules'
+            + (' (nothing graphic, no brands, no body-shape visuals).' if IS_QUIT else '.'),
+            batch,
+        ))
+
+    if not all(r['pass'] for r in qa_results):
+        report_path = os.path.join(build_dir, 'qa_report.json')
+        json.dump({'episode': next_ep, 'slug': topic_obj['slug'], 'all_passed': False, 'checks': qa_results}, open(report_path, 'w'), indent=2)
+        raise SystemExit('Pre-render Visual QA FAILED. Refusing to waste render time or publish.')
+
+    # Step 5: Full Render + Mix + Assemble (with 95MB guard) + Thumb + Shorts + Validate
+    run([sys.executable, 'engine/render.py', ep_dir, '--jobs', str(args.jobs)])
+    run([sys.executable, 'engine/mix.py', ep_dir])
+    run([sys.executable, 'engine/assemble.py', ep_dir])
+    run([sys.executable, 'engine/thumb.py', ep_dir])
+    run([sys.executable, 'engine/shorts.py', ep_dir])
+    run([sys.executable, 'engine/validate.py', ep_dir])
+
+    # Visual QA Gate #2A: Final 8 frames from validate.py (build/check/f*.jpg)
+    final_8 = sorted(glob.glob(os.path.join(build_dir, 'check', 'f*.jpg')))
+    final_sheet = make_contact_sheet(final_8, os.path.join(build_dir, 'check', 'qa_final_8_sheet.jpg'), cols=4, thumb_w=440)
+    qa_results.append(run_vision_qa(
+        'final_8_frames',
+        f'Inspect these 8 frames sampled across the final 1920x1080 video for "{meta["title"]}". '
+        'Verify no black/frozen/corrupt frames, crisp readable captions, clean HUD, and strong visual progression.',
+        [final_sheet] if final_sheet else final_8,
+    ))
+
+    # Visual QA Gate #2B: Every Short preview (build/check/short*.jpg or extracted frame)
+    short_previews = sorted(glob.glob(os.path.join(build_dir, 'check', 'short*.jpg')))
+    if not short_previews:
+        for sp in sorted(glob.glob(os.path.join(build_dir, 'short*.mp4'))):
+            out_p = os.path.join(build_dir, 'check', os.path.basename(sp).replace('.mp4', '.jpg'))
+            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '4', '-i', sp, '-frames:v', '1', '-vf', 'scale=540:-2', out_p], check=True)
+            short_previews.append(out_p)
+    short_sheet = make_contact_sheet(short_previews, os.path.join(build_dir, 'check', 'qa_shorts_sheet.jpg'), cols=3, thumb_w=360)
+    qa_results.append(run_vision_qa(
+        'every_short_preview',
+        f'Inspect every vertical YouTube Short preview for "{meta["title"]}". '
+        'Check: centered 16:9 frame over blurred background, legible top title, bottom callout visible, '
+        'no clipped/overlapping text, and no blank/corrupt frames.',
+        [short_sheet] if short_sheet else short_previews,
+    ))
+
+    # Visual QA Gate #2C: Thumbnail (with bounded retry on thumb word)
+    thumb_path = os.path.join(build_dir, 'thumbnail.jpg')
+    thumb_qa = None
+    for t_try in range(1, 3):
+        thumb_qa = run_vision_qa(
+            'thumbnail_try_%d' % t_try,
+            f'Inspect this 1280x720 YouTube thumbnail for "{meta["title"]}". '
+            'Check: high visual contrast, bold legible text clear of YouTube bottom-right duration badge, '
+            'no overlapping/garbled text, and compelling split composition.',
+            [thumb_path],
+        )
+        if thumb_qa['pass'] or t_try == 2:
+            break
+        fix = gemini_client.generate_json(
+            f'The thumbnail for "{meta["title"]}" had these QA issues: {json.dumps(thumb_qa["issues"])}. '
+            'Return a cleaner, shorter uppercase thumbnail word (1-2 words, max 14 chars) as JSON: {"word": "..."}',
+            temperature=0.3,
+        )
+        if fix.get('word'):
+            script['thumb']['word'] = str(fix['word']).strip().upper()[:14]
+            json.dump(script, open(os.path.join(ep_dir, 'script.json'), 'w'), indent=1, ensure_ascii=False)
+            run([sys.executable, 'engine/thumb.py', ep_dir])
+    qa_results.append(thumb_qa)
+
+    report = {
+        'channel': CHANNEL['channel'],
+        'episode': next_ep,
+        'slug': topic_obj['slug'],
+        'title': meta['title'],
+        'all_passed': all(r['pass'] for r in qa_results),
+        'checks': qa_results,
+    }
+    report_path = os.path.join(build_dir, 'qa_report.json')
+    json.dump(report, open(report_path, 'w'), indent=2, ensure_ascii=False)
+    print('Saved visual QA report to %s (all_passed=%s)' % (report_path, report['all_passed']), flush=True)
+
+    if not report['all_passed']:
+        failed = [r['label'] for r in qa_results if not r['pass']]
+        raise SystemExit('Visual QA FAILED on: %s. Refusing to publish.' % ', '.join(failed))
+
+    # Step 6: Publish (or dry-run)
+    pub_cmd = [sys.executable, 'engine/publish.py', ep_dir]
+    if args.dry_run:
+        pub_cmd.append('--dry-run')
+        run(pub_cmd)
+        print('DRY RUN COMPLETE: %s Episode %d "%s" passed all QA & validation (nothing pushed).' % (CHANNEL['channel'], next_ep, meta['title']), flush=True)
+        return
+
+    for t in topics:
+        if t['slug'] == topic_obj['slug']:
+            t['status'] = 'done'
+            t['episode'] = next_ep
+            break
+    json.dump(topics, open(topics_path, 'w'), indent=1, ensure_ascii=False)
+    run(pub_cmd)
+    print('DONE: %s Episode %d "%s" published.' % (CHANNEL['channel'], next_ep, meta['title']), flush=True)
+
+
+if __name__ == '__main__':
+    main()
