@@ -15,17 +15,29 @@ class Ctx:
         self.ls = [l['start'] - sc['start'] for l in sc['lines']]
         self.ld = [l['dur'] for l in sc['lines']]
 
+    def _i(self, i):
+        """Forgiving line index: floats round down, out-of-range clamps to the first/last line (Gemini's scene code
+        often asks for a line the scene does not have, and one bad index used to crash the whole build)."""
+        try:
+            i = int(i)
+        except (TypeError, ValueError):
+            i = 0
+        n = len(self.ls)
+        return max(-n, min(n - 1, i)) if n else 0
+
     def L(self, i):
-        return self.ls[i]
+        return self.ls[self._i(i)] if self.ls else 0.0
 
     def E(self, i):
-        return self.ls[i] + self.ld[i]
+        return self.ls[self._i(i)] + self.ld[self._i(i)] if self.ls else self.dur
 
     def p(self, i, t):
-        return clamp((t - self.ls[i]) / max(0.01, self.ld[i]))
+        if not self.ls:
+            return clamp(t / max(0.01, self.dur))
+        return clamp((t - self.L(i)) / max(0.01, self.ld[self._i(i)]))
 
     def cut(self, i):
-        return max(0.0, self.ls[i] - 0.12)
+        return max(0.0, self.L(i) - 0.12)
 
 
 def run_shots(c, t, shots, xf=0.32):

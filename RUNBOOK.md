@@ -325,6 +325,13 @@ In 2 or 3 chapters, put the viewer in the driver's seat with a real choice and a
 Door A or Door B?": two big choice cards and a 10-to-0 ring), then reveal what actually happens and why, with the real
 fact behind it. Ask viewers once to comment their choice. No gore, and never a choice that rewards something dangerous.
 
+Door ending (Dec 20, 2026, Daniel's pick): the last chapter before the outro is "beat": "door". Door A or Door B,
+a 10-second countdown, no reveal; both endings are written in script.json "doors" and build_episode.py renders each
+as its own Short (build/short_door_a.mp4, short_door_b.mp4) in a mini episode under build/doors/. publish.py puts
+them first and schedules them at the same minute as the long video, plus 3 chapter Shorts (6 uploads, as before).
+The long video's description names both endings and links the channel's Shorts tab. End screens, a pinned comment
+and the Shorts' "related video" link are not in YouTube's upload API, so those stay manual in Studio.
+
 ### Brain tricks and psychology experiments, only when relevant
 When it fits the topic naturally, add ONE short "try it right now" moment the viewer does in real time: a quick illusion,
 memory or attention test, or a "your brain is lying to you right now" reveal, with a short pause line ("Try it. Three

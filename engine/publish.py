@@ -82,7 +82,13 @@ for s in T['scenes']:
     else:
         name = CHANNEL['close_chapter']
     chap.append('%s %s' % (fmt_ts(0 if not chap else s['start']), name))
+SHORTS_TAB = 'https://www.youtube.com/%s/shorts' % CHANNEL['handle']
 desc = M['description'].strip() + '\n\n' + CHANNEL['comment_prompt'] + '\n\nCHAPTERS\n' + '\n'.join(chap)
+if S.get('doors'):   # What If door ending: both endings are Shorts that go live with this video
+    desc = (M['description'].strip() + '\n\nPICK A DOOR. Both endings are Shorts on the channel: ' + SHORTS_TAB +
+            '\nDoor A (%s): "%s"\nDoor B (%s): "%s"' % (S['doors']['A']['label'], S['doors']['A']['title'],
+                                                        S['doors']['B']['label'], S['doors']['B']['title']) +
+            '\n\n' + CHANNEL['comment_prompt'] + '\n\nCHAPTERS\n' + '\n'.join(chap))
 if M.get('sources'):
     desc += '\n\nSOURCES\n' + '\n'.join(M['sources'])
 if M.get('hashtags'):
@@ -98,6 +104,14 @@ shorts = []
 sj = os.path.join(BUILD, 'shorts.json')
 if os.path.exists(sj):
     have = json.load(open(sj))
+    doors = [sh for sh in have if sh.get('door')]
+    have = [sh for sh in have if not sh.get('door')]
+    for sh in doors:   # both door endings go live with the long video, so the countdown never points at nothing
+        sh['publish_at'] = publish_at.astimezone(UTC).strftime('%Y-%m-%dT%H:%M:%SZ')
+        sh['publish_at_local'] = publish_at.strftime('%a %b %d %I:%M %p ET')
+        sh['description'] = (sh['description'] + '\n\nFull video and the other ending: ' + SHORTS_TAB).replace('<', '').replace('>', '')
+        sh['title'] = sh['title'].replace('<', '').replace('>', '')[:100]
+        shorts.append(sh)
     for sh, when in zip(have, schedule.short_times(publish_at, len(have), NOW)):
         sh['publish_at'] = when.astimezone(UTC).strftime('%Y-%m-%dT%H:%M:%SZ')
         sh['publish_at_local'] = when.strftime('%a %b %d %I:%M %p ET')

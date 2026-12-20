@@ -15,6 +15,7 @@ import json
 import os
 import py_compile
 import re
+import shutil
 import subprocess
 import sys
 
@@ -124,12 +125,24 @@ def engagement_rules_text():
             'hold it for a line or two, then reveal the hidden mechanism with an X-ray cutaway ("wait, THAT\'s how it works?"). '
             'Mark these chapters "beat": "xray_reveal". Favour the most extreme, surprising mechanisms in the machine.\n'
         )
-    return common + (
+    return common + (DOOR_RULES if IS_WHAT_IF else '') + (
         '- DECISION GAMES: in 2 or 3 chapters, put the viewer in the driver\'s seat with a real choice and a visible countdown '
         '("You have 10 seconds. Door A or Door B?"), then reveal what actually happens and why, with the real fact behind it. '
         'Ask viewers to comment their choice once in the video. Mark those chapters "beat": "decision" and put the two options '
         'in "choices": ["A: ...", "B: ..."]. No gore, and never a choice that rewards something dangerous.\n'
     )
+
+DOOR_RULES = (
+    '- DOOR ENDING (choose your path): the LAST chapter before the outro is the final choice. Mark it "beat": "door". '
+    'It sets up Door A and Door B in one line each, says "You have 10 seconds", counts down, and stops WITHOUT revealing '
+    'either outcome. Its last line says both endings are in the Shorts on this channel, Door A and Door B. '
+    'Write both endings in top-level "doors": {"A": {...}, "B": {...}}, each with "label" (the choice, under 28 chars), '
+    '"title" (the ending Short title, under 60 chars, a curiosity hook, no "Door A" in it) and "lines" (6-9 spoken lines, '
+    '30-45 seconds, same format as chapter lines) that open by naming the choice ("You picked Door A: ..."), play the '
+    'outcome out with real consequences, and end on a twist. Both endings '
+    'must be satisfying and different; neither is a cheap fake-out.\n'
+)
+
 
 def topic_lean_text():
     if IS_QUIT:
@@ -182,6 +195,37 @@ def pick_topic(topics, requested_slug=None):
     if not todo:
         raise SystemExit('No todo topics left in topics.json')
     return todo[0], (todo[1] if len(todo) > 1 else None)
+
+
+DOORS_JSON = """
+    "doors": {{"A": {{"label": "Take the stairs", "title": "Ending title", "lines": [["You picked Door A: ..."], ["..."]]}},
+              "B": {{"label": "Wait for rescue", "title": "Ending title", "lines": [["You picked Door B: ..."], ["..."]]}}}},"""
+DOORS_JSON = DOORS_JSON.replace('{{', '{').replace('}}', '}')
+
+
+def door_errors(script):
+    """What If door ending: the last chapter is the choice, and both endings are written out."""
+    errs = []
+    doors = script.get('doors')
+    if not isinstance(doors, dict) or set(doors) != {'A', 'B'}:
+        return ['top-level "doors" must have exactly "A" and "B"']
+    for k, d in doors.items():
+        if not isinstance(d, dict) or not d.get('label') or not d.get('title'):
+            errs.append('doors.%s needs "label" and "title"' % k)
+            continue
+        lines = d.get('lines')
+        if not isinstance(lines, list) or not 5 <= len(lines) <= 10 or not all(isinstance(x, list) and x and isinstance(x[0], str) for x in lines):
+            errs.append('doors.%s.lines must be 5-10 lines like [["Spoken line."], ...]' % k)
+        if len(str(d['title'])) > 70:   # trim at a word instead of throwing a good script away
+            d['title'] = str(d['title'])[:68].rsplit(' ', 1)[0].rstrip(',.:;-')
+    ch = (script.get('scenes') or [])[1:-1]
+    if ch and ch[-1].get('beat') != 'door':
+        said = ' '.join(str(x[0]) for x in ch[-1].get('lines', []) if isinstance(x, list) and x).lower()
+        if 'door a' in said and 'door b' in said and not any(c.get('beat') == 'door' for c in ch[:-1]):
+            ch[-1]['beat'] = 'door'   # the choice is there, only the marker was forgotten
+    if ch and ch[-1].get('beat') != 'door':
+        errs.append('the last chapter before the outro must have "beat": "door" (the Door A / Door B choice)')
+    return errs
 
 
 def validate_script_and_meta(script, meta, translations, episode_num, topic_obj):
@@ -240,6 +284,12 @@ def validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
         script['shorts'] = ch_ids[:min(shorts_n, len(ch_ids))]
     if not isinstance(script.get('thumb'), dict) or script['thumb'].get('left', [''])[0] not in seen_ids or script['thumb'].get('right', [''])[0] not in seen_ids:
         script['thumb'] = {'left': [ch_ids[0], 6.0], 'right': [ch_ids[-1], 6.0], 'word': topic_obj['topic'].upper()[:18]}
+
+    if IS_WHAT_IF:
+        errors += door_errors(script)
+        # 1 long + 2 door endings + 3 chapter Shorts: the same 6 uploads a day as before (YouTube's limit)
+        script['shorts'] = [x for x in script.get('shorts', []) if x != ch_ids[-1]][:3]
+        script['shorts_count'] = 3
 
     title = str(meta.get('title', '')).strip()
     if not (10 <= len(title) <= 100) or '<' in title or '>' in title:
@@ -356,7 +406,7 @@ Return JSON with top-level keys "script", "meta", "translations":
     "short_kicker": "UPPERCASE SHORT KICKER",
     "next_topic": "{next_name}",
     "shorts": ["c1", "c2", "c3", "c4", "c5"],
-    "thumb": {{"left": ["c1", 6.0], "right": ["c{target_ch}", 6.0], "word": "SHORT WORD"}},
+    "thumb": {{"left": ["c1", 6.0], "right": ["c{target_ch}", 6.0], "word": "SHORT WORD"}},{DOORS_JSON if IS_WHAT_IF else ''}
     "scenes": [
       {{"id": "intro", "level": 0, "tag": "INTRO", "name": "Hook", "lines": [["Spoken line 1."], ["Spoken line 2."], ["Spoken line 3."], ["Spoken line 4."]]}},
       {{"id": "c1", "level": 1, "tag": "SHORT TAG", "name": "Chapter Name", "fact": "Short fact under 60 chars", "fact_at": 3, "lines": [["Line 1 naming the subject naturally."], ["..."]]}},
@@ -394,7 +444,7 @@ Return JSON with top-level keys "script", "meta", "translations":
         meta = out.get('meta')
         translations = out.get('translations')
         errs = validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
-        if errs and all(e.startswith('translations') for e in errs):
+        if errs and any(e.startswith('translations') for e in errs):
             # The script itself is fine; only the translated chapter list is off by one or two.
             # Re-translate from the exact chapter names instead of throwing the script away.
             translations = translate_chapters(script, meta)
@@ -532,7 +582,11 @@ from scenekit import *
   and the HUD zone (top-left, x < 640 and y < 130) clear. Never crash for any t >= 0. Plain ASCII only in the code.
 - Draw each scene's "beat" when it has one: "decision" = the two choices as big cards with a 10-to-0 countdown ring;
   "level_unlocked" = a bold LEVEL UNLOCKED / DAY badge pop with a progress bar; "xray_reveal" = an X-ray sweep that
-  uncovers the hidden mechanism; "brain_trick" = the illusion or test itself, full frame, with a short on-screen timer.
+  uncovers the hidden mechanism; "brain_trick" = the illusion or test itself, full frame, with a short on-screen timer;
+  "door" = two big doors side by side, labelled A and B with their choices, a 10-to-0 countdown ring between them
+  that hits 0 on the last line, then both doors glow with "BOTH ENDINGS ARE SHORTS ON THE CHANNEL";
+  "door_outcome" = the chosen door swings open and the ending plays out in 2-3 shots (vertical-friendly: keep the
+  action in the middle third of the frame).
 - sfx.py defines def cues(m): and calls m.put(effect, time) with effects m.whoosh(), m.boom(), m.ding(), m.beep(),
   m.rumble(d), m.clunk(), m.splash(), m.buzz(), m.popfx(), m.crackle(d) and times from m.L(scene_id, line_index).
   Use 15-22 cues, and put a hit (m.boom() or m.ding()) on the line of every reveal: each decision outcome, each
@@ -605,6 +659,58 @@ the second with "# FILE: sfx.py"."""
         err_feedback = bad
         print(err_feedback, flush=True)
     raise SystemExit('Failed to generate working scenes.py/sfx.py after %d attempts:\n%s' % (SCENE_ATTEMPTS, err_feedback))
+
+
+def build_door_shorts(ep_dir, script, jobs):
+    """What If: each door's ending becomes its own vertical Short (build/short_door_a.mp4, short_door_b.mp4), made
+    by the normal engine in a mini episode under build/doors/. They go first in shorts.json; publish.py schedules them
+    at the same minute as the long video, so both endings are live when the countdown sends viewers to them."""
+    doors = script.get('doors') or {}
+    if not doors:
+        return
+    build_dir = os.path.join(ep_dir, 'build')
+    sj = os.path.join(build_dir, 'shorts.json')
+    shorts = [s for s in (json.load(open(sj)) if os.path.exists(sj) else []) if not s.get('door')]
+    entries = []
+    for key in ('A', 'B'):
+        d = doors[key]
+        sid = 'door_' + key.lower()
+        sub = os.path.join(build_dir, 'doors', 'ep%02d-%s' % (int(script['episode']), sid))   # ep number: same music
+        os.makedirs(os.path.join(sub, 'build'), exist_ok=True)
+        sub_script = {k: script[k] for k in ('episode', 'slug', 'topic', 'title', 'next_topic', 'highlight', 'voice', 'speed', 'tts')
+                      if k in script}
+        sub_script.update({   # same shape as reference/standalone-short: open, one chapter, close
+            'short_kicker': 'DOOR %s' % key, 'short_card': 'DOOR %s: %s' % (key, d['label']),
+            'short_cta': 'OTHER DOOR + FULL VIDEO ON THE CHANNEL', 'shorts': [sid], 'shorts_count': 1,
+            'scenes': [
+                {'id': 'open', 'level': 0, 'name': 'Cold open', 'fact': None, 'fact_at': None, 'lines': [['Door %s.' % key]]},
+                {'id': sid, 'level': 1, 'tag': 'DOOR %s' % key, 'name': d['label'], 'beat': 'door_outcome', 'lines': d['lines']},
+                {'id': 'close', 'level': 99, 'name': 'Close', 'fact': None, 'fact_at': None,
+                 'lines': [['The other door and the full video are on the channel.']]},
+            ],
+        })
+        json.dump(sub_script, open(os.path.join(sub, 'script.json'), 'w'), indent=1, ensure_ascii=False)
+        print('Door %s ending Short: "%s"' % (key, d['title']), flush=True)
+        run([sys.executable, 'engine/make_vo.py', sub])
+        tl = json.load(open(os.path.join(sub, 'build', 'timeline.json')))
+        generate_scenes_and_sfx(sub, sub_script, tl)
+        run([sys.executable, 'engine/render.py', sub, '--jobs', str(jobs)])
+        run([sys.executable, 'engine/mix.py', sub])
+        run([sys.executable, 'engine/assemble.py', sub])
+        run([sys.executable, 'engine/shorts.py', sub])
+        name = 'short_door_%s.mp4' % key.lower()
+        shutil.copy(os.path.join(sub, 'build', 'short1.mp4'), os.path.join(build_dir, name))
+        os.makedirs(os.path.join(build_dir, 'check'), exist_ok=True)
+        prev = os.path.join(sub, 'build', 'check', 'short1.jpg')
+        if os.path.exists(prev):
+            shutil.copy(prev, os.path.join(build_dir, 'check', name.replace('.mp4', '.jpg')))
+        sub_sh = json.load(open(os.path.join(sub, 'build', 'shorts.json')))[0]
+        entries.append({
+            'file': name, 'scene': sid, 'door': key, 'level': 0, 'duration_s': sub_sh.get('duration_s'),
+            'title': ('Door %s: %s #shorts' % (key, d['title']))[:100],
+            'description': 'Door %s of "%s": you picked "%s". The other door is the other ending Short.' % (key, script.get('title', ''), d['label']),
+        })
+    json.dump(entries + shorts, open(sj, 'w'), indent=1, ensure_ascii=False)
 
 
 def make_contact_sheet(image_paths, out_path, cols=4, thumb_w=420):
@@ -836,6 +942,7 @@ def main():
     json.dump(script, open(os.path.join(ep_dir, 'script.json'), 'w'), indent=1, ensure_ascii=False)
     run([sys.executable, 'engine/thumb.py', ep_dir])
     run([sys.executable, 'engine/shorts.py', ep_dir])
+    build_door_shorts(ep_dir, script, args.jobs)   # What If: Door A / Door B endings (no-op elsewhere)
     run([sys.executable, 'engine/validate.py', ep_dir])
 
     # Visual QA Gate #2A: Final 8 frames from validate.py (build/check/f*.jpg)
