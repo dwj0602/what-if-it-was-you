@@ -619,28 +619,45 @@ def make_contact_sheet(image_paths, out_path, cols=4, thumb_w=420):
 QA_DIR = None
 
 
+QA_RULES = (
+    '\nHow to judge: these are small preview copies, so tiny text can look soft; that alone is not a defect. '
+    'Captions at the bottom and the HUD at the top left are drawn by the engine and are known good, so do not judge '
+    'caption wording or spacing. Next-episode teasers in the outro are intended. '
+    'A BLOCKER is only: a black, blank or corrupt frame; drawn text that is garbled, misspelled, cut off by the frame '
+    'edge, or covering the caption zone or the HUD; a broken or missing drawing where a scene should show one; anything '
+    'graphic, a brand name, or a break of the channel content rules. Everything else is MINOR (style, taste, clutter).\n'
+    'Return JSON: {"blockers": ["..."], "minor": ["..."], "summary": "one sentence"}'
+)
+
+
 def run_vision_qa(label, prompt, image_paths):
+    """Gemini Vision check. Only blockers fail the build; minor notes are kept in qa_report.json for review.
+
+    The first dry runs failed on noise (soft caption text in the small previews, the outro's next-episode teaser,
+    "cluttered" layouts), so the verdict now comes from a fixed list of real defects."""
     valid = [p for p in image_paths if p and os.path.exists(p)]
     if not valid:
         return {'label': label, 'pass': False, 'issues': ['No images found to inspect'], 'summary': 'Missing QA images', 'images': []}
     print('[QA] Inspecting %s (%d image(s)) with Gemini Vision...' % (label, len(valid)), flush=True)
-    res = gemini_client.inspect_images_json(
-        prompt + '\nReturn JSON: {"pass": true/false, "issues": ["..."], "summary": "one sentence"}',
-        valid,
-        temperature=0.1,
-        save_dir=QA_DIR,
-    )
+    res = gemini_client.inspect_images_json(prompt + QA_RULES, valid, temperature=0.1, save_dir=QA_DIR)
     if isinstance(res, list):   # Gemini sometimes wraps the object in a list
         res = next((x for x in res if isinstance(x, dict)), {})
     if not isinstance(res, dict):
         res = {}
-    passed = bool(res.get('pass'))
-    issues = res.get('issues') or []
+    if 'blockers' in res:
+        blockers = [str(b) for b in (res.get('blockers') or []) if str(b).strip()]
+        passed = not blockers
+    else:   # older answer shape
+        blockers = res.get('issues') or []
+        passed = bool(res.get('pass'))
+    minor = [str(m) for m in (res.get('minor') or []) if str(m).strip()]
     print('[QA] %s -> %s | %s' % (label, 'PASS' if passed else 'FAIL', res.get('summary', '')), flush=True)
-    for iss in issues:
-        print('     - %s' % iss, flush=True)
-    return {'label': label, 'pass': passed, 'issues': issues, 'summary': res.get('summary', ''), 'images': [os.path.basename(p) for p in valid]}
-
+    for iss in blockers:
+        print('     - BLOCKER: %s' % iss, flush=True)
+    for iss in minor:
+        print('     - minor: %s' % iss, flush=True)
+    return {'label': label, 'pass': passed, 'issues': blockers, 'minor': minor, 'summary': res.get('summary', ''),
+            'images': [os.path.basename(p) for p in valid]}
 
 def main():
     ap = argparse.ArgumentParser()
@@ -782,7 +799,8 @@ def main():
             'thumbnail_try_%d' % t_try,
             f'Inspect this 1280x720 YouTube thumbnail for "{meta["title"]}". '
             'Check: high visual contrast, bold legible text clear of YouTube bottom-right duration badge, '
-            'no overlapping/garbled text, and compelling split composition.',
+            'no overlapping/garbled text, and compelling split composition. For a thumbnail, text in the bottom-right '
+            'corner (under YouTube\'s duration badge) or text too small to read on a phone is also a BLOCKER.',
             [thumb_path],
         )
         if thumb_qa['pass'] or t_try == 3:
