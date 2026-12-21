@@ -99,7 +99,7 @@ def channel_rules_text():
         '- 100% AD-SAFE: ZERO drugs, cartels, crime, gangs, hazing, violence, gore, self-harm, or real tragedies.\n'
         '- <=10s COLD-OPEN HOOK (Frame 0 Action): Scene 0 ("intro") MUST be strictly 2-3 punchy lines (<= 26 words total, <= 8-10 seconds) opening IMMEDIATELY on the extreme end-state action ("By Day 30, you accidentally flick a city bus into orbit. Rewind to Day 1."), so Chapter 1 starts by 0:10!\n'
         '- ESCALATING LADDER (8-10 chapters): Each chapter escalates by an order of magnitude (Day 1 -> Day 3 -> Day 7 -> Day 14 -> Day 21 -> Day 30, or Hour 1 -> Hour 30, or 10x -> 1,000,000x) with concrete physics, math, and relatable everyday comedy/chaos. ZERO textbook exposition or filler — every line advances the action or comedy, and EVERY chapter ends on an open-loop tease.\n'
-        '- TARGET DURATION: 9:00 to 13:30 (540-810 seconds; strictly >8 min for mid-rolls and <14:50 unverified cap). Write 8-10 tight chapters with 12-16 punchy spoken lines per chapter (~1,450-1,850 words total).\n'
+        '- TARGET DURATION: 9:00 to 13:30 (540-810 seconds; strictly >8 min for mid-rolls and <14:50 unverified cap). Write 8-10 tight chapters with 13-17 punchy spoken lines per chapter (~1,550-1,900 words total).\n'
         '- TITLE PACKAGING: NEVER put a trailing "?" on meta.title, script.title, or title_tests! Use a declarative transformation/stakes title (~40-70 chars) pairing "What If You..." with a concrete stake or number (e.g. "What If You Got 10x Stronger Every Day for 30 Days").\n'
         '- ABRUPT BINGE OUTRO (5-8s): Scene "outro" MUST be strictly 2 short lines (<= 22 words total): punchy payoff + immediate next-episode visual bridge. NEVER say "subscribe", "like and subscribe", or "would you survive".\n'
         '- Real, sourced physics/math/science/psychology facts (list >= 3 real authoritative sources/URLs in meta.sources).\n'
@@ -331,8 +331,8 @@ def validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
         if 'subscribe' in outro_text.lower():
             errors.append('outro must NOT contain "subscribe" — end abruptly on payoff + next-episode bridge')
         total_words = sum(len(ln[0].split()) for sc in scenes for ln in sc.get('lines', []))
-        if total_words < 1250:
-            errors.append('script has only %d spoken words (need >= 1,250 words for 9:00-13:30 runtime, >8 min mid-roll threshold)' % total_words)
+        if total_words < 1350:
+            errors.append('script has only %d spoken words (need >= 1,350 words for 9:30-13:00 runtime, safely >8 min mid-roll threshold)' % total_words)
         elif total_words > 2150:
             errors.append('script has %d spoken words (max 2,150 words to stay safely under 14:50 unverified cap)' % total_words)
     desc = str(meta.get('description', '')).strip()
@@ -429,7 +429,7 @@ Next episode to tease in outro: "{next_name}"
 {engagement_rules_text()}
 HOOK & PACING RULES (strict):
 - Cold-open intro ("intro"): STRICTLY 2-3 punchy spoken lines (<= 26 words total, <= 8-10 seconds) opening IMMEDIATELY on the extreme payoff action so Chapter 1 begins by 0:10!
-- Pacing & Runtime: structure each of the {target_ch} chapters with 12-16 crisp spoken lines (~55-85 seconds per chapter) so total video runtime is 9:00-13:30 (~1,450-1,850 spoken words total; strictly >8 min for mid-rolls and <14:50 cap). Cut ALL textbook exposition and filler.
+- Pacing & Runtime: structure each of the {target_ch} chapters with 13-17 crisp spoken lines (~60-85 seconds per chapter) so total video runtime is 9:30-13:00 (~1,550-1,900 spoken words total; strictly >=1,350 words for >8 min mid-rolls and <14:50 cap). Cut ALL textbook exposition and filler.
 - Include a mid-video re-hook around chapter {target_ch // 2} teasing why the craziest escalation is still ahead.
 - Line 1 of EVERY chapter MUST name the scenario and stage naturally so viewers arriving on a Short immediately know what it is about. Vary how each line 1 starts.
 - EVERY chapter MUST end on an open-loop tease in the story's own words so viewers cannot click away.
@@ -452,7 +452,7 @@ Return JSON with top-level keys "script", "meta", "translations":
     "thumb": {{"left": ["c1", 6.0], "right": ["c{target_ch}", 6.0], "word": "SHORT WORD"}},{DOORS_JSON if IS_WHAT_IF else ''}
     "scenes": [
       {{"id": "intro", "level": 0, "tag": "INTRO", "name": "Hook", "lines": [["Extreme payoff action hook in 10 words."], ["Rewind to Day 1."]]}},
-      {{"id": "c1", "level": 1, "tag": "DAY 1", "name": "Chapter Name", "short_hook": "4-7 WORD UPPERCASE HOOK", "fact": "Short fact under 60 chars", "fact_at": 3, "lines": [["Line 1 naming the scenario naturally."], ["... (12-16 punchy lines ending on an open loop)"]]}},
+      {{"id": "c1", "level": 1, "tag": "DAY 1", "name": "Chapter Name", "short_hook": "4-7 WORD UPPERCASE HOOK", "fact": "Short fact under 60 chars", "fact_at": 3, "lines": [["Line 1 naming the scenario naturally."], ["... (13-17 punchy lines ending on an open loop)"]]}},
       {{"id": "outro", "level": {target_ch + 1}, "tag": "NEXT", "name": "Next scenario", "lines": [["That is how far reality bends before it breaks."], ["Next up: {next_name}."]]}}
     ]
   }},
