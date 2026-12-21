@@ -1,179 +1,122 @@
 [
  {
-  "slug": "kidnapped-by-a-cartel",
-  "topic": "Kidnapped by a Cartel",
-  "angle": "the moment you're taken -> the first hours -> ransom calls -> weeks in captivity -> release, rescue or escape, with real kidnapping statistics",
-  "status": "done",
-  "episode": 1
- },
- {
-  "slug": "most-dangerous-block",
-  "topic": "Grew Up on the Most Dangerous Block in America",
-  "angle": "age 6 to 25 on a real high-crime block, told through public statistics and the systems behind them; the people who get out and how (no real people or gangs named)",
-  "status": "done",
-  "episode": 2
- },
- {
-  "slug": "frat-that-hazes",
-  "topic": "Joined a Frat That Hazes",
-  "angle": "bid day -> 54 nights of pledging (rules, 2 AM texts, sleep loss, drinking games) -> Big Brother Night, your roommate won't wake up and the house says don't call -> the call, the ER, the charter pulled; real numbers from the National Study of Student Hazing, the UMaine hazing deaths database, the Stop Campus Hazing Act and state laws. Fictional house and people, no real fraternity or victims named, no how-to, nothing graphic",
-  "why": "Daniel asked for this on Dec 14, 2026 and chose to post it next as video 4, ahead of drafted (videos 2 and 3 still tease drafted).",
-  "status": "done",
-  "episode": 4
- },
- {
-  "slug": "drafted",
-  "topic": "Drafted Into the Military",
-  "angle": "the letter arrives -> induction -> basic training -> deployment -> coming home; how a US draft would actually work (Selective Service, lottery, deferments, conscientious objectors), with real numbers from past drafts. Neutral, no politics, no real individuals",
-  "why": "Automatic Selective Service registration takes effect Dec 18, 2026 (Military Times, Dec 14), the day before this video goes public; videos 2-4 all tease it next.",
-  "status": "done",
-  "episode": 5
- },
- {
-  "slug": "selling-drugs",
-  "topic": "Started Selling Drugs",
-  "angle": "a fictional crew on a fictional block (no real people, rappers or gangs named): the first time you say yes -> the money, and where it really goes -> the risks that pile up (getting robbed, rivals, a fentanyl-laced supply that kills a customer) -> the arrest -> charges, mandatory minimums and the plea -> prison -> what's left when you get out, and the people who got out early. Real numbers from the US Sentencing Commission, DEA, CDC and BJS. Documentary, not glamour: no how-to (no packaging, amounts, prices, cutting, hiding or selling methods), nothing graphic, no slang that makes it look cool",
-  "why": "Daniel asked for this on Dec 13, 2026 (asked as joining King Von's gang and selling drugs; made without real people and without how-to, per the content rules). Make it right after drafted (episodes 2 and 3 both tease drafted next); don't move it further back for a timely topic.",
-  "status": "done",
-  "episode": 6
- },
- {
-  "slug": "buried-in-avalanche",
-  "topic": "Buried in an Avalanche",
-  "angle": "the slide -> buried -> the 15-minute window -> rescue; real survival curves",
-  "status": "todo",
-  "why": "Avalanche season: on Dec 12, 2026 a slide buried two people on an open ski run in Samnaun, Switzerland, and a Utah skier was buried to his neck on Dec 5. The Dec 15 extra Short (episodes/x03-avalanche-short) promises 'full video soon', so it goes right after selling-drugs."
- },
- {
-  "slug": "life-in-prison",
-  "topic": "Sentenced to Life in Prison",
-  "angle": "the verdict -> intake -> first year -> decade ten; how life sentences actually work",
+  "slug": "10x-stronger-every-day",
+  "topic": "You Got 10x Stronger Every Day",
+  "angle": "Cold open on Day 30 accidentally flicking a city bus into orbit -> rewind to Day 1 struggling to open a pickle jar -> Day 2 tearing off your bedroom doorknob -> Day 4 lifting a pickup truck -> Day 7 every step cracks concrete -> Day 12 sneezing creates a sonic boom -> Day 18 holding your breath to avoid shattering buildings -> Day 25 accidentally jumping out of Earth's atmosphere -> Day 30 the bizarre physics curse of infinite strength where touching anything breaks it, and the clever way you finally adapt.",
   "status": "todo"
  },
  {
-  "slug": "locked-up-abroad",
-  "topic": "Arrested in a Foreign Country",
-  "angle": "airport arrest -> foreign jail -> trial in another language -> embassy help -> the way home",
+  "slug": "pause-time-holding-breath",
+  "topic": "You Could Pause Time, But Only While Holding Your Breath",
+  "angle": "Cold open frozen mid-air dodging a falling piano with 3 seconds of oxygen left -> rewind to Minute 1 discovering the power during a boring math test -> Day 3 training your lungs like a free diver to reach 4 minutes -> Week 2 becoming an unbeatable magician and athlete -> Month 1 discovering the hidden physics catch: air molecules freeze too so moving leaves a vacuum and sound stops -> Month 6 rescuing an entire crowded crosswalk in one 5-minute breath -> Year 1 realizing you age slightly faster than everyone else and choosing when to finally stop pausing.",
   "status": "todo"
  },
  {
-  "slug": "wrongfully-convicted",
-  "topic": "Wrongfully Convicted of Murder",
-  "angle": "arrest for something you didn't do -> trial -> years inside -> DNA exoneration; real exoneration data",
+  "slug": "luck-doubles-every-loss",
+  "topic": "Your Luck Doubled Every Time You Lost",
+  "angle": "Cold open losing 20 coin flips on purpose and walking out of a claw machine with the entire mall -> rewind to Loss 1 losing rock-paper-scissors to a toddler -> Loss 4 finding $50 bills blowing straight into your face -> Loss 8 trying to lose a chess game and accidentally checkmating a grandmaster -> Loss 12 realizing the universe bends probability around you so badly you can no longer lose even when you try -> Loss 16 winning a raffle you never entered -> Loss 20 the hilarious paradox where one tiny bad day turns into cosmic-level luck.",
   "status": "todo"
  },
  {
-  "slug": "witness-protection",
-  "topic": "Put in Witness Protection",
-  "angle": "testifying -> new name -> new city -> never contacting family again; how the program really works",
+  "slug": "one-dollar-doubles-every-hour",
+  "topic": "You Started With $1 and Doubled It Every Hour",
+  "angle": "Cold open at Hour 30 buried under a mountain of cash taller than Mount Everest -> rewind to Hour 1 holding a single crumpled dollar -> Hour 6 buying lunch for the block ($64) -> Hour 12 paying off a brand-new car ($4,096) -> Hour 18 buying a mansion every hour ($262,144) -> Hour 22 out-earning billionaires while eating cereal ($4.19M) -> Hour 26 breaking the global economy and triggering central bank alarms ($67M -> $1B) -> Hour 30 the physical weight of cash collapses your backyard and you have to invent a way to stop the doubling before it crushes Earth.",
   "status": "todo"
  },
  {
-  "slug": "stranded-at-sea",
-  "topic": "Stranded at Sea",
-  "angle": "boat sinks -> life raft -> day 1 to day 70; real survival cases and odds",
+  "slug": "jump-twice-as-high-every-day",
+  "topic": "You Jumped Twice as High Every Day",
+  "angle": "Cold open accidentally hopping over the International Space Station -> rewind to Day 1 barely clearing a puddle (1 foot) -> Day 3 dunking effortlessly on a 10-foot hoop -> Day 6 clearing your two-story house -> Day 10 leaping over skyscrapers and needing a parachute just to land -> Day 14 reaching commercial airline altitude where air is freezing -> Day 18 reaching escape velocity from a single tiny hop -> Day 21 learning to shuffle-walk everywhere on Earth because one sneeze-jump sends you to the Moon.",
   "status": "todo"
  },
  {
-  "slug": "solitary-confinement",
-  "topic": "Put in Solitary Confinement for a Year",
-  "angle": "day 1 to day 365 in a 7x12 cell; what isolation does to the mind (research-based)",
+  "slug": "gravity-drops-10-percent-daily",
+  "topic": "Gravity Dropped 10% Every Day For Only You",
+  "angle": "Cold open tethered to a park bench with heavy anchor chains while everyone else walks normally -> rewind to Day 1 feeling slightly bouncy on the stairs -> Day 3 effortlessly doing Moon-style slow-motion leaps -> Day 6 needing ankle weights just to sit in a chair -> Day 8 floating into the ceiling fan -> Day 9 at 10% gravity where a breeze blows you across town -> Day 10 hitting zero gravity while the rest of Earth stays normal -> Day 11 negative gravity begins and the ceiling becomes your new floor.",
   "status": "todo"
  },
  {
-  "slug": "plane-hijacked",
-  "topic": "On a Hijacked Plane",
-  "angle": "takeoff -> takeover -> negotiation -> the ending; how hijackings have actually played out",
+  "slug": "run-twice-as-fast-every-day",
+  "topic": "You Ran Twice as Fast Every Day",
+  "angle": "Cold open circling the entire planet in 40 seconds and melting your sneakers -> rewind to Day 1 jogging at 6 mph -> Day 3 outrunning highway traffic at 24 mph -> Day 5 breaking the 100 mph barrier and dodging bugs like bullets -> Day 7 hitting Mach 1 and shattering neighborhood windows with your sonic boom -> Day 10 air friction sets your hoodie on fire -> Day 14 running across the ocean surface without sinking -> Day 20 crossing the globe before your toast pops up.",
   "status": "todo"
  },
  {
-  "slug": "death-row",
-  "topic": "Sentenced to Death",
-  "angle": "verdict -> death row -> appeals -> the last day; real timelines and outcomes",
+  "slug": "iq-increases-10-points-every-day",
+  "topic": "Your IQ Increased by 10 Points Every Day",
+  "angle": "Cold open building a fusion reactor out of a microwave while bored on Day 30 -> rewind to Day 1 at average 100 IQ -> Day 5 finishing an entire textbook in 10 minutes -> Day 10 predicting chess games 40 moves ahead and spotting patterns in traffic -> Day 15 solving unsolved math problems on napkins -> Day 20 normal human speech feels painfully slow like watching a video at 0.1x speed -> Day 25 inventing clean energy and instant translation -> Day 30 the lonely genius twist and how you build a way to still enjoy simple human fun.",
   "status": "todo"
  },
  {
-  "slug": "joined-a-gang",
-  "topic": "Joined a Gang at 13",
-  "angle": "recruitment -> rules -> pressure -> the cost -> getting out through intervention programs (documentary, no glorifying)",
+  "slug": "shrink-half-size-every-day",
+  "topic": "You Shrank to Half Your Size Every Day",
+  "angle": "Cold open riding a housefly like a fighter jet across your living room -> rewind to Day 1 at 6 feet tall -> Day 2 at 3 feet where doorknobs feel like mountains -> Day 4 at 9 inches battling your own housecat like a kaiju -> Day 6 at 2 inches crossing a carpet jungle -> Day 8 smaller than a grain of rice where a single drop of water acts like a giant bouncy ball -> Day 11 microscopic scale watching dust mites like elephants -> Day 14 quantum scale weirdness before the shrink ray finally reverses.",
   "status": "todo"
  },
  {
-  "slug": "lost-in-the-amazon",
-  "topic": "Lost in the Amazon",
-  "angle": "separated from the group -> day 1 to day 40; real survival stories",
+  "slug": "grow-1-foot-taller-every-day",
+  "topic": "You Grew 1 Foot Taller Every Day",
+  "angle": "Cold open using the Golden Gate Bridge as a balance beam on Day 100 -> rewind to Day 1 bumping your head on doorways at 7 feet -> Day 5 ducking under traffic lights at 11 feet -> Day 15 peeking into 3rd-floor apartment windows -> Day 30 towering over trees and needing a swimming pool as a bathtub -> Day 60 the square-cube law problem: how much food and bone strength it takes -> Day 100 stepping across cities in three strides.",
   "status": "todo"
  },
  {
-  "slug": "drug-mule-caught",
-  "topic": "Caught as a Drug Mule at the Airport",
-  "angle": "the arrest, the charges, the sentence, and the people who recruit mules (no how-to)",
+  "slug": "every-lie-becomes-true",
+  "topic": "Every Small Lie You Told Came True",
+  "angle": "Cold open accidentally saying 'I could eat a horse' and scrambling to stop chaos -> rewind to Hour 1 saying 'My dog ate my homework' and watching your dog suddenly crave math worksheets -> Hour 4 saying 'I'm literally freezing' and turning your bedroom into Antarctica -> Day 2 trying to game the system with 'I have a million dollars in my pocket' -> Day 5 realizing hyperbole and sarcasm count too -> Day 10 speaking only ultra-literal sentences -> Day 14 using one carefully worded sentence to fix the world.",
   "status": "todo"
  },
  {
-  "slug": "north-korea-escape",
-  "topic": "Escaped North Korea",
-  "angle": "the river crossing -> China -> the underground route -> freedom; real defector data",
+  "slug": "clone-yourself-every-morning",
+  "topic": "You Woke Up With One Extra Clone Every Morning",
+  "angle": "Cold open with 100 identical versions of you arguing over who has to do the dishes -> rewind to Day 1 with 1 clone splitting chores and school/work -> Day 5 running a 5-person pit crew for your own morning routine -> Day 15 running out of beds, food, and toothbrushes -> Day 30 forming a mini-town where every clone develops a slightly different hobby -> Day 60 organizing a global logistics network of yous -> Day 100 the hilarious election for 'Prime You'.",
   "status": "todo"
  },
  {
-  "slug": "cult-member",
-  "topic": "Raised in a Cult",
-  "angle": "birth -> rules -> doubt -> escape -> life after (no real group named)",
+  "slug": "never-need-sleep-again",
+  "topic": "You Never Needed Sleep Again",
+  "angle": "Cold open mastering 12 languages, 6 instruments, and a robotics lab by Year 3 -> rewind to Night 1 staring at the ceiling at 3 AM with 100% energy -> Week 1 gaining 56 extra hours and beating every game you own -> Month 1 realizing how quiet and strange the 2 AM–5 AM world is -> Month 6 hitting boredom burnout and discovering why the brain normally uses sleep to reset memory -> Year 1 building a secret night-owl empire -> Year 5 living 1.5 lifetimes inside one.",
   "status": "todo"
  },
  {
-  "slug": "trapped-in-mine",
-  "topic": "Trapped in a Collapsed Mine",
-  "angle": "collapse -> darkness -> day 17 -> the drill breaks through; based on real rescues",
+  "slug": "see-10-seconds-into-future",
+  "topic": "Your Future Vision Doubled Every Day (1s -> 10 Years)",
+  "angle": "Cold open dodging 50 dodgeballs blindfolded without moving a step -> rewind to Day 1 seeing 1 second ahead and never stubbing your toe -> Day 3 seeing 4 seconds ahead and becoming unbeatable at ping pong -> Day 6 seeing 30 seconds ahead and winning every trivia show -> Day 10 seeing 10 minutes ahead and preventing traffic jams -> Day 15 seeing 5 hours ahead -> Day 20 seeing a full week ahead and realizing changing the future creates instant plot twists.",
   "status": "todo"
  },
  {
-  "slug": "war-zone-civilian",
-  "topic": "A Civilian in a War Zone",
-  "angle": "the first night of shelling -> shortages -> evacuation -> refugee",
+  "slug": "objects-you-touch-double",
+  "topic": "Everything You Touched With Your Right Hand Doubled",
+  "angle": "Cold open accidentally high-fiving a pizza slice and flooding the street with pepperoni -> rewind to Hour 1 tapping a $20 bill and getting $40 -> Hour 3 wearing an oven mitt on your right hand for safety -> Day 2 doubling rare collectibles and crashing the trading card market -> Day 5 tripping and slapping the living room couch -> Day 10 accidentally touching the ground and worrying about duplicating planet Earth -> Day 14 mastering the oven-mitt superhero life.",
   "status": "todo"
  },
  {
-  "slug": "mob-informant",
-  "topic": "Became a Mafia Informant",
-  "angle": "the deal -> wearing a wire -> the trial -> a new identity",
+  "slug": "gravity-switches-direction-every-hour",
+  "topic": "Gravity Switched Direction Every Hour",
+  "angle": "Cold open eating soup taped to the ceiling while cars roll sideways down skyscrapers -> rewind to Hour 1 when gravity tilts 90 degrees left -> Hour 2 walking on office walls like a parkour ninja -> Hour 3 upside-down gravity where trees act like monkey bars -> Hour 6 cities redesigning streets into 360-degree padded tubes -> Hour 12 oceans sloshing into mega-waves -> Hour 24 humanity mastering magnetic boots and 4-wall architecture.",
   "status": "todo"
  },
  {
-  "slug": "hostage-negotiation",
-  "topic": "Taken Hostage in a Bank",
-  "angle": "the first minute -> negotiators -> hours -> the resolution; how standoffs really end",
+  "slug": "hear-every-animal-talk",
+  "topic": "You Unlocked Animal Translation Level 1 to Level 10",
+  "angle": "Cold open negotiating a peace treaty between 400 neighborhood squirrels -> rewind to Level 1 understanding your dog (90% snacks, 10% squirrels) -> Level 3 hearing pigeons roast human fashion -> Level 5 ants running a strict corporate empire in your kitchen -> Level 7 dolphins gossiping across entire oceans -> Level 9 realizing bees have a full GPS dance internet -> Level 10 becoming Earth's accidental ambassador to every species.",
   "status": "todo"
  },
  {
-  "slug": "prison-riot",
-  "topic": "Inside a Prison Riot",
-  "angle": "the spark -> hours of chaos -> the retake -> aftermath (nothing graphic)",
+  "slug": "stuck-in-24-hour-time-loop",
+  "topic": "You Were Stuck in the Same Day For 1,000 Loops",
+  "angle": "Cold open on Loop 847 catching a falling coffee mug behind your back while playing piano -> rewind to Loop 1 confused why Tuesday restarted -> Loop 10 spending the day eating every dessert in town -> Loop 50 memorizing every traffic light and conversation -> Loop 200 learning piano, cooking, and skydiving -> Loop 500 investigating the weird glitch that started the loop -> Loop 1,000 finally breaking free into Wednesday.",
   "status": "todo"
  },
  {
-  "slug": "identity-stolen",
-  "topic": "Had Your Identity Stolen",
-  "angle": "one data breach -> drained accounts -> years of cleanup; real fraud numbers",
+  "slug": "stats-screen-in-real-life",
+  "topic": "You Woke Up With a Real-Life Video Game Level System",
+  "angle": "Cold open at Level 99 glowing with a golden aura just from folding laundry -> rewind to Level 1 seeing floating XP bars over boring chores -> Level 5 realizing brushing teeth gives +10 XP and jogging gives +50 XP -> Level 15 grinding speed and charisma stats -> Level 30 unlocking absurd passive perks like 'Never Lose Keys' -> Level 60 accidentally triggering a secret boss quest -> Level 99 deciding whether to prestige back to Level 1.",
   "status": "todo"
  },
  {
-  "slug": "stranded-in-desert",
-  "topic": "Stranded in the Desert",
-  "angle": "car breaks down -> no water -> day 3 -> rescue; real survival limits",
-  "status": "todo"
- },
- {
-  "slug": "homeless-at-18",
-  "topic": "Homeless at 18",
-  "angle": "aging out -> shelters -> working while homeless -> housing; real data",
-  "status": "todo"
- },
- {
-  "slug": "shipwreck-island",
-  "topic": "Shipwrecked on an Island",
-  "angle": "the wreck -> water -> shelter -> signal -> rescue",
+  "slug": "1-percent-better-every-day",
+  "topic": "You Actually Got 1% Better at Everything Every Single Day",
+  "angle": "Cold open on Day 365 being 37.8x better than everyone on Earth at literally every skill -> rewind to Day 1 where 1% is completely invisible -> Day 30 (1.35x) friends noticing you suddenly never miss a free throw -> Day 100 (2.7x) running a 2-minute mile -> Day 200 (7.3x) reading entire books in minutes -> Day 300 (19.8x) compound math going vertical -> Day 365 the mind-blowing power of exponential compounding.",
   "status": "todo"
  }
 ]

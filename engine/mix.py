@@ -115,7 +115,7 @@ STYLE = getattr(CUES, 'MUSIC', None) or _CH.get('music') or 'thriller'
 
 
 def _is_close(s):
-    return bool(s.get('close')) or s['level'] > 10
+    return bool(s.get('close'))
 
 
 first = T['scenes'][0]

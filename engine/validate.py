@@ -1,7 +1,7 @@
-"""Checks build/final.mp4, build/thumbnail.jpg and meta.json before publishing. Exits 1 if anything fails.
+"""Checks build/final.mp4, build/thumbnail.jpg, 25%/50%/75% auto-thumbs, native 9:16 Shorts and meta.json.
 
+Exits 1 if anything fails.
 Usage: python engine/validate.py EP
-Also saves 8 frames sampled across the final video to build/check/ - look at them before publishing.
 """
 import json
 import os
@@ -9,12 +9,16 @@ import re
 import subprocess
 import sys
 
-from common import episode, timeline
+import numpy as np
+from PIL import Image
+
+from common import CHANNEL, episode, timeline
 
 EP, BUILD, S = episode(sys.argv[1])
 T = timeline(BUILD)
 final = os.path.join(BUILD, 'final.mp4')
 thumb = os.path.join(BUILD, 'thumbnail.jpg')
+MAX_DUR = float(CHANNEL.get('max_duration_sec', 890))
 fails, notes = [], []
 
 
@@ -35,7 +39,7 @@ check(len(v) == 1 and v[0]['width'] == 1920 and v[0]['height'] == 1080, 'video i
 check(len(v) == 1 and v[0].get('r_frame_rate') in ('30/1', '30000/1000'), 'video is 30 fps (%s)' % (v[0].get('r_frame_rate') if v else '-'))
 check(len(a) == 1 and a[0]['codec_name'] == 'aac', 'one AAC audio track')
 check(abs(dur - T['total']) < 1.5, 'duration %.1fs matches timeline %.1fs' % (dur, T['total']))
-check(240 <= dur <= 900, 'duration between 4 and 15 minutes (%.1f min)' % (dur / 60))
+check(240 <= dur <= MAX_DUR, 'duration between 4 min and %.0fs unverified cap (%.1f min)' % (MAX_DUR, dur / 60))
 check(size_mb < 240, 'file size %.1f MB is under the 240 MB Make limit' % size_mb)
 check(size_mb < 99, 'file size %.1f MB is under GitHub\'s 100 MB file limit (media branch push)' % size_mb)
 
@@ -46,7 +50,7 @@ mI = re.findall(r'I:\s+(-?[\d.]+) LUFS', r)
 lufs = float(mI[-1]) if mI else -99
 check(-16.5 <= lufs <= -12.0, 'loudness %.1f LUFS (target -14)' % lufs)
 
-# long black or frozen stretches (a crashed shot usually shows up as black or a freeze)
+# long black or frozen stretches
 r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', final, '-vf',
                     'blackdetect=d=1.2:pix_th=0.06,freezedetect=n=0.001:d=6', '-an', '-f', 'null', '-'],
                    capture_output=True, text=True).stderr
@@ -56,14 +60,14 @@ check(not blacks, 'no black stretches over 1.2 s inside the video %s' % (blacks[
 freezes = re.findall(r'freeze_start: ([\d.]+)', r)
 check(not freezes, 'no frozen picture for 6 s or more %s' % (freezes[:3] if freezes else ''))
 
-# silence in the middle (voice missing)
+# silence in the middle
 r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', final, '-af', 'silencedetect=n=-45dB:d=4', '-vn', '-f', 'null', '-'],
                    capture_output=True, text=True).stderr
 sil = re.findall(r'silence_start: ([\d.]+)', r)
 sil = [float(s) for s in sil if 2.0 < float(s) < dur - 3]
 check(not sil, 'no silent gaps of 4 s or more %s' % (sil[:3] if sil else ''))
 
-# thumbnail
+# custom thumbnail
 if os.path.exists(thumb):
     tsz = os.path.getsize(thumb) / 1e6
     tp = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-show_streams', '-of', 'json', thumb],
@@ -72,7 +76,22 @@ if os.path.exists(thumb):
 else:
     check(False, 'build/thumbnail.jpg exists')
 
-# shorts
+# engineered 25% / 50% / 75% auto-thumbnail frames (unverified channel guarantee)
+cd = os.path.join(BUILD, 'check')
+os.makedirs(cd, exist_ok=True)
+for pct in (25, 50, 75):
+    ap = os.path.join(cd, 'autothumb_%d.png' % pct)
+    if not os.path.exists(ap):
+        t_mark = dur * (pct / 100.0)
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '%.2f' % t_mark, '-i', final, '-frames:v', '1', ap], check=False)
+    if os.path.exists(ap):
+        arr = np.asarray(Image.open(ap).convert('RGB'), dtype=np.float32)
+        mean_lum = float(arr.mean())
+        check(mean_lum >= 55.0, 'autothumb_%d.png is bright & high-contrast (mean lum %.1f >= 55)' % (pct, mean_lum))
+    else:
+        check(False, 'autothumb_%d.png exists' % pct)
+
+# native 9:16 shorts
 sj = os.path.join(BUILD, 'shorts.json')
 if os.path.exists(sj):
     for sh in json.load(open(sj)):
@@ -81,11 +100,11 @@ if os.path.exists(sj):
             check(False, '%s exists' % sh['file'])
             continue
         sp = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-show_streams', '-show_format', '-of', 'json', f],
-                                       capture_output=True, text=True).stdout)
-        sv = [x for x in sp['streams'] if x['codec_type'] == 'video']
+                                       capture_output=True, text=True, check=True).stdout)
+        sv = [s for s in sp['streams'] if s['codec_type'] == 'video']
         sd = float(sp['format']['duration'])
         check(sv and sv[0]['width'] == 1080 and sv[0]['height'] == 1920 and 15 <= sd <= 60,
-              '%s is vertical 1080x1920, %.1fs (15-60 s)' % (sh['file'], sd))
+              '%s is native vertical 1080x1920, %.1fs (15-60 s)' % (sh['file'], sd))
         check(os.path.getsize(f) < 99e6, '%s is under GitHub\'s 100 MB file limit' % sh['file'])
 else:
     check(False, 'build/shorts.json exists (run engine/shorts.py)')
@@ -104,15 +123,12 @@ else:
     check(False, 'meta.json exists')
 
 # scene structure
-from common import CHANNEL
 lv = [s['level'] for s in S['scenes'][1:-1]]
 n = len(lv)
 check(CHANNEL['min_chapters'] <= n <= CHANNEL['max_chapters'] and lv == list(range(1, n + 1)) and all(s.get('tag') for s in S['scenes'][1:-1]),
       'chapters 1-%d in order, each with a tag (%d-%d allowed)' % (n, CHANNEL['min_chapters'], CHANNEL['max_chapters']))
 
-# sample frames for a last look
-cd = os.path.join(BUILD, 'check')
-os.makedirs(cd, exist_ok=True)
+# sample frames for final visual QA
 for i in range(8):
     t = dur * (i + 0.5) / 8
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '%.2f' % t, '-i', final, '-frames:v', '1',

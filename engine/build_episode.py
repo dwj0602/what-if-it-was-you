@@ -44,6 +44,10 @@ QUIT_BODY_RE = re.compile(
     r'\b(weight|calorie|calories|belly|slim|slimmer|skinny|diet|dieting|pounds|lbs|kilos|body fat|burn fat|waist|six-pack|glow[- ]up)\b',
     re.I,
 )
+WHAT_IF_UNSAFE_RE = re.compile(
+    r'\b(cartel|fentanyl|cocaine|heroin|meth|methamphetamine|overdose|selling drugs|drug dealer|gang|king von|hazing|frat|suicide|self-harm|murder|homicide)\b',
+    re.I,
+)
 LANGS = ('es', 'pt', 'hi', 'fr', 'de')
 
 
@@ -90,11 +94,14 @@ def channel_rules_text():
             '- Line 1 of EVERY chapter names the machine/subject in plain words so each Short stands alone.\n'
         )
     return (
-        'CHANNEL: What If It Was You ("What If You Were ___?", second-person immersive survival/scenario).\n'
-        'CONTENT RULES:\n'
-        '- Real, sourced physics, biology, safety, or historical facts (list >= 3 authoritative sources/URLs in meta.sources).\n'
-        '- Vivid second-person storytelling ("You wake up...", "Your heart rate jumps..."). No gore or self-harm.\n'
-        '- Line 1 of EVERY chapter names the scenario/subject in plain words so each Short stands alone.\n'
+        'CHANNEL: What If It Was You (2026 Stick-Figure "What If You..." Escalating Stories, modeled on @ConChaser, @DOOMPERK, @onesmallif).\n'
+        'CONTENT RULES (MANDATORY):\n'
+        '- 100% AD-SAFE: ZERO drugs, cartels, crime, gangs, hazing, violence, gore, self-harm, or real tragedies.\n'
+        '- 0-3s COLD-OPEN HOOK: Scene 0 MUST open IMMEDIATELY at the extreme end-state payoff ("By Day 30, you accidentally flick a city bus into orbit..."), then rewind ("Wait. Rewind to Day 1...")!\n'
+        '- ESCALATING LADDER (8-10 chapters): Each chapter escalates by an order of magnitude (Day 1 -> Day 3 -> Day 7 -> Day 14 -> Day 21 -> Day 30, or Hour 1 -> Hour 30, or 10x -> 1,000,000x) with concrete physics, math, and relatable everyday comedy/chaos, ending with a DISTINCT clever twist/payoff unique to this episode.\n'
+        '- TARGET DURATION: 11:00 to 14:30 (660-870 seconds, hard cap 890s under YouTube unverified 15-min limit). Write 8-10 rich chapters with 14-18 punchy, fast-paced spoken lines per chapter (~1,700-2,050 words total).\n'
+        '- Real, sourced physics/math/science/psychology facts (list >= 3 real authoritative sources/URLs in meta.sources).\n'
+        '- Line 1 of EVERY chapter names the scenario and current level in plain words so each native 9:16 Short stands alone.\n'
     )
 
 
@@ -125,11 +132,11 @@ def engagement_rules_text():
             'hold it for a line or two, then reveal the hidden mechanism with an X-ray cutaway ("wait, THAT\'s how it works?"). '
             'Mark these chapters "beat": "xray_reveal". Favour the most extreme, surprising mechanisms in the machine.\n'
         )
-    return common + (DOOR_RULES if IS_WHAT_IF else '') + (
-        '- DECISION GAMES: in 2 or 3 chapters, put the viewer in the driver\'s seat with a real choice and a visible countdown '
-        '("You have 10 seconds. Door A or Door B?"), then reveal what actually happens and why, with the real fact behind it. '
-        'Ask viewers to comment their choice once in the video. Mark those chapters "beat": "decision" and put the two options '
-        'in "choices": ["A: ...", "B: ..."]. No gore, and never a choice that rewards something dangerous.\n'
+    return common + (
+        '- ESCALATING MULTIPLIER LADDER: Every chapter MUST show a clear numeric/scale jump in its "tag" (e.g. "DAY 1", "DAY 4", "DAY 10", "DAY 30" or "HOUR 1", "HOUR 12", "HOUR 30") and escalate both the comedy and the real-world physics/math stakes.\n'
+        '- DISTINCT PAYOFF ENDING: Never reuse a generic ending. The final chapter resolves the premise with a surprising physics/paradox twist and asks viewers how far they would make it.\n'
+        '- AUTO-THUMBNAIL PAYOFF BEATS: Include top-level "auto_thumb_beats" with 3 objects (for 25%, 50%, 75% of the video), each having {"badge": "DAY 7", "headline": "1,000X STRONGER", "theme": "day|gold|comic|sunset|city|lab", "pose": "flex|lift|celebrate|run|fly", "expression": "hero|determined|shocked|smug", "prop": "car|weight|money|clock"}.\n'
+        '- SHORT HOOK HEADERS: For every chapter listed in "shorts", include a punchy 4-7 word uppercase "short_hook" (e.g. "10X STRONGER EVERY SINGLE DAY") for the native 9:16 vertical Short header.\n'
     )
 
 DOOR_RULES = (
@@ -286,10 +293,16 @@ def validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
         script['thumb'] = {'left': [ch_ids[0], 6.0], 'right': [ch_ids[-1], 6.0], 'word': topic_obj['topic'].upper()[:18]}
 
     if IS_WHAT_IF:
-        errors += door_errors(script)
-        # 1 long + 2 door endings + 3 chapter Shorts: the same 6 uploads a day as before (YouTube's limit)
-        script['shorts'] = [x for x in script.get('shorts', []) if x != ch_ids[-1]][:3]
-        script['shorts_count'] = 3
+        spoken_all = ' '.join(ln[0] for sc in scenes for ln in sc['lines'])
+        meta_all = ' '.join([str(meta.get('title', '')), str(meta.get('description', '')), str(topic_obj.get('topic', ''))])
+        unsafe_hits = sorted({m.group(0).lower() for m in WHAT_IF_UNSAFE_RE.finditer(spoken_all + ' ' + meta_all)})
+        if unsafe_hits:
+            errors.append('AD-SAFE RULE: forbidden crime/drug/unsafe terms found: %s' % unsafe_hits)
+        # 4 standalone native 9:16 vertical Shorts per episode
+        script['shorts'] = [x for x in script.get('shorts', []) if x in ch_ids][:4]
+        if len(script['shorts']) < min(4, len(ch_ids)):
+            script['shorts'] = ch_ids[:min(4, len(ch_ids))]
+        script['shorts_count'] = len(script['shorts'])
 
     title = str(meta.get('title', '')).strip()
     if not (10 <= len(title) <= 100) or '<' in title or '>' in title:
@@ -578,8 +591,12 @@ from scenekit import *
 - Never draw captions, the HUD or fact cards, and never call hud, fact_card, caption_chunks or draw_caption:
   render.py adds them on top of your drawing. Spoken words are not available inside scenes.py; put the scene's
   text straight into your code as string literals.
-- Every scene: 2-4 animated shots with a visual change every 15-20 seconds. Keep the captions zone (bottom center, y > 900)
-  and the HUD zone (top-left, x < 640 and y < 130) clear. Never crash for any t >= 0. Plain ASCII only in the code.
+- STICK-FIGURE VISUAL STYLE (MANDATORY):
+  * ZERO empty black/dark backgrounds! Every single shot MUST begin with sky_backdrop(c, t, theme=...) (themes: 'day', 'sunset', 'city', 'lab', 'gold', 'comic', 'space', 'mint') and vibrant stylized props.
+  * Draw our expressive rigged stick-figure protagonist in EVERY shot using stickman(c, x, y, h=320, pose=..., t=t, expression=..., accessory=..., aura=...) from stickkit (already imported via scenekit).
+  * Use dynamic props (prop_car, prop_money_stack, prop_clock, prop_weight, prop_meter, prop_speech_bubble, radial_burst, escalation_badge) with camera pan/zoom (cam(c, fx, fy, z, ox, oy)) so visuals escalate dramatically!
+  * FAST PACING: visual beat change (camera zoom, pose swap, expression swap, prop pop, or shot cut) every 2-3 seconds — NEVER a static frame!
+  * Keep the captions zone (bottom center, y > 900) and top-left HUD zone (x < 640 and y < 130) clear. Never crash for any t >= 0. Plain ASCII only in the code.
 - Draw each scene's "beat" when it has one: "decision" = the two choices as big cards with a 10-to-0 countdown ring;
   "level_unlocked" = a bold LEVEL UNLOCKED / DAY badge pop with a progress bar; "xray_reveal" = an X-ray sweep that
   uncovers the hidden mechanism; "brain_trick" = the illusion or test itself, full frame, with a short on-screen timer;
@@ -966,7 +983,7 @@ def main():
     qa_results.append(run_vision_qa(
         'every_short_preview',
         f'Inspect every vertical YouTube Short preview for "{meta["title"]}". '
-        'Check: centered 16:9 frame over blurred background, legible top title, bottom callout visible, '
+        'Check: full-bleed native 9:16 vertical stick-figure animation (NOT a letterboxed 16:9 crop), bold legible top hook header, vibrant stick-figure protagonist & props, big readable word-highlight captions above the bottom safe zone, '
         'no clipped/overlapping text, and no blank/corrupt frames.',
         [short_sheet] if short_sheet else short_previews,
     ))
@@ -980,7 +997,7 @@ def main():
         thumb_qa = run_vision_qa(
             'thumbnail_try_%d' % t_try,
             f'Inspect this 1280x720 YouTube thumbnail for "{meta["title"]}". '
-            'Check: high visual contrast, bold legible text clear of YouTube bottom-right duration badge, '
+            'Check: bright vibrant stick-figure split composition, high visual contrast, bold legible text clear of YouTube bottom-right duration badge, '
             'no overlapping/garbled text, and compelling split composition. For a thumbnail, text in the bottom-right '
             'corner (under YouTube\'s duration badge) or text too small to read on a phone is also a BLOCKER. '
             f'TOPIC MATCH: the artwork must show THIS topic, "{topic_obj["topic"]}". If either half shows imagery that '
