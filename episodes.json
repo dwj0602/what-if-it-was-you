@@ -52,5 +52,14 @@
   "publish_at_local": "Mon Dec 21 2026 03:00 PM ET",
   "duration_s": 409.2,
   "created_at": "2026-12-19T12:56:07Z"
+ },
+ {
+  "episode": 7,
+  "slug": "10x-stronger-every-day",
+  "title": "What If You Got 10x Stronger Every Day For Thirty Days",
+  "publish_at": "2026-12-23T20:00:00Z",
+  "publish_at_local": "Wed Dec 23 2026 03:00 PM ET",
+  "duration_s": 569.4,
+  "created_at": "2026-12-21T09:05:46Z"
  }
 ]

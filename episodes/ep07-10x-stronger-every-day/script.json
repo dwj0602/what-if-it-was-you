@@ -1,0 +1,590 @@
+{
+ "episode": 7,
+ "slug": "10x-stronger-every-day",
+ "topic": "You Got 10x Stronger Every Day",
+ "title": "What If You Got 10x Stronger Every Day For Thirty Days",
+ "short_kicker": "TEN TIMES STRONGER EVERY SINGLE DAY",
+ "next_topic": "You Could Pause Time, But Only While Holding Your Breath",
+ "shorts": [
+  "c1",
+  "c3",
+  "c5",
+  "c7"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "INFINITE",
+  "left_label": "DAY 1",
+  "right_label": "CHOICE"
+ },
+ "doors": {
+  "A": {
+   "label": "Embrace the void",
+   "title": "What Happened When You Stopped Touching the Earth Forever",
+   "lines": [
+    [
+     "You picked Door A: you severed all contact with the ground and floated."
+    ],
+    [
+     "Without friction, your leg kicks accelerated your body past orbital velocity."
+    ],
+    [
+     "You became a permanent satellite orbiting a planet too fragile to touch."
+    ],
+    [
+     "Every few months, astronauts spotted a tiny silhouette waving from deep space."
+    ],
+    [
+     "You never needed a rocket ship again, because your own muscles were the engine."
+    ],
+    [
+     "And yet, drifting in the quiet dark, you wondered what gravity felt like."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Build the anchor",
+   "title": "How You Built a Mountain of Solid Diamond to Hold Your Weight",
+   "lines": [
+    [
+     "You picked Door B: you forged an anchor out of compressed bedrock."
+    ],
+    [
+     "By squeezing carbon dust with your bare hands, you created pure diamond plates."
+    ],
+    [
+     "You stood on a titanium platform anchored straight to the Earth's molten core."
+    ],
+    [
+     "It was the only surface dense enough to handle a footstep weighing forty tons."
+    ],
+    [
+     "You lived life in slow motion, frozen like a statue to prevent a catastrophe."
+    ],
+    [
+     "Until a butterfly landed on your shoulder and nearly shattered the continent."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By Day 30, you accidentally flick a city bus into orbit."
+    ],
+    [
+     "Rewind to Day 1."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "DAY 1",
+   "name": "The Pickle Jar",
+   "short_hook": "DAY ONE STRUGGLING WITH A JAR",
+   "fact": "Average human grip strength is about seventy to ninety pounds.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day 1 of getting ten times stronger every single day, you struggled with a pickle jar."
+    ],
+    [
+     "Your wrists burned with lactic acid as you twisted the stubborn metal lid."
+    ],
+    [
+     "It felt like an ordinary Tuesday morning in your quiet suburban kitchen."
+    ],
+    [
+     "You finally popped the seal with a pathetic grunt and ate a single gherkin."
+    ],
+    [
+     "Nothing seemed out of the ordinary, and your muscles felt slightly sore."
+    ],
+    [
+     "You went to work, completely unaware of the exponential nightmare waiting for tomorrow."
+    ],
+    [
+     "Biology class taught you that human fibers break down and rebuild stronger."
+    ],
+    [
+     "But nobody mentioned what happens when the multiplier hits ten."
+    ],
+    [
+     "You went to sleep feeling a strange warmth buzzing inside your forearms."
+    ],
+    [
+     "Your bones felt denser, heavier, like they were slowly turning into iron bars."
+    ],
+    [
+     "The alarm clock rang at seven, and your hand reached out to smash it."
+    ],
+    [
+     "You slapped the plastic snooze button with a normal morning sluggishness."
+    ],
+    [
+     "Except the alarm clock didn't just stop ringing."
+    ],
+    [
+     "It vanished into a cloud of pink dust before you even registered the impact."
+    ],
+    [
+     "You stared at your palm, wondering why your bedside table had a jagged crater."
+    ],
+    [
+     "That was when the real numbers started clicking into place."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 3",
+   "name": "The Doorknob Disaster",
+   "short_hook": "DAY THREE RIPPING OFF DOORKNOBS",
+   "fact": "Brass doorknobs require about twenty pounds of torque to turn.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "By Day 3, your strength had multiplied to one thousand pounds of raw force."
+    ],
+    [
+     "You grabbed your bedroom doorknob with casual, sleepy morning impatience."
+    ],
+    [
+     "The solid brass sphere didn't turn in your hand."
+    ],
+    [
+     "Instead, the entire mechanism sheared off the wooden door like wet cardboard."
+    ],
+    [
+     "You stood in the hallway holding a twisted metal knob with a confused expression."
+    ],
+    [
+     "Trying to fix it, you pushed the knob back in and punched clean through the drywall."
+    ],
+    [
+     "Your arm disappeared up to the elbow inside the load-bearing stud."
+    ],
+    [
+     "Panic set in as you tried to pull your arm back out."
+    ],
+    [
+     "You accidentally ripped a four-foot chunk of plaster straight off the wall."
+    ],
+    [
+     "Dust filled the hallway while your cat hissed and sprinted under the sofa."
+    ],
+    [
+     "You tiptoed to the bathroom, terrified to touch the porcelain sink."
+    ],
+    [
+     "Brushing your teeth nearly cracked the mirror from the vibrations of your grip."
+    ],
+    [
+     "You realized every single routine action was now a high-stakes demolition derby."
+    ],
+    [
+     "And tomorrow, the multiplier was multiplying again."
+    ],
+    [
+     "You walked outside to get the newspaper, stepping gingerly on the porch."
+    ],
+    [
+     "Your left foot touched the concrete step and triggered a miniature earthquake."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 7",
+   "name": "Cracking Concrete",
+   "short_hook": "DAY SEVEN EVERY STEP CRACKS CONCRETE",
+   "fact": "Standard sidewalk concrete can withstand about four thousand psi.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "By Day 7, you weighed the same, but your muscles exerted ten thousand pounds per step."
+    ],
+    [
+     "Every walk down the driveway left deep footprints like you were walking on mud."
+    ],
+    [
+     "Except the mud was reinforced concrete and asphalt."
+    ],
+    [
+     "Neighbors poked their heads out of windows to watch you clumping down the street."
+    ],
+    [
+     "You tried to jog lightly, and each stride launched you thirty feet into the air."
+    ],
+    [
+     "Landing felt like a bomb going off beneath your sneakers."
+    ],
+    [
+     "Cars stopped at intersections, drivers staring in absolute disbelief at the craters."
+    ],
+    [
+     "You waved apologetically and accidentally tore a branch off a nearby oak tree."
+    ],
+    [
+     "The branch weighed two tons, but you caught it like a feather."
+    ],
+    [
+     "Realizing you were a walking seismic hazard, you tried to hail a taxi."
+    ],
+    [
+     "You tapped the cab's roof to get the driver's attention."
+    ],
+    [
+     "The roof caved in like a tin can, trapping the startled driver inside."
+    ],
+    [
+     "You apologized wildly, grabbed the front bumper, and hoisted the entire car."
+    ],
+    [
+     "Lifting a three-ton sedan felt lighter than holding an empty soda can."
+    ],
+    [
+     "You set the crushed taxi back down with extreme, millimeter-precise gentleness."
+    ],
+    [
+     "The driver climbed out through the window and ran away screaming."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 12",
+   "name": "Sonic Sneezes",
+   "short_hook": "DAY TWELVE SNEEZING CAUSES SONIC BOOMS",
+   "fact": "A human sneeze can expel air droplets at over one hundred miles per hour.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "By Day 12, your body was generating force equivalent to a heavy industrial press."
+    ],
+    [
+     "A stray speck of dust drifted past your nose while you walked in the park."
+    ],
+    [
+     "You felt the tickle building deep inside your chest cavity."
+    ],
+    [
+     "You tried to suppress it, but the pressure was too immense to hold back."
+    ],
+    [
+     "When you sneezed, the air compressed faster than the speed of sound."
+    ],
+    [
+     "A visible shockwave blasted outward in a three-hundred-foot cone."
+    ],
+    [
+     "Every park bench within fifty yards shattered into toothpicks."
+    ],
+    [
+     "Pigeons were instantly accelerated into low-earth orbit by the sheer blast of wind."
+    ],
+    [
+     "Windows across three city blocks imploded simultaneously into sparkling glass shards."
+    ],
+    [
+     "Car alarms wailed in unison across the entire neighborhood skyline."
+    ],
+    [
+     "You stood frozen in a barren clearing where a playground used to be."
+    ],
+    [
+     "Sirens began wailing in the distance, responding to your accidental artillery strike."
+    ],
+    [
+     "You knew you had to escape before the authorities cordoned off the entire sector."
+    ],
+    [
+     "You crouched down to leap over a six-foot chain-link fence."
+    ],
+    [
+     "You miscalculated your launch force and cleared three entire city blocks."
+    ],
+    [
+     "Mid-air, you realized the physics were getting dangerously out of hand."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DAY 18",
+   "name": "Holding Buildings",
+   "short_hook": "DAY EIGHTEEN HOLDING YOUR BREATH",
+   "fact": "The Empire State Building weighs approximately 365,000 tons.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "By Day 18, you could bench-press mountains, but breathing required absolute concentration."
+    ],
+    [
+     "Every time your chest expanded, your ribcage exerted millions of pounds of outward force."
+    ],
+    [
+     "Taking a deep breath threatened to push nearby apartment buildings apart."
+    ],
+    [
+     "You walked through the financial district holding your breath for twenty minutes at a time."
+    ],
+    [
+     "Your face turned purple, veins bulging like braided steel cables under your skin."
+    ],
+    [
+     "A sudden construction crane collapse dropped a steel girder directly toward a family."
+    ],
+    [
+     "Instinct took over, and you exhaled sharply to lunge forward."
+    ],
+    [
+     "The breath alone blew the multi-ton falling girder back into the clouds."
+    ],
+    [
+     "Unfortunately, the back-blast of your exhale also blew the front off a bank."
+    ],
+    [
+     "Vault doors swung open as gold bars spilled out onto the pavement."
+    ],
+    [
+     "Crowds pointed phones at you, capturing your glowing, hyper-dense physique."
+    ],
+    [
+     "You needed to find an empty desert before your next strength multiplier kicked in."
+    ],
+    [
+     "Because tomorrow, your footsteps wouldn't just crack concrete."
+    ],
+    [
+     "They would start splitting the tectonic plates beneath your shoes."
+    ],
+    [
+     "You sprinted toward the horizon at Mach 4, trying not to sneeze again."
+    ],
+    [
+     "Each stride carved a trench three feet deep into the continental crust."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 25",
+   "name": "Escaping Earth",
+   "short_hook": "DAY TWENTY FIVE JUMPING OUT OF ATMOSPHERE",
+   "fact": "Earth's escape velocity is roughly 25,000 miles per hour.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "By Day 25, you could lift Jupiter, making standing on solid ground impossible."
+    ],
+    [
+     "You stood in the middle of the Sahara Desert, completely alone and terrified."
+    ],
+    [
+     "You tried to test your vertical leap with just zero point zero one percent effort."
+    ],
+    [
+     "Your leg muscles twitched, releasing the energy of a hydrogen bomb."
+    ],
+    [
+     "The ground beneath you liquefied instantly into a glowing crater of magma."
+    ],
+    [
+     "You shot straight up through the troposphere like a bullet fired underwater."
+    ],
+    [
+     "Air resistance whistled past your ears, creating a plasma trail visible from space."
+    ],
+    [
+     "In three seconds, you punched entirely through Earth's atmosphere."
+    ],
+    [
+     "You floated in the black vacuum of space, looking down at the blue marble."
+    ],
+    [
+     "Without air resistance, your body drifted higher into the solar system."
+    ],
+    [
+     "Saturn gleamed in the distance, looking reachable with a single good kick."
+    ],
+    [
+     "You realized the terrifying curse of infinite strength."
+    ],
+    [
+     "You could never hug another human being without turning them into quarks."
+    ],
+    [
+     "You could never sit in a chair or sleep in a bed again."
+    ],
+    [
+     "And you still had five days left of the exponential multiplier."
+    ],
+    [
+     "As you fell back toward Earth like a meteor, you prepared for the final stage."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DAY 30",
+   "name": "Orbital Flick",
+   "short_hook": "DAY THIRTY FLICKING A BUS INTO ORBIT",
+   "fact": "A standard city bus weighs roughly twelve to fifteen tons empty.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "By Day 30, your strength was mathematically infinite, breaking the laws of physics."
+    ],
+    [
+     "You re-entered the atmosphere, landing softly in an empty desert with zero impact."
+    ],
+    [
+     "Because you had learned to compress your mass into a localized quantum singularity."
+    ],
+    [
+     "A lost city bus drove down a lonely highway cutting through the sand."
+    ],
+    [
+     "The driver lost control, veering directly toward where you stood."
+    ],
+    [
+     "You raised a single finger to stop the fifteen-ton vehicle."
+    ],
+    [
+     "Your finger gently flicked the front bumper of the moving bus."
+    ],
+    [
+     "The kinetic transfer was so absolute that the bus accelerated past escape velocity."
+    ],
+    [
+     "It sailed over the horizon, heading straight into a stable lunar orbit."
+    ],
+    [
+     "Inside, the confused passengers were suddenly floating in zero gravity."
+    ],
+    [
+     "You stood in the dust, realizing you could no longer touch anything in the universe."
+    ],
+    [
+     "Touching the air tore holes in the atmosphere."
+    ],
+    [
+     "Touching the ground threatened to split the planet in half."
+    ],
+    [
+     "You had become a god trapped in a cage of absolute, untouchable power."
+    ],
+    [
+     "Until you figured out the bizarre trick to switch the infinite multiplier off."
+    ],
+    [
+     "And the universe held its breath to see what you would choose next."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "CHOICE",
+   "name": "The Final Paradox",
+   "short_hook": "THE FINAL PARADOX OF INFINITE STRENGTH",
+   "fact": "A black hole's event horizon depends entirely on compressed mass.",
+   "fact_at": 3,
+   "beat": "door",
+   "lines": [
+    [
+     "By Day 30, your infinite strength created a paradox that could swallow the sun."
+    ],
+    [
+     "You stood at the edge of existence, holding the weight of reality in your hands."
+    ],
+    [
+     "Every muscle fiber hummed with enough energy to restart a dead star."
+    ],
+    [
+     "You could let go of the earth and float into the endless void forever."
+    ],
+    [
+     "Or you could build an anchor out of compressed bedrock to hold your weight."
+    ],
+    [
+     "Two distinct paths stretched before you into the uncertain future."
+    ],
+    [
+     "Choose your path now."
+    ],
+    [
+     "You have ten seconds."
+    ],
+    [
+     "Ten."
+    ],
+    [
+     "Nine."
+    ],
+    [
+     "Eight."
+    ],
+    [
+     "Seven."
+    ],
+    [
+     "Six."
+    ],
+    [
+     "Five."
+    ],
+    [
+     "Four."
+    ],
+    [
+     "Three."
+    ],
+    [
+     "Two."
+    ],
+    [
+     "One."
+    ],
+    [
+     "Both endings are waiting right now in the Shorts on this channel, Door A and Door B."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Next scenario",
+   "lines": [
+    [
+     "That is how far reality bends before it breaks."
+    ],
+    [
+     "Next up: You Could Pause Time, But Only While Holding Your Breath."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}
