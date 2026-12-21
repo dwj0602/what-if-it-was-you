@@ -107,20 +107,23 @@ if S.get('doors'):
     desc_doors = '\n'.join(lines).replace('PICK A DOOR. Both endings are Shorts on the channel: ' + SHORTS_TAB, 'PICK A DOOR. Both endings are Shorts:')
 title = M['title'].replace('<', '').replace('>', '')[:100]
 
-# Shorts: spread evenly over the two days until this channel's next video, 8 AM-9 PM New York (engine/schedule.py)
+# Shorts: approved fixed slots over the two days until this channel's next video, New York time (engine/schedule.py)
 shorts = []
 sj = os.path.join(BUILD, 'shorts.json')
 if os.path.exists(sj):
     have = json.load(open(sj))
     doors = [sh for sh in have if sh.get('door')]
     have = [sh for sh in have if not sh.get('door')]
-    for sh in doors:   # both door endings go live with the long video, so the countdown never points at nothing
-        sh['publish_at'] = publish_at.astimezone(UTC).strftime('%Y-%m-%dT%H:%M:%SZ')
-        sh['publish_at_local'] = publish_at.strftime('%a %b %d %I:%M %p ET')
+    # Door endings take the first slots of the approved plan (Door A 5 PM, Door B 7 PM on the publish day);
+    # the other Shorts take the slots after them (engine/schedule.py).
+    door_times = schedule.short_times(publish_at, len(doors) + len(have), NOW)[:len(doors)]
+    for sh, when in zip(doors, door_times):
+        sh['publish_at'] = when.astimezone(UTC).strftime('%Y-%m-%dT%H:%M:%SZ')
+        sh['publish_at_local'] = when.strftime('%a %b %d %I:%M %p ET')
         sh['description'] = (sh['description'] + '\n\nFull video and the other ending: ' + SHORTS_TAB).replace('<', '').replace('>', '')
         sh['title'] = sh['title'].replace('<', '').replace('>', '')[:100]
         shorts.append(sh)
-    for sh, when in zip(have, schedule.short_times(publish_at, len(have), NOW)):
+    for sh, when in zip(have, schedule.short_times(publish_at, len(have), NOW, skip=len(doors))):
         sh['publish_at'] = when.astimezone(UTC).strftime('%Y-%m-%dT%H:%M:%SZ')
         sh['publish_at_local'] = when.strftime('%a %b %d %I:%M %p ET')
         sh['description'] = sh['description'].replace('<', '').replace('>', '')

@@ -6,8 +6,8 @@ uploads are spread evenly across two days:
   day B (Dec 14, 16, 18 ...): Ten Levels Up and What Happens When You Quit
 A channel's day comes from its cycle anchor: any date two days apart from it is a posting day.
 
-Each video's Shorts are spread evenly across the two days until that channel's next video (8 AM to 9 PM), so every
-channel posts Shorts every day.
+Each video's Shorts go out in fixed slots across the two days until that channel's next video: 5, 7 and 9 PM on the
+publish day, then 12 (6 Shorts only), 4 and 7 PM the next day (approved Dec 21, 2026), so every channel posts Shorts every day.
 
 The build routine runs every night. RUNBOOK step 0 stops when the last video's publish_at is still in the future,
 so a video is built on the evening its predecessor goes public, Make uploads it at its next morning check, and it goes
@@ -61,25 +61,38 @@ def next_slot(now, log, episode, anchor, make_check, hour=15):
     raise RuntimeError('no free slot in 400 days')
 
 
-def short_times(publish_at, n, now):
-    """n Short times spread evenly over the 48 h from the video's publish time to the channel's next video,
-    on the hour between 8 AM and 9 PM New York time. A time less than 3 h from now moves a day later."""
-    start = publish_at.astimezone(NY)
-    grid = []
-    for k in range(0, 3):
-        d = start.date() + dt.timedelta(days=k)
-        for h in SHORT_HOURS:
-            t = dt.datetime(d.year, d.month, d.day, h, 0, tzinfo=NY)
-            if start < t < start + dt.timedelta(hours=48):
-                grid.append(t)
+# Approved Shorts/Reels slots (Dec 21, 2026): (days after the long video's publish day, hour) in New York time.
+# Day 1 = the long video's publish day (3:00 PM); Day 2 = the next day.
+SHORT_SLOTS = {
+    6: [(0, 17), (0, 19), (0, 21), (1, 12), (1, 16), (1, 19)],   # 5/7/9 PM, next day 12/4/7 PM
+    5: [(0, 17), (0, 19), (0, 21), (1, 16), (1, 19)],            # 5/7/9 PM, next day 4/7 PM
+    4: [(0, 17), (0, 21), (1, 16), (1, 19)],
+    3: [(0, 17), (0, 21), (1, 19)],
+    2: [(0, 19), (1, 19)],
+    1: [(0, 19)],
+}
+
+
+def short_slots(n):
+    """The (day offset, hour) slots for n Shorts. More than 6: keep adding the 6-slot pattern two days later."""
     if n <= 0:
         return []
-    if n > len(grid):   # more Shorts than hourly spots: spread them evenly by minutes instead
-        step = (grid[-1] - grid[0]) / max(n - 1, 1)
-        times = [grid[0] + step * i for i in range(n)]
-        times = [t.replace(minute=(t.minute // 5) * 5, second=0, microsecond=0) for t in times]
-    else:
-        times = [grid[int(i * len(grid) / n + 0.5) if n > 1 else 0] for i in range(n)]
+    if n in SHORT_SLOTS:
+        return list(SHORT_SLOTS[n])
+    base = SHORT_SLOTS[6]
+    return [(d + 2 * (i // 6), h) for i in range(n) for d, h in [base[i % 6]]]
+
+
+def short_times(publish_at, n, now, skip=0):
+    """Times for n Shorts in the approved New York slots relative to the long video's publish day.
+    skip: drop the first skip slots (What If door endings take the first slots: Door A 5 PM, Door B 7 PM Day 1).
+    A time less than 3 h from now moves a day later."""
+    start = publish_at.astimezone(NY)
+    slots = short_slots(n + skip)[skip:]
+    times = []
+    for d, h in slots:
+        day = start.date() + dt.timedelta(days=d)
+        times.append(dt.datetime(day.year, day.month, day.day, h, 0, tzinfo=NY))
     floor = now + dt.timedelta(hours=3)
     out = []
     for t in times:
