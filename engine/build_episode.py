@@ -97,9 +97,11 @@ def channel_rules_text():
         'CHANNEL: What If It Was You (2026 Stick-Figure "What If You..." Escalating Stories, modeled on @ConChaser, @DOOMPERK, @onesmallif).\n'
         'CONTENT RULES (MANDATORY):\n'
         '- 100% AD-SAFE: ZERO drugs, cartels, crime, gangs, hazing, violence, gore, self-harm, or real tragedies.\n'
-        '- 0-3s COLD-OPEN HOOK: Scene 0 MUST open IMMEDIATELY at the extreme end-state payoff ("By Day 30, you accidentally flick a city bus into orbit..."), then rewind ("Wait. Rewind to Day 1...")!\n'
-        '- ESCALATING LADDER (8-10 chapters): Each chapter escalates by an order of magnitude (Day 1 -> Day 3 -> Day 7 -> Day 14 -> Day 21 -> Day 30, or Hour 1 -> Hour 30, or 10x -> 1,000,000x) with concrete physics, math, and relatable everyday comedy/chaos, ending with a DISTINCT clever twist/payoff unique to this episode.\n'
-        '- TARGET DURATION: 11:00 to 14:30 (660-870 seconds, hard cap 890s under YouTube unverified 15-min limit). Write 8-10 rich chapters with 14-18 punchy, fast-paced spoken lines per chapter (~1,700-2,050 words total).\n'
+        '- <=10s COLD-OPEN HOOK (Frame 0 Action): Scene 0 ("intro") MUST be strictly 2-3 punchy lines (<= 26 words total, <= 8-10 seconds) opening IMMEDIATELY on the extreme end-state action ("By Day 30, you accidentally flick a city bus into orbit. Rewind to Day 1."), so Chapter 1 starts by 0:10!\n'
+        '- ESCALATING LADDER (8-10 chapters): Each chapter escalates by an order of magnitude (Day 1 -> Day 3 -> Day 7 -> Day 14 -> Day 21 -> Day 30, or Hour 1 -> Hour 30, or 10x -> 1,000,000x) with concrete physics, math, and relatable everyday comedy/chaos. ZERO textbook exposition or filler — every line advances the action or comedy, and EVERY chapter ends on an open-loop tease.\n'
+        '- TARGET DURATION: 9:00 to 13:30 (540-810 seconds; strictly >8 min for mid-rolls and <14:50 unverified cap). Write 8-10 tight chapters with 12-16 punchy spoken lines per chapter (~1,450-1,850 words total).\n'
+        '- TITLE PACKAGING: NEVER put a trailing "?" on meta.title, script.title, or title_tests! Use a declarative transformation/stakes title (~40-70 chars) pairing "What If You..." with a concrete stake or number (e.g. "What If You Got 10x Stronger Every Day for 30 Days").\n'
+        '- ABRUPT BINGE OUTRO (5-8s): Scene "outro" MUST be strictly 2 short lines (<= 22 words total): punchy payoff + immediate next-episode visual bridge. NEVER say "subscribe", "like and subscribe", or "would you survive".\n'
         '- Real, sourced physics/math/science/psychology facts (list >= 3 real authoritative sources/URLs in meta.sources).\n'
         '- Line 1 of EVERY chapter names the scenario and current level in plain words so each native 9:16 Short stands alone.\n'
     )
@@ -137,6 +139,7 @@ def engagement_rules_text():
         '- DISTINCT PAYOFF ENDING: Never reuse a generic ending. The final chapter resolves the premise with a surprising physics/paradox twist and asks viewers how far they would make it.\n'
         '- AUTO-THUMBNAIL PAYOFF BEATS: Include top-level "auto_thumb_beats" with 3 objects (for 25%, 50%, 75% of the video), each having {"badge": "DAY 7", "headline": "1,000X STRONGER", "theme": "day|gold|comic|sunset|city|lab", "pose": "flex|lift|celebrate|run|fly", "expression": "hero|determined|shocked|smug", "prop": "car|weight|money|clock"}.\n'
         '- SHORT HOOK HEADERS: For every chapter listed in "shorts", include a punchy 4-7 word uppercase "short_hook" (e.g. "10X STRONGER EVERY SINGLE DAY") for the native 9:16 vertical Short header.\n'
+        + DOOR_RULES
     )
 
 DOOR_RULES = (
@@ -265,8 +268,9 @@ def validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
         sc['id'] = sid
         seen_ids.add(sid)
         lines = sc.get('lines')
-        if not isinstance(lines, list) or len(lines) < 3:
-            errors.append('scene %s must have at least 3 lines' % sid)
+        min_lines = 2 if (sc is scenes[0] or sc is scenes[-1]) else 3
+        if not isinstance(lines, list) or len(lines) < min_lines:
+            errors.append('scene %s must have at least %d lines' % (sid, min_lines))
             continue
         norm_lines = []
         for ln in lines:
@@ -307,6 +311,30 @@ def validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
     title = str(meta.get('title', '')).strip()
     if not (10 <= len(title) <= 100) or '<' in title or '>' in title:
         errors.append('meta.title must be 10..100 chars with no < or >')
+    if title.rstrip().endswith('?'):
+        errors.append('meta.title must NOT end with "?" — use a declarative transformation/stakes title (~40-70 chars)')
+    if str(script.get('title', '')).strip().rstrip().endswith('?'):
+        script['title'] = str(script['title']).strip().rstrip('?').strip()
+    if isinstance(meta.get('title_tests'), list):
+        meta['title_tests'] = [str(t).strip().rstrip('?').strip() for t in meta['title_tests'] if str(t).strip()]
+
+    if IS_WHAT_IF:
+        errors.extend(door_errors(script))
+        intro_words = sum(len(ln[0].split()) for ln in scenes[0].get('lines', []))
+        if intro_words > 34:
+            errors.append('intro has %d words (max 34 words so cold open stays <= 10 seconds)' % intro_words)
+        outro_lines = scenes[-1].get('lines', [])
+        outro_text = ' '.join(ln[0] for ln in outro_lines)
+        outro_words = len(outro_text.split())
+        if len(outro_lines) > 3 or outro_words > 32:
+            errors.append('outro has %d lines / %d words (must be abrupt 5-8s bridge: <= 3 lines, <= 32 words)' % (len(outro_lines), outro_words))
+        if 'subscribe' in outro_text.lower():
+            errors.append('outro must NOT contain "subscribe" — end abruptly on payoff + next-episode bridge')
+        total_words = sum(len(ln[0].split()) for sc in scenes for ln in sc.get('lines', []))
+        if total_words < 1250:
+            errors.append('script has only %d spoken words (need >= 1,250 words for 9:00-13:30 runtime, >8 min mid-roll threshold)' % total_words)
+        elif total_words > 2150:
+            errors.append('script has %d spoken words (max 2,150 words to stay safely under 14:50 unverified cap)' % total_words)
     desc = str(meta.get('description', '')).strip()
     if not (40 <= len(desc) <= 1500) or '<' in desc or '>' in desc:
         errors.append('meta.description must be 40..1500 chars with no < or >')
@@ -389,9 +417,9 @@ def generate_script_bundle(ep_dir, episode_num, topic_obj, next_topic_obj):
     next_name = next_topic_obj['topic'] if next_topic_obj else 'our next topic'
     system = (
         f'You are the lead scriptwriter for the YouTube channel "{CHANNEL["channel"]}". '
-        'Write crisp, vivid, deeply researched narration in short punchy lines (8-18 words per line) '
-        'that works great both as a 6-8 minute YouTube video and as standalone vertical Shorts. '
-        'Return strictly valid JSON.'
+        'Write crisp, vivid, deeply researched narration in short punchy lines (10-18 words per line) '
+        'for a 9:00-13:30 YouTube video (>8 min for mid-rolls, <14:50 unverified cap) whose chapters also work as standalone vertical Shorts. '
+        'ZERO textbook exposition or filler. Return strictly valid JSON.'
     )
     base_prompt = f"""Write Episode {episode_num} for topic "{topic_obj['topic']}" (slug: "{topic_obj['slug']}").
 Angle: {topic_obj.get('angle', topic_obj['topic'])}
@@ -400,11 +428,13 @@ Next episode to tease in outro: "{next_name}"
 {channel_rules_text()}
 {engagement_rules_text()}
 HOOK & PACING RULES (strict):
-- First 5-10 seconds (intro lines 1-2): open IMMEDIATELY on the stakes/hook with a concrete number or vivid moment - NO slow intro, preview the biggest payoff.
-- Pacing: structure each chapter with 7-10 crisp spoken lines (~35-55 seconds per chapter) so total video runtime is 5-8 minutes (~750-1150 words total).
-- Include a mid-video re-hook around chapter {target_ch // 2} teasing why the best part is still coming.
-- Line 1 of EVERY chapter MUST name the subject in a few natural words (for example "the Hoover Dam", not the full title "{topic_obj['topic']}") so viewers arriving on a Short immediately know what it is about. Vary how each line 1 starts.
-- End each chapter on a punchy payoff or a tease of what comes next, in the story's own words.
+- Cold-open intro ("intro"): STRICTLY 2-3 punchy spoken lines (<= 26 words total, <= 8-10 seconds) opening IMMEDIATELY on the extreme payoff action so Chapter 1 begins by 0:10!
+- Pacing & Runtime: structure each of the {target_ch} chapters with 12-16 crisp spoken lines (~55-85 seconds per chapter) so total video runtime is 9:00-13:30 (~1,450-1,850 spoken words total; strictly >8 min for mid-rolls and <14:50 cap). Cut ALL textbook exposition and filler.
+- Include a mid-video re-hook around chapter {target_ch // 2} teasing why the craziest escalation is still ahead.
+- Line 1 of EVERY chapter MUST name the scenario and stage naturally so viewers arriving on a Short immediately know what it is about. Vary how each line 1 starts.
+- EVERY chapter MUST end on an open-loop tease in the story's own words so viewers cannot click away.
+- Title packaging: NO trailing "?" on meta.title, script.title, or meta.title_tests! Use a declarative transformation/stakes title (~40-70 chars) with a concrete number or stake.
+- Abrupt outro ("outro"): STRICTLY 2 short lines (<= 22 words total, 5-8 seconds): crisp payoff + next-episode bridge to "{next_name}". ZERO "subscribe" or "would you survive" filler!
 - Include {target_ch} chapters (between {min_ch} and {max_ch}), plus 1 intro scene (id "intro", level 0) and 1 outro scene (id "outro", level {target_ch + 1}).
 - Select the 5 strongest, most visual chapter IDs for "shorts".
 - Provide "translations" for all 5 languages ("es", "pt", "hi", "fr", "de"), each with "title", "intro", and "chapters" (EXACTLY {target_ch + 2} translated chapter names matching intro + {target_ch} chapters + outro in order).
@@ -421,9 +451,9 @@ Return JSON with top-level keys "script", "meta", "translations":
     "shorts": ["c1", "c2", "c3", "c4", "c5"],
     "thumb": {{"left": ["c1", 6.0], "right": ["c{target_ch}", 6.0], "word": "SHORT WORD"}},{DOORS_JSON if IS_WHAT_IF else ''}
     "scenes": [
-      {{"id": "intro", "level": 0, "tag": "INTRO", "name": "Hook", "lines": [["Spoken line 1."], ["Spoken line 2."], ["Spoken line 3."], ["Spoken line 4."]]}},
-      {{"id": "c1", "level": 1, "tag": "SHORT TAG", "name": "Chapter Name", "fact": "Short fact under 60 chars", "fact_at": 3, "lines": [["Line 1 naming the subject naturally."], ["..."]]}},
-      {{"id": "outro", "level": {target_ch + 1}, "tag": "NEXT", "name": "{CHANNEL.get('close_chapter', 'Next time')}", "lines": [["Payoff line."], ["{CHANNEL.get('comment_prompt', 'Tell me in the comments.')}"], ["Next time: {next_name}."]]}}
+      {{"id": "intro", "level": 0, "tag": "INTRO", "name": "Hook", "lines": [["Extreme payoff action hook in 10 words."], ["Rewind to Day 1."]]}},
+      {{"id": "c1", "level": 1, "tag": "DAY 1", "name": "Chapter Name", "short_hook": "4-7 WORD UPPERCASE HOOK", "fact": "Short fact under 60 chars", "fact_at": 3, "lines": [["Line 1 naming the scenario naturally."], ["... (12-16 punchy lines ending on an open loop)"]]}},
+      {{"id": "outro", "level": {target_ch + 1}, "tag": "NEXT", "name": "Next scenario", "lines": [["That is how far reality bends before it breaks."], ["Next up: {next_name}."]]}}
     ]
   }},
   "meta": {{
@@ -474,23 +504,142 @@ Return JSON with top-level keys "script", "meta", "translations":
     raise SystemExit('Failed to generate valid script/meta/translations after 3 attempts: %s' % feedback)
 
 
-def sample_reference_scenes():
-    """A small, complete scenes.py and sfx.py from this repo for Gemini to copy the style and helpers from.
+STICKKIT_REFERENCE_SCENES = r'''# Bright, animated stickkit reference scenes.py (1920x1080, 30 fps)
+import math
+import skia
+from engine import *
+from scenekit import *
 
-    Picks the smallest real scenes.py (standalone Shorts and references are complete files that fit in the prompt),
-    rather than a cut-off slice of a long episode, which left Gemini guessing the helper signatures."""
-    cands = []
-    for sp in glob.glob(os.path.join(REPO, 'reference', '*', 'scenes.py')) + glob.glob(os.path.join(REPO, 'episodes', '*', 'scenes.py')):
-        n = os.path.getsize(sp)
-        if n >= 4000:   # smallest complete file wins; Gemini has room for a 40 KB reference
-            cands.append((n, sp))
-    scenes_ref, sfx_ref = '', ''
-    if cands:
-        scenes_ref = open(sorted(cands)[0][1]).read()
+
+def scene_intro(C):
+    """Frame 0 opens IMMEDIATELY on high-contrast action (NO static title card >2s, <=10s total)."""
+    def shot_payoff(c, t, st):
+        zoom = 1.0 + 0.14 * eout(min(1.0, st / 1.8))
+        sx, sy = shake(t, 6.0 * (1.0 - clamp(st / 1.2)), seed=3)
+        c.save()
+        cam(c, 960, 540, zoom, sx, sy)
+        sky_backdrop(c, t, theme='gold', ground_y=810, burst=True)
+        radial_burst(c, 960, 480, t, col1='#FFFFFF', col2=SUN_GOLD, rays=20, radius=1300, a=0.25)
+        stickman(c, 740, 810, h=420, pose='lift', t=t, expression='hero', accessory='cape', aura=SUN_GOLD)
+        prop_car(c, 1260, 520 + 18 * math.sin(t * 6.0), s=1.45, color=CORAL, rot=-12 + 6 * math.sin(t * 5.0))
+        escalation_badge(c, 'DAY 30', '1,000X', x=1380, y=54, color=CORAL, t=t)
+        c.restore()
+
+    def shot_rewind(c, t, st):
+        p = clamp(st / 1.2)
+        c.save()
+        cam(c, 960, 540, 1.08 - 0.08 * eout(p))
+        sky_backdrop(c, t, theme='day', ground_y=820, burst=False)
+        stickman(c, 860 - 80 * p, 820, h=360, pose='run', t=t, expression='shocked', accessory='headband', aura=CYAN)
+        prop_clock(c, 1340, 420, r=110, t=-t * 6.0, frozen=False)
+        c.restore()
+
+    shots = [(0.0, shot_payoff), (C.cut(1), shot_rewind)]
+    return lambda c, t: run_shots(c, t, shots, xf=0.22)
+
+
+def scene_c1(C):
+    """Escalating chapter with visual movement on EVERY narration line (3-6s beats)."""
+    poses = ['idle', 'flex', 'lift', 'run', 'celebrate', 'panic']
+    exprs = ['normal', 'determined', 'hero', 'shocked', 'smug', 'panic']
+    themes = ['day', 'comic', 'city', 'gold', 'sunset', 'mint']
+
+    def draw(c, t):
+        # Determine active narration line index so pose/prop/camera shifts on EVERY line!
+        li = 0
+        for i in range(len(C.ls)):
+            if t >= C.L(i):
+                li = i
+        p_line = C.p(li, t)
+        theme = themes[li % len(themes)]
+        pose = poses[li % len(poses)]
+        expr = exprs[li % len(exprs)]
+
+        # Smooth camera push + subtle horizontal drift per line
+        zoom = 1.0 + 0.08 * eout(p_line)
+        ox = 36 * math.sin(li * 1.4 + t * 0.7)
+        c.save()
+        cam(c, 960, 540, zoom, ox, 0)
+        sky_backdrop(c, t, theme=theme, ground_y=820, burst=(li % 2 == 1))
+
+        # Protagonist moves and scales dynamically with the story beat
+        hx = 680 + 180 * eio(p_line) * (1 if li % 2 == 0 else -1)
+        stickman(c, hx, 820, h=380, pose=pose, t=t, expression=expr,
+                 accessory='cape' if li >= 2 else 'headband',
+                 aura=SUN_GOLD if li % 2 == 1 else CYAN)
+
+        # Prop reacts and scales dynamically every line
+        ps = 1.15 + 0.25 * eout(p_line)
+        if li % 3 == 0:
+            prop_weight(c, 1320, 740 - 30 * math.sin(t * 4.0), label='%dX' % (10 * (li + 1)), s=ps)
+        elif li % 3 == 1:
+            prop_car(c, 1320, 620 + 14 * math.sin(t * 5.0), s=ps, color=CORAL, rot=-8 * eout(p_line))
+        else:
+            prop_clock(c, 1320, 440, r=95 * ps, t=t, frozen=(li % 2 == 0))
+
+        # Escalation meter in top-right (clear of top-left HUD and bottom caption zone)
+        frac = clamp((li + p_line) / max(1, len(C.ls)))
+        prop_meter(c, 1460, 56, w=400, label='ESCALATION', val_text='%d%%' % int(frac * 100), frac=frac, color=CORAL)
+        c.restore()
+
+    return draw
+
+
+def scene_door(C):
+    """Door A / Door B interactive choice chapter with 10-to-0 countdown ring."""
+    def draw(c, t):
+        sky_backdrop(c, t, theme='comic', ground_y=840, burst=True)
+        pulse = 1.0 + 0.04 * math.sin(t * 6.0)
+        # Left Door A
+        rrect(c, 220, 220, 640, 820, 28, P('#1E3A8A', 0.96))
+        rrect(c, 220, 220, 640, 820, 28, P(CYAN, 1.0, stroke=8))
+        text(c, 'DOOR A', 430, 340, 72, 'anton', SUN_GOLD, stroke=8, stroke_col=INK)
+        c.drawCircle(580, 540, 18, P(SUN_GOLD))
+        # Right Door B
+        rrect(c, 1280, 220, 1700, 820, 28, P('#7F1D1D', 0.96))
+        rrect(c, 1280, 220, 1700, 820, 28, P(CORAL, 1.0, stroke=8))
+        text(c, 'DOOR B', 1490, 340, 72, 'anton', SUN_GOLD, stroke=8, stroke_col=INK)
+        c.drawCircle(1340, 540, 18, P(SUN_GOLD))
+        # Protagonist + 10-to-0 countdown ring in center
+        stickman(c, 960, 840, h=340, pose='panic', t=t, expression='shocked', aura=SUN_GOLD)
+        rem = max(0, int(math.ceil(10.0 * (1.0 - clamp(t / max(1.0, C.dur - 1.5))))))
+        c.save()
+        c.translate(960, 310)
+        c.scale(pulse, pulse)
+        c.drawCircle(0, 0, 92, P('#0F172A', 0.92))
+        c.drawCircle(0, 0, 92, P(SUN_GOLD, 1.0, stroke=10))
+        text(c, str(rem), 0, 34, 96, 'anton', '#FFFFFF')
+        c.restore()
+    return draw
+
+
+def scene_outro(C):
+    """Abrupt 5-8s visual next-episode bridge (NO subscribe card!)."""
+    def draw(c, t):
+        p = clamp(t / max(1.0, C.dur))
+        c.save()
+        cam(c, 960, 540, 1.0 + 0.08 * eout(p))
+        sky_backdrop(c, t, theme='sunset', ground_y=820, burst=True)
+        stickman(c, 680 + 180 * eout(p), 820, h=390, pose='celebrate', t=t, expression='hero', accessory='cape', aura=SUN_GOLD)
+        rrect(c, 1020, 340, 1780, 620, 28, P('#0F172A', 0.92))
+        rrect(c, 1020, 340, 1780, 620, 28, P(SUN_GOLD, 1.0, stroke=6))
+        text(c, 'NEXT SCENARIO', 1400, 440, 56, 'anton', SUN_GOLD)
+        text(c, 'WATCH NEXT ->', 1400, 545, 52, 'anton', '#FFFFFF')
+        c.restore()
+    return draw
+
+
+BUILDERS = {'intro': scene_intro, 'c1': scene_c1, 'c_door': scene_door, 'outro': scene_outro}
+'''
+
+
+def sample_reference_scenes():
+    """Return a clean, bright, animated stickkit reference scenes.py (never an old dark legacy file) + sfx.py."""
+    sfx_ref = ''
     sfx = sorted((os.path.getsize(x), x) for x in glob.glob(os.path.join(REPO, 'episodes', 'ep*', 'sfx.py')))
     if sfx:
         sfx_ref = open(sfx[-1][1]).read()[:5000]
-    return scenes_ref, sfx_ref
+    return STICKKIT_REFERENCE_SCENES, sfx_ref
 
 
 ENGINE_ONLY = {'hud', 'fact_card', 'caption_chunks', 'draw_caption'}
@@ -502,7 +651,7 @@ def engine_api_reference():
     Gemini kept calling helpers with arguments they do not take (pill(color=...)); this list stops the guessing."""
     import ast
     out = []
-    for name in ('engine.py', 'scenekit.py') + (('quitkit.py',) if IS_QUIT else ()):
+    for name in ('engine.py', 'scenekit.py', 'stickkit.py') + (('quitkit.py',) if IS_QUIT else ()):
         path = os.path.join(ENGINE, name)
         if not os.path.exists(path):
             continue
@@ -595,7 +744,10 @@ from scenekit import *
   * ZERO empty black/dark backgrounds! Every single shot MUST begin with sky_backdrop(c, t, theme=...) (themes: 'day', 'sunset', 'city', 'lab', 'gold', 'comic', 'space', 'mint') and vibrant stylized props.
   * Draw our expressive rigged stick-figure protagonist in EVERY shot using stickman(c, x, y, h=320, pose=..., t=t, expression=..., accessory=..., aura=...) from stickkit (already imported via scenekit).
   * Use dynamic props (prop_car, prop_money_stack, prop_clock, prop_weight, prop_meter, prop_speech_bubble, radial_burst, escalation_badge) with camera pan/zoom (cam(c, fx, fy, z, ox, oy)) so visuals escalate dramatically!
-  * FAST PACING: visual beat change (camera zoom, pose swap, expression swap, prop pop, or shot cut) every 2-3 seconds — NEVER a static frame!
+  * FORBIDDEN: NEVER call legacy person(...) — it is rejected by our code gate! Always use stickman(...).
+  * FRAME 0 ACTION: Scene "intro" MUST open on vivid action at t=0.0 (NO static title card or logo card >2s).
+  * LINE-BY-LINE VISUAL BEATS: Change pose, expression, prop position/scale, or camera pan/zoom on EVERY narration line (every 3-6s) using C.L(i) / C.p(i, t) — our automated frame-diff motion check REJECTS static/frozen chapters and dark (>75% dark) frames!
+  * ABRUPT OUTRO: Scene "outro" is a 5-8s visual next-episode bridge — NEVER draw "WOULD YOU SURVIVE?" or "SUBSCRIBE FOR MORE"!
   * Keep the captions zone (bottom center, y > 900) and top-left HUD zone (x < 640 and y < 130) clear. Never crash for any t >= 0. Plain ASCII only in the code.
 - Draw each scene's "beat" when it has one: "decision" = the two choices as big cards with a 10-to-0 countdown ring;
   "level_unlocked" = a bold LEVEL UNLOCKED / DAY badge pop with a progress bar; "xray_reveal" = an X-ray sweep that
@@ -650,6 +802,22 @@ the second with "# FILE: sfx.py"."""
             err_feedback = 'scenes.py was missing or had no BUILDERS dict.'
             print(err_feedback, flush=True)
             continue
+        # Programmatic code gates: ban legacy person(), require stickman() & sky_backdrop(), require doors when beat=="door"
+        gate_errs = []
+        if re.search(r'\bperson\s*\(', scenes_code):
+            gate_errs.append('FORBIDDEN legacy person(...) call detected! Replace EVERY person(...) with stickman(...) from stickkit.')
+        if 'stickman(' not in scenes_code:
+            gate_errs.append('scenes.py MUST call stickman(...) from stickkit in every scene.')
+        if 'sky_backdrop(' not in scenes_code:
+            gate_errs.append('scenes.py MUST call sky_backdrop(...) from stickkit in every scene (no dark/black backgrounds).')
+        if any(x.get('beat') == 'door' for x in scene_summary):
+            if 'DOOR A' not in scenes_code.upper() or 'DOOR B' not in scenes_code.upper():
+                gate_errs.append('A scene has beat=="door" so scenes.py MUST draw both "DOOR A" and "DOOR B" with a countdown ring.')
+        if gate_errs:
+            err_feedback = 'Code gate rejected scenes.py:\n- ' + '\n- '.join(gate_errs)
+            print(err_feedback, flush=True)
+            continue
+
         open(sp, 'w').write(scenes_code)
         open(xp, 'w').write(sfx_code or 'def cues(m):\n    pass\n')
         try:
@@ -660,8 +828,7 @@ the second with "# FILE: sfx.py"."""
             print(err_feedback, flush=True)
             continue
 
-        # Smoke-render 6 stills spread across EVERY scene in one call, so a shot that only starts late in a scene
-        # (and calls a helper that does not exist) is caught here, not in the contact sheets or the long render.
+        # Smoke-render 6 stills spread across EVERY scene in one call + verify brightness & frame-to-frame motion!
         probes = []
         for x in scene_summary:
             d = max(1.0, float(x['dur']))
@@ -670,8 +837,39 @@ the second with "# FILE: sfx.py"."""
         bad = ''
         if r.returncode != 0:
             bad = 'render.py --still (6 times in every scene) failed (rc=%d):\n%s\n%s' % (r.returncode, r.stdout[-600:], r.stderr[-1500:])
+        else:
+            import numpy as np
+            from PIL import Image
+            out_paths = [ln.strip() for ln in r.stdout.splitlines() if ln.strip().endswith('.jpg') and os.path.exists(ln.strip())]
+            if len(out_paths) == len(probes):
+                vis_errs = []
+                for si, x in enumerate(scene_summary):
+                    sid = x['id']
+                    grp = out_paths[si * 6:(si + 1) * 6]
+                    arrs = [np.asarray(Image.open(p).convert('RGB').resize((320, 180)), dtype=np.float32) for p in grp]
+                    dark_fracs = []
+                    lums = []
+                    for a in arrs:
+                        lum = 0.299 * a[:, :, 0] + 0.587 * a[:, :, 1] + 0.114 * a[:, :, 2]
+                        dark_fracs.append(float((lum < 40).mean()))
+                        lums.append(float(lum.mean()))
+                    if max(dark_fracs) > 0.75 or (sum(lums) / len(lums)) < 55.0:
+                        vis_errs.append(
+                            'Scene "%s" is too dark (max dark pixels %.0f%%, mean lum %.1f). Use bright sky_backdrop(theme="day"|"gold"|"comic"|"sunset"|"city"|"mint")!'
+                            % (sid, max(dark_fracs) * 100, sum(lums) / len(lums))
+                        )
+                    diffs = [float(np.abs(arrs[k + 1] - arrs[k]).mean()) for k in range(5)]
+                    static_pairs = sum(1 for d in diffs if d < 0.8)
+                    min_diff = 1.0 if float(x['dur']) < 4.5 else 2.0
+                    if (sum(diffs) / len(diffs)) < min_diff or static_pairs >= 3:
+                        vis_errs.append(
+                            'Scene "%s" is static/frozen (mean frame diff %.2f, static pairs %d/5). Animate stickman pose/x, props, and cam() on EVERY narration line!'
+                            % (sid, sum(diffs) / len(diffs), static_pairs)
+                        )
+                if vis_errs:
+                    bad = 'Automated brightness/motion check failed:\n- ' + '\n- '.join(vis_errs)
         if not bad:
-            print('scenes.py & sfx.py compiled and rendered 6 stills of every scene cleanly!', flush=True)
+            print('scenes.py & sfx.py compiled, passed brightness & motion checks across 6 stills of every scene!', flush=True)
             return
         err_feedback = bad
         print(err_feedback, flush=True)
@@ -696,12 +894,14 @@ def build_door_shorts(ep_dir, script, jobs):
         os.makedirs(os.path.join(sub, 'build'), exist_ok=True)
         sub_script = {k: script[k] for k in ('episode', 'slug', 'topic', 'title', 'next_topic', 'highlight', 'voice', 'speed', 'tts')
                       if k in script}
+        choice_hook = 'You picked Door %s: %s.' % (key, str(d['label']).strip().rstrip('.!?'))
         sub_script.update({   # same shape as reference/standalone-short: open, one chapter, close
             'short_kicker': 'DOOR %s' % key, 'short_card': 'DOOR %s: %s' % (key, d['label']),
             'short_cta': 'OTHER DOOR + FULL VIDEO ON THE CHANNEL', 'shorts': [sid], 'shorts_count': 1,
             'scenes': [
-                {'id': 'open', 'level': 0, 'name': 'Cold open', 'fact': None, 'fact_at': None, 'lines': [['Door %s.' % key]]},
-                {'id': sid, 'level': 1, 'tag': 'DOOR %s' % key, 'name': d['label'], 'beat': 'door_outcome', 'lines': d['lines']},
+                {'id': 'open', 'level': 0, 'name': 'Cold open', 'fact': None, 'fact_at': None, 'lines': [[choice_hook]]},
+                {'id': sid, 'level': 1, 'tag': 'DOOR %s' % key, 'name': d['label'],
+                 'short_hook': ('DOOR %s: %s' % (key, d['label'])).upper(), 'beat': 'door_outcome', 'lines': d['lines']},
                 {'id': 'close', 'level': 99, 'name': 'Close', 'fact': None, 'fact_at': None,
                  'lines': [['The other door and the full video are on the channel.']]},
             ],
@@ -766,7 +966,7 @@ QA_RULES = (
     '\nHow to judge: these are small preview copies, so tiny text can look soft; that alone is not a defect. '
     'Captions at the bottom and the HUD at the top left are drawn by the engine and are known good, so do not judge '
     'caption wording or spacing. Next-episode teasers in the outro are intended. '
-    'A BLOCKER is only: a black, blank or corrupt frame; drawn text that is garbled, misspelled, cut off by the frame '
+    'A BLOCKER is: a black, blank or corrupt frame; ANY faceless grey silhouette/figure (legacy person()), ANY overwhelmingly dark/black background (>75% dark), or ANY static/frozen scene across frames in the same chapter; drawn text that is garbled, misspelled, cut off by the frame '
     'edge, or covering the caption zone or the HUD; a broken or missing drawing where a scene should show one; anything '
     'graphic, a brand name, or a break of the channel content rules; imagery that clearly belongs to a different topic '
     '(for example an astronaut in a video about avalanches). Everything else is MINOR (style, taste, clutter).\n'

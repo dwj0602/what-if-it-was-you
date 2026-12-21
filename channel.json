@@ -8,13 +8,13 @@
  "raw": "https://raw.githubusercontent.com/dwj0602/what-if-it-was-you/media",
  "publish_hour": 15,
  "comment_prompt": "How far would YOU make it? Drop your level in the comments.",
- "close_chapter": "Would you survive to the end?",
+ "close_chapter": "Next scenario",
  "min_chapters": 7,
  "max_chapters": 12,
  "max_duration_sec": 890,
  "target_duration_range": [
-  660,
-  870
+  540,
+  810
  ],
  "music": "hype",
  "voice_engine": "gemini",
@@ -52,5 +52,6 @@
   },
   "monetization_angle": "DM-trigger keyword automation + sponsorships (gaming, VPN, sleep/focus apps) + Shoppable Reels for survival/gadget tie-ins",
   "body": "This stick-figure What If story walks through every escalating stage of the scenario, step by step, until the stakes turn deadly. Stick-figure survival and hypothetical \"what if you\" stories."
- }
+ },
+ "min_duration_sec": 480
 }

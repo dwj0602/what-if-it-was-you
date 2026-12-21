@@ -18,6 +18,7 @@ EP, BUILD, S = episode(sys.argv[1])
 T = timeline(BUILD)
 final = os.path.join(BUILD, 'final.mp4')
 thumb = os.path.join(BUILD, 'thumbnail.jpg')
+MIN_DUR = float(CHANNEL.get('min_duration_sec', 480))
 MAX_DUR = float(CHANNEL.get('max_duration_sec', 890))
 fails, notes = [], []
 
@@ -39,7 +40,9 @@ check(len(v) == 1 and v[0]['width'] == 1920 and v[0]['height'] == 1080, 'video i
 check(len(v) == 1 and v[0].get('r_frame_rate') in ('30/1', '30000/1000'), 'video is 30 fps (%s)' % (v[0].get('r_frame_rate') if v else '-'))
 check(len(a) == 1 and a[0]['codec_name'] == 'aac', 'one AAC audio track')
 check(abs(dur - T['total']) < 1.5, 'duration %.1fs matches timeline %.1fs' % (dur, T['total']))
-check(240 <= dur <= MAX_DUR, 'duration between 4 min and %.0fs unverified cap (%.1f min)' % (MAX_DUR, dur / 60))
+check(MIN_DUR <= dur <= MAX_DUR, 'duration between %.0fs (8 min mid-roll) and %.0fs unverified cap (%.1f min)' % (MIN_DUR, MAX_DUR, dur / 60))
+intro_dur = (T['scenes'][0]['end'] - T['scenes'][0]['start']) if T.get('scenes') else 0.0
+check(intro_dur <= 10.5, 'cold-open intro is %.1fs (<= 10.5s target)' % intro_dur)
 check(size_mb < 240, 'file size %.1f MB is under the 240 MB Make limit' % size_mb)
 check(size_mb < 99, 'file size %.1f MB is under GitHub\'s 100 MB file limit (media branch push)' % size_mb)
 
@@ -114,7 +117,7 @@ mp = os.path.join(EP, 'meta.json')
 if os.path.exists(mp):
     M = json.load(open(mp))
     title = M.get('title', '')
-    check(10 <= len(title) <= 100 and '<' not in title and '>' not in title, 'title length/characters ok: %r' % title)
+    check(10 <= len(title) <= 100 and '<' not in title and '>' not in title and not title.rstrip().endswith('?'), 'title length/chars ok & no trailing ?: %r' % title)
     intro = M.get('description', '')
     check(40 <= len(intro) <= 1500 and '<' not in intro and '>' not in intro, 'description intro length/characters ok')
     check(isinstance(M.get('tags', []), list) and sum(len(t) for t in M.get('tags', [])) < 450, 'tags list under 450 characters')
@@ -128,11 +131,24 @@ n = len(lv)
 check(CHANNEL['min_chapters'] <= n <= CHANNEL['max_chapters'] and lv == list(range(1, n + 1)) and all(s.get('tag') for s in S['scenes'][1:-1]),
       'chapters 1-%d in order, each with a tag (%d-%d allowed)' % (n, CHANNEL['min_chapters'], CHANNEL['max_chapters']))
 
-# sample frames for final visual QA
+# sample frames for final visual QA + brightness & motion sanity checks
+sample_arrs = []
+dark_frames = 0
 for i in range(8):
     t = dur * (i + 0.5) / 8
+    fp = os.path.join(cd, 'f%d_%05.1f.jpg' % (i, t))
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '%.2f' % t, '-i', final, '-frames:v', '1',
-                    '-vf', 'scale=960:-2', os.path.join(cd, 'f%d_%05.1f.jpg' % (i, t))])
+                    '-vf', 'scale=960:-2', fp])
+    if os.path.exists(fp):
+        arr = np.asarray(Image.open(fp).convert('RGB'), dtype=np.float32)
+        lum = 0.299 * arr[:, :, 0] + 0.587 * arr[:, :, 1] + 0.114 * arr[:, :, 2]
+        if float((lum < 40).mean()) > 0.75:
+            dark_frames += 1
+        sample_arrs.append(arr)
+check(dark_frames <= 1, 'sampled frames are bright (dark >75%% frames: %d/8)' % dark_frames)
+if len(sample_arrs) >= 2:
+    diffs = [float(np.abs(sample_arrs[i + 1] - sample_arrs[i]).mean()) for i in range(len(sample_arrs) - 1)]
+    check(min(diffs) >= 1.5, 'sampled frames show real visual motion (min diff %.1f >= 1.5)' % min(diffs))
 
 print('\n'.join(notes + fails))
 print('Frames to look at:', cd)

@@ -1,4 +1,4 @@
-"""Voice synthesis: Gemini 3.8 Flash TTS (free tier, expressive) with automatic graceful fallback to Kokoro TTS.
+"""Voice synthesis: Gemini 3.8 Flash TTS (free tier, batched per chapter <= 9 reqs/ep) with automatic Kokoro fallback.
 
 Also preserves optional Qwen TTS support if explicitly configured in channel.json / script.json.
 Never logs or prints any API key.
@@ -23,6 +23,7 @@ GEMINI_INTERACTIONS_URL = 'https://generativelanguage.googleapis.com/v1beta/inte
 DEFAULT_GEMINI_TTS_MODEL = 'gemini-3.8-flash-lite-tts'
 FALLBACK_GEMINI_TTS_MODEL = 'gemini-3.8-flash-tts'
 QWEN_URL = 'https://dashscope-intl.aliyuncs.com/api/v1/services/aigc/multimodal-generation/generation'
+MAX_GEMINI_BATCHES = 9  # Stay safely under the 10 req/day free tier per episode
 
 
 def settings(S):
@@ -64,14 +65,12 @@ def _decode_audio_bytes(raw_bytes):
 
 def _extract_interaction_audio_b64(data):
     """Extract base64 audio from Gemini v1beta/interactions JSON response."""
-    # Check steps[].content[].data (documented REST structure)
     for step in data.get('steps') or []:
         for item in step.get('content') or []:
             if isinstance(item, dict) and item.get('data') and (
                 item.get('type') == 'audio' or str(item.get('mime_type', '')).startswith('audio/')
             ):
                 return item['data']
-    # Check outputs[] (alternate Interactions API structure)
     for item in data.get('outputs') or []:
         if isinstance(item, dict):
             if item.get('data') and (item.get('type') == 'audio' or str(item.get('mime_type', '')).startswith('audio/')):
@@ -79,7 +78,6 @@ def _extract_interaction_audio_b64(data):
             for sub in item.get('content') or []:
                 if isinstance(sub, dict) and sub.get('data'):
                     return sub['data']
-    # Check candidates[] if generateContent-shaped
     for cand in data.get('candidates') or []:
         for part in (cand.get('content') or {}).get('parts') or []:
             inline = part.get('inlineData') or part.get('inline_data') or {}
@@ -88,8 +86,18 @@ def _extract_interaction_audio_b64(data):
     return None
 
 
+def _is_daily_quota_error(msg):
+    """Case-insensitive detection of daily quota / unrecoverable model errors (stops wasted 429 retries)."""
+    low = str(msg or '').lower()
+    if any(k in low for k in ('http 404', 'http 400', 'perday', 'per day', 'per_day', 'daily limit', 'requests per day')):
+        return True
+    if 'quota' in low and 'day' in low:
+        return True
+    return False
+
+
 def _gemini_tts_one(text, model, voice, style, api_key):
-    """Synthesize one line with Gemini 3.8 Flash TTS via v1beta/interactions."""
+    """Synthesize text (single line or batched chapter) with Gemini 3.8 Flash TTS via v1beta/interactions."""
     url = '%s?key=%s' % (GEMINI_INTERACTIONS_URL, api_key)
     content_item = {'type': 'text', 'text': text}
     if style:
@@ -107,7 +115,7 @@ def _gemini_tts_one(text, model, voice, style, api_key):
         method='POST',
     )
     try:
-        with urllib.request.urlopen(req, timeout=60) as resp:
+        with urllib.request.urlopen(req, timeout=120) as resp:
             data = json.loads(resp.read().decode('utf-8'))
     except urllib.error.HTTPError as e:
         err_txt = ''
@@ -123,35 +131,127 @@ def _gemini_tts_one(text, model, voice, style, api_key):
     return _decode_audio_bytes(base64.b64decode(b64))
 
 
-def gemini_all(texts, cfg, api_key):
-    """Synthesize all lines via Gemini Flash TTS with model fallback & 429 retry."""
+def _pack_batches(texts, groups=None, max_batches=MAX_GEMINI_BATCHES):
+    """Pack line texts into <= max_batches chapter-aligned batches so an episode fits in 10 req/day."""
+    if not texts:
+        return []
+    if len(texts) <= 8:
+        return [list(texts)]
+    if groups:
+        batches = [list(g) for g in groups if g]
+    else:
+        n_b = min(max_batches, max(1, (len(texts) + 11) // 12))
+        per = (len(texts) + n_b - 1) // n_b
+        batches = [list(texts[i:i + per]) for i in range(0, len(texts), per)]
+    # Merge smallest adjacent batches until len(batches) <= max_batches
+    while len(batches) > max_batches:
+        best_i = min(range(len(batches) - 1), key=lambda i: len(batches[i]) + len(batches[i + 1]))
+        batches[best_i] = batches[best_i] + batches[best_i + 1]
+        batches.pop(best_i + 1)
+    return batches
+
+
+def _split_batched_audio(x, batch_texts, sr=SR):
+    """Split a batched audio clip back into len(batch_texts) line clips at silence valleys near expected char positions."""
+    k = len(batch_texts)
+    if k <= 1:
+        return [x]
+    n = len(x)
+    min_clip = int(0.15 * sr)
+    if n < k * min_clip:
+        raise RuntimeError('batched audio too short (%.2fs for %d lines)' % (n / sr, k))
+
+    # Compute 20ms frame RMS envelope
+    hop = int(0.02 * sr)
+    win = int(0.05 * sr)
+    n_frames = max(1, (n - win) // hop + 1)
+    rms = np.empty(n_frames, dtype=np.float32)
+    for i in range(n_frames):
+        seg = x[i * hop:i * hop + win]
+        rms[i] = float(np.sqrt(np.mean(seg * seg))) if len(seg) else 0.0
+
+    # Expected cumulative split fractions based on spoken character length
+    weights = [max(4, len(re.sub(r'\s+', ' ', t).strip())) for t in batch_texts]
+    total_w = float(sum(weights))
+    cum = []
+    acc = 0.0
+    for w in weights[:-1]:
+        acc += w
+        cum.append(acc / total_w)
+
+    cuts = [0]
+    for j, frac in enumerate(cum):
+        rem = k - 1 - j
+        lo_samp = max(cuts[-1] + min_clip, int((frac - 0.16) * n))
+        hi_samp = min(n - rem * min_clip, int((frac + 0.16) * n))
+        if hi_samp <= lo_samp:
+            cuts.append(max(cuts[-1] + min_clip, min(n - rem * min_clip, int(frac * n))))
+            continue
+        lo_f = max(0, min(n_frames - 1, lo_samp // hop))
+        hi_f = max(lo_f + 1, min(n_frames, hi_samp // hop))
+        sub = rms[lo_f:hi_f]
+        # Prefer quietest region weighted lightly toward expected position
+        exp_f = int(frac * n) // hop
+        best_f = lo_f
+        best_score = 1e9
+        for off in range(len(sub)):
+            fi = lo_f + off
+            # Average RMS over 3 frames (~60ms) to favor true pauses over zero-crossings
+            r3 = float(np.mean(rms[max(0, fi - 1):min(n_frames, fi + 2)]))
+            dist_pen = 0.002 * abs(fi - exp_f) / max(1, (hi_f - lo_f))
+            score = r3 + dist_pen
+            if score < best_score:
+                best_score = score
+                best_f = fi
+        cut_samp = max(cuts[-1] + min_clip, min(n - rem * min_clip, best_f * hop + win // 2))
+        cuts.append(cut_samp)
+    cuts.append(n)
+
+    clips = [x[cuts[i]:cuts[i + 1]] for i in range(k)]
+    if any(len(c) < min_clip for c in clips):
+        raise RuntimeError('batched audio split produced an undersized clip')
+    return clips
+
+
+def gemini_all(texts, cfg, api_key, groups=None):
+    """Synthesize all lines via batched Gemini Flash TTS (<= 9 reqs/episode) with model fallback & 429 handling."""
     models = [cfg.get('gemini_model') or DEFAULT_GEMINI_TTS_MODEL]
     fb = cfg.get('gemini_fallback_model') or FALLBACK_GEMINI_TTS_MODEL
     if fb and fb not in models:
         models.append(fb)
     voice = cfg.get('gemini_voice') or 'Puck'
-    style = cfg.get('gemini_style') or ''
+    base_style = cfg.get('gemini_style') or ''
+    batches = _pack_batches(texts, groups=groups, max_batches=MAX_GEMINI_BATCHES)
 
     active_model = models[0]
     out = []
-    for i, t in enumerate(texts):
+    for bi, batch in enumerate(batches):
+        if len(batch) > 1:
+            joined = '\n\n'.join(t.strip() for t in batch)
+            style = (base_style + '; pause cleanly for 0.6 seconds between each paragraph').strip('; ')
+        else:
+            joined = batch[0].strip()
+            style = base_style
+
         ok = False
         last_err = None
         for m in ([active_model] + [x for x in models if x != active_model]):
             for attempt in range(3):
                 try:
-                    x = _gemini_tts_one(t, m, voice, style, api_key)
-                    if len(x) < SR * 0.08:
+                    x = _gemini_tts_one(joined, m, voice, style, api_key)
+                    if len(x) < SR * 0.08 * len(batch):
                         raise RuntimeError('audio too short')
+                    parts = _split_batched_audio(x, batch, SR)
                     active_model = m
-                    out.append(x)
+                    out.extend(parts)
+                    print('Gemini TTS batch %d/%d (%d lines, %s) OK' % (bi + 1, len(batches), len(batch), m), flush=True)
                     ok = True
                     break
                 except Exception as e:  # noqa: BLE001
                     last_err = e
                     msg = str(e)
-                    if 'HTTP 404' in msg or 'HTTP 400' in msg or 'PerDay' in msg:
-                        break  # try next model immediately
+                    if _is_daily_quota_error(msg):
+                        break  # Do NOT burn retries on daily quota exhaustion or 404/400
                     if 'HTTP 429' in msg and attempt < 2:
                         m_delay = re.search(r'retryDelay.*?(\d+)', msg)
                         wait = min(30, int(m_delay.group(1)) + 2) if m_delay else (4 * (attempt + 1))
@@ -162,7 +262,7 @@ def gemini_all(texts, cfg, api_key):
             if ok:
                 break
         if not ok:
-            raise RuntimeError('line %d failed (%s)' % (i, last_err))
+            raise RuntimeError('batch %d/%d failed (%s)' % (bi + 1, len(batches), last_err))
     return out
 
 
@@ -237,7 +337,7 @@ def qwen_all(texts, cfg, key):
     return out
 
 
-def synth_all(texts, S, models):
+def synth_all(texts, S, models, groups=None):
     """Return (engine name, list of float32 mono arrays at 24 kHz), one per text."""
     cfg = settings(S)
     eng = (os.environ.get('VOICE_ENGINE') or cfg.get('engine') or 'gemini').strip().lower()
@@ -248,7 +348,7 @@ def synth_all(texts, S, models):
             print('!! VOICE: Gemini TTS selected but GEMINI_API_KEY is not set; falling back to Kokoro', flush=True)
         else:
             try:
-                return 'gemini', gemini_all(texts, cfg, gkey)
+                return 'gemini', gemini_all(texts, cfg, gkey, groups=groups)
             except Exception as e:  # noqa: BLE001
                 print('!! VOICE: Gemini TTS failed (%s); falling back to Kokoro for whole episode' % e, flush=True)
 

@@ -17,7 +17,8 @@ import tts  # noqa: E402
 SR = 24000
 MAX_DUR = float(CHANNEL.get('max_duration_sec', 890))
 os.makedirs(os.path.join(build, 'vo'), exist_ok=True)
-engine, clips = tts.synth_all([ln[0] for sc in S['scenes'] for ln in sc['lines']], S, MODELS)
+groups = [[ln[0] for ln in sc['lines']] for sc in S['scenes']]
+engine, clips = tts.synth_all([t for g in groups for t in g], S, MODELS, groups=groups)
 print('VOICE ENGINE:', engine, flush=True)
 clips = iter(clips)
 
@@ -49,11 +50,11 @@ t = 0.0
 for si, sc in enumerate(S['scenes']):
     # 0.25s lead on cold open so the hook hits immediately (0-3s retention rule)
     if sc['id'] == S['scenes'][0]['id']:
-        lead = 0.25
+        lead = 0.20
     elif sc['id'] == S['scenes'][-1]['id']:
-        lead = 0.65
+        lead = 0.30
     else:
-        lead = 0.75
+        lead = 0.55
     start = t
     cur = t + lead
     lines = []
@@ -68,7 +69,7 @@ for si, sc in enumerate(S['scenes']):
         gap = 0.42 if (dramatic(ln) or (nxt is not None and dramatic(nxt))) else 0.18
         cur += d + gap
         print(si, li, round(d, 2), cap[:60], flush=True)
-    default_tail = 1.0 if (si == 0 or sc.get('level') == last_level) else 0.65
+    default_tail = 0.45 if (si == 0 or si == len(S['scenes']) - 1) else (0.80 if sc.get('level') == last_level else 0.55)
     end = cur - 0.18 + float(sc.get('tail', default_tail))
     tl['scenes'].append({
         'id': sc['id'], 'level': sc.get('level', 0), 'name': sc.get('name', ''),

@@ -377,6 +377,35 @@ def prop_clock(c, x, y, r=90, t=0.0, frozen=False):
     c.restore()
 
 
+def _safe_weight_label(headline, badge=''):
+    """Pick a short, never-clipped-mid-word label for prop_weight (e.g. '100X', '10 TON', 'DAY 7')."""
+    import re
+    for src in (headline, badge):
+        txt = str(src or '').upper().strip()
+        m = re.search(r'\b\d[\d,\.]*\s*(?:X|TONS?|TON|KG|LB|LBS|MPH|M|K|B)\b', txt)
+        if m and len(m.group(0)) <= 9:
+            return m.group(0).strip()
+    b = str(badge or '').upper().strip()
+    if b and len(b) <= 8:
+        return b
+    words = [w.strip('.,!?:;-') for w in str(headline or '').upper().split() if w.strip('.,!?:;-')]
+    if words:
+        if len(words) >= 2 and len(words[0] + ' ' + words[1]) <= 8:
+            return words[0] + ' ' + words[1]
+        for w in words:
+            if len(w) <= 8:
+                return w
+    return '100X'
+
+
+def _short_headline(headline, max_words=4):
+    """Keep payoff headline to 2-4 bold uppercase words, never cutting a word in half."""
+    words = [w for w in str(headline or 'WHAT IF').upper().split() if w]
+    if not words:
+        return 'WHAT IF'
+    return ' '.join(words[:max_words])
+
+
 def prop_weight(c, x, y, label='100 TON', s=1.0):
     c.save()
     c.translate(x, y)
@@ -388,7 +417,11 @@ def prop_weight(c, x, y, label='100 TON', s=1.0):
     p.moveTo(-64, -76); p.lineTo(64, -76); p.lineTo(94, 30); p.lineTo(-94, 30); p.close()
     c.drawPath(p, E.P('#1F2937'))
     c.drawPath(p, E.P(INK, stroke=6))
-    E.text(c, label, 0, -6, 36, 'anton', SUN_GOLD, stroke=4, stroke_col=INK)
+    txt = str(label or '100X').upper().strip()
+    sz = 36
+    while E.tw(txt, sz, 'anton') > 122 and sz > 18:
+        sz -= 2
+    E.text(c, txt, 0, -6, sz, 'anton', SUN_GOLD, stroke=4, stroke_col=INK)
     c.restore()
 
 
@@ -432,42 +465,57 @@ def escalation_badge(c, tag, value, x=56, y=54, color=CORAL, t=0.0):
 
 
 def draw_payoff_hero(c, t, badge='DAY 30', headline='1,000X STRONGER', theme='gold',
-                     pose='lift', expression='hero', prop='car', w=E.W, h=E.H):
+                     pose='lift', expression='hero', prop='car', w=E.W, h=E.H, show_text=True):
     """Engineered high-contrast full-frame visual payoff scene.
 
     Used at 25%/50%/75% of the long-form video so YouTube's auto-thumbnail picker ALWAYS grabs
     a bright, bold, clickable stick-figure hero frame (never a blank dark title card).
+    Hero is >= 45% frame height, props never cover the hero's face, and headline stays 2-4 words
+    strictly clear of YouTube's bottom-right timestamp corner.
     """
-    sky_backdrop(c, t, theme=theme, ground_y=int(h * 0.78), w=w, h=h, burst=True)
-    radial_burst(c, w * 0.5, h * 0.48, t, col1='#FFFFFF', col2=SUN_GOLD, rays=20, radius=max(w, h), a=0.22)
+    sky_backdrop(c, t, theme=theme, ground_y=int(h * 0.80), w=w, h=h, burst=True)
+    radial_burst(c, w * 0.42, h * 0.46, t, col1='#FFFFFF', col2=SUN_GOLD, rays=20, radius=max(w, h), a=0.22)
 
-    cx = w * 0.5
-    gy = h * 0.78
+    gy = h * 0.80
     bob = 8 * math.sin(t * 5.0)
+    sc_w = w / 1920.0
 
-    # Big stick-figure hero centered in frame
-    stickman(c, cx, gy, h=int(h * 0.40), pose=pose, t=t, expression=expression,
+    # Place hero left-of-center when paired with a big side prop so the prop NEVER covers the face!
+    hero_x = w * 0.50 if prop == 'money' else w * 0.36
+    hero_h = int(h * 0.47)  # >= 45% frame height for crisp mobile thumbnail readability
+
+    stickman(c, hero_x, gy, h=hero_h, pose=pose, t=t, expression=expression,
              color=INK, head_fill='#FFFFFF', accessory='cape', aura=SUN_GOLD)
 
-    # Dramatic prop overhead or beside hero
+    # Dramatic prop positioned cleanly BESIDE hero (never overlapping head/face)
     if prop == 'car':
-        prop_car(c, cx, gy - h * 0.43 + bob, s=1.45 * (w / 1920.0), color=CORAL, rot=-6 + 3 * math.sin(t * 4))
+        prop_car(c, w * 0.70, gy - h * 0.25 + bob, s=1.55 * sc_w, color=CORAL, rot=-8 + 3 * math.sin(t * 4))
     elif prop == 'weight':
-        prop_weight(c, cx, gy - h * 0.42 + bob, label=headline[:10], s=1.5 * (w / 1920.0))
+        w_lbl = _safe_weight_label(headline, badge)
+        prop_weight(c, w * 0.70, gy - h * 0.14 + bob * 0.6, label=w_lbl, s=1.75 * sc_w)
     elif prop == 'money':
-        prop_money_stack(c, cx - w * 0.24, gy, count=7, s=1.35 * (w / 1920.0))
-        prop_money_stack(c, cx + w * 0.24, gy, count=7, s=1.35 * (w / 1920.0))
+        prop_money_stack(c, w * 0.22, gy, count=7, s=1.40 * sc_w)
+        prop_money_stack(c, w * 0.78, gy, count=7, s=1.40 * sc_w)
     elif prop == 'clock':
-        prop_clock(c, cx + w * 0.22, gy - h * 0.28 + bob, r=105 * (w / 1920.0), t=t, frozen=True)
+        prop_clock(c, w * 0.70, gy - h * 0.30 + bob, r=120 * sc_w, t=t, frozen=True)
 
-    # Bold high-contrast top badge & headline (kept clear of bottom-right duration badge)
-    bsz = int(58 * (w / 1920.0))
-    bw = E.tw(badge, bsz, 'anton') + 64
-    E.rrect(c, cx - bw / 2, h * 0.06, cx + bw / 2, h * 0.06 + bsz * 1.45, 18, E.P(CORAL))
-    E.rrect(c, cx - bw / 2, h * 0.06, cx + bw / 2, h * 0.06 + bsz * 1.45, 18, E.P('#FFFFFF', stroke=5))
-    E.text(c, badge, cx, h * 0.06 + bsz * 1.12, bsz, 'anton', '#FFFFFF')
+    if not show_text:
+        return
 
-    hsz = int(112 * (w / 1920.0))
-    while E.tw(headline, hsz, 'anton') > w * 0.86 and hsz > 48:
+    # Bold high-contrast top-left badge
+    bsz = int(56 * sc_w)
+    btxt = str(badge or 'DAY 30').upper().strip()
+    bw = E.tw(btxt, bsz, 'anton') + 60
+    bx = w * 0.045
+    by = h * 0.055
+    E.rrect(c, bx, by, bx + bw, by + bsz * 1.42, 18, E.P(CORAL))
+    E.rrect(c, bx, by, bx + bw, by + bsz * 1.42, 18, E.P('#FFFFFF', stroke=5))
+    E.text(c, btxt, bx + bw / 2, by + bsz * 1.10, bsz, 'anton', '#FFFFFF')
+
+    # 2-4 bold uppercase words, left-aligned and strictly clear of bottom-right timestamp corner (x <= 0.73*w)
+    short_hl = _short_headline(headline, max_words=4)
+    hsz = int(116 * sc_w)
+    max_hl_w = w * 0.68
+    while E.tw(short_hl, hsz, 'anton') > max_hl_w and hsz > 48:
         hsz -= 6
-    E.text(c, headline, cx, h * 0.92, hsz, 'anton', SUN_GOLD, stroke=14, stroke_col=INK)
+    E.text(c, short_hl, w * 0.045, h * 0.935, hsz, 'anton', SUN_GOLD, align='left', stroke=14, stroke_col=INK)

@@ -5,7 +5,7 @@ YouTube auto-picks thumbnails near 25%, 50%, and 75% of the total video duration
 This renderer guarantees that at 25%, 50%, and 75% of the timeline:
 1. Dark chapter slams and fade-to-black transitions are suppressed within +/-3.5s.
 2. A bright, high-contrast, full-frame stick-figure payoff beat (stickkit.draw_payoff_hero) is smoothly
-   blended across [target - 1.5s, target + 1.5s], so YouTube's auto-thumbnail picker ALWAYS grabs an
+   blended across [target - 1.0s, target + 1.0s], so YouTube's auto-thumbnail picker ALWAYS grabs an
    eye-catching, clickable hero frame instead of a dark card.
 3. Exports build/check/autothumb_25.png, autothumb_50.png, autothumb_75.png for visual verification.
 """
@@ -70,9 +70,9 @@ def _autothumb_spec(global_t, sc):
     """If global_t is inside a 25%/50%/75% payoff window, return (alpha, idx, spec)."""
     for idx, mark in enumerate(AUTO_MARKS):
         dist = abs(global_t - mark)
-        if dist <= 1.65:
-            # Smooth fade in/out over 0.35s at edges, 100% solid for +-1.3s around the exact mark
-            alpha = 1.0 if dist <= 1.30 else clamp((1.65 - dist) / 0.35)
+        if dist <= 1.00:
+            # Smooth fade in/out over 0.25s at edges, 100% solid for +-0.75s around the exact mark
+            alpha = 1.0 if dist <= 0.75 else clamp((1.00 - dist) / 0.25)
             custom = (S.get('auto_thumb_beats') or [])
             beat = custom[idx] if idx < len(custom) and isinstance(custom[idx], dict) else {}
             badge = (beat.get('badge') or sc.get('tag') or ('STAGE %d' % max(1, sc.get('level', idx + 1)))).upper()
