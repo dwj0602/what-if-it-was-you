@@ -1,0 +1,551 @@
+{
+ "episode": 9,
+ "slug": "luck-doubles-every-loss",
+ "topic": "Your Luck Doubled Every Time You Lost",
+ "title": "What If Your Luck Doubled Every Time You Lost",
+ "short_kicker": "LUCK DOUBLES EVERY LOSS",
+ "next_topic": "You Started With $1 and Doubled It Every Hour",
+ "shorts": [
+  "c1",
+  "c3",
+  "c5",
+  "c7"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "UNBEATABLE",
+  "left_label": "LOSS 1",
+  "right_label": "FINAL CHOICE"
+ },
+ "doors": {
+  "A": {
+   "label": "Accept cosmic reign",
+   "title": "Why You Can Never Lose Again",
+   "lines": [
+    [
+     "You picked Door A: accepting the absolute crushing weight of permanent, unbreakable 100% success."
+    ],
+    [
+     "The universe stops letting leaves fall on your head because gravity refuses to inconvenience you."
+    ],
+    [
+     "Every coin lands on heads so fast the friction melts the metal right into molten slag."
+    ],
+    [
+     "You try to lose a simple game of tic-tac-toe and your pen spontaneously drafts a patent."
+    ],
+    [
+     "The stock market freezes because every single trade you make instantly monopolizes global trade."
+    ],
+    [
+     "You look up at the night sky and realize even the stars are aligning themselves to your schedule."
+    ],
+    [
+     "There is no challenge left when failure itself has been completely deleted from physics."
+    ],
+    [
+     "And then you realize the most terrifying thing of all: you will never feel surprised again."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Sabotage the multiplier",
+   "title": "The Day Probability Finally Shattered",
+   "lines": [
+    [
+     "You picked Door B: engineering the ultimate self-sabotage to break the exponential curse."
+    ],
+    [
+     "You bet everything on the most impossible, mathematically absurd losing proposition on earth."
+    ],
+    [
+     "You try to lose a footrace against a stationary boulder while wearing concrete boots."
+    ],
+    [
+     "Your luck multiplier hits two to the twentieth power, bending local spacetime around your ankles."
+    ],
+    [
+     "The boulder slips on a quantum anomaly and rolls backward across the finish line."
+    ],
+    [
+     "A freak meteorological event lifts you and the boots into a winning first-place podium."
+    ],
+    [
+     "The judges weep tears of joy as a golden trophy materializes from the atmospheric pressure."
+    ],
+    [
+     "You stare at the shiny metal in sheer horror because the universe simply refuses to quit."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By loss twenty, you accidentally empty every claw machine in the mall into the parking lot."
+    ],
+    [
+     "Rewind to loss one."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "LOSS 1",
+   "name": "Loss One",
+   "short_hook": "LOSING ROCK PAPER SCISSORS",
+   "fact": "The probability of losing twenty consecutive coin flips is about one in one million.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Loss one: you lose a high-stakes game of rock-paper-scissors to a drooling toddler."
+    ],
+    [
+     "You throw rock. The toddler throws paper with sticky, uncoordinated little fingers."
+    ],
+    [
+     "It feels mildly humiliating, but that is the exact moment your personal luck multiplier activates."
+    ],
+    [
+     "According to probability theory, consecutive independent failures double your statistical weighting."
+    ],
+    [
+     "You shrug it off and walk straight into the neon-lit arcade across the street."
+    ],
+    [
+     "You step up to a claw machine filled with oversized, plush green alien toys."
+    ],
+    [
+     "You drop your quarter into the slot with a dull, echoing metallic clunk."
+    ],
+    [
+     "You guide the metal claw over the biggest alien and press the red grab button."
+    ],
+    [
+     "The claw descends, grasps nothing at all, and opens up completely empty."
+    ],
+    [
+     "That is loss number two, doubling your invisible probability factor without you noticing."
+    ],
+    [
+     "You try again on the crane game and the claw slips right off the prize."
+    ],
+    [
+     "Loss three registers in the system, multiplying your hidden luck parameter once more."
+    ],
+    [
+     "You drop another coin for loss four, completely unaware of what is building up."
+    ],
+    [
+     "Suddenly, a gust of wind blows fifty-dollar bills straight into your face from an open vent."
+    ],
+    [
+     "You catch twenty grand in crisp cash before the machine even finishes resetting."
+    ],
+    [
+     "And the arcade manager was about to hand you the keys to the building."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "LOSS 4",
+   "name": "Loss Four",
+   "short_hook": "FOUR LOSSES UNLEASH CASH",
+   "fact": "Exponential growth doubles the previous total, turning small numbers into millions in steps.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Loss four: you walk out of the arcade carrying bags of cash you never asked for."
+    ],
+    [
+     "Your luck factor is now sixteen times stronger than any normal human being's."
+    ],
+    [
+     "You decide to test this bizarre anomaly at the local community chess club."
+    ],
+    [
+     "You sit across from an intimidating international grandmaster holding a wooden rook."
+    ],
+    [
+     "Your explicit goal is to lose as fast as humanly possible on move two."
+    ],
+    [
+     "You aggressively blunder your queen into the absolute center of the attacking board."
+    ],
+    [
+     "The grandmaster smiles, reaches out his hand, and prepares to deliver checkmate."
+    ],
+    [
+     "Suddenly, a rogue pigeon flies through the open window and knocks his king over."
+    ],
+    [
+     "The tournament judges rule it an accidental forfeit in your absolute favor."
+    ],
+    [
+     "The rating system instantly updates, pushing you into the top tier of grandmasters."
+    ],
+    [
+     "You try to throw a dart at a dartboard and hit a triple-twenty blindfolded."
+    ],
+    [
+     "You try to burn your toast and accidentally invent a gourmet culinary masterpiece."
+    ],
+    [
+     "Every single failure you attempt rebounds into an overwhelmingly successful victory."
+    ],
+    [
+     "The multiplier is compounding faster than human math can comfortably calculate."
+    ],
+    [
+     "And the grandmaster was about to challenge you to a world championship match."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "LOSS 8",
+   "name": "Loss Eight",
+   "short_hook": "EIGHT LOSSES BREAK CHESS",
+   "fact": "At 2 to the 8th power, your luck multiplier hits 256 times baseline human probability.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Loss eight: your luck multiplier hits two hundred fifty-six times baseline reality."
+    ],
+    [
+     "You walk into a local casino with a single ten-dollar chip in your pocket."
+    ],
+    [
+     "You approach the roulette table with a firm mission to lose it instantly."
+    ],
+    [
+     "You slam the chip onto number thirteen, statistically one of the worst bets."
+    ],
+    [
+     "The dealer spins the ivory ball around the spinning wooden wheel of chance."
+    ],
+    [
+     "You close your eyes and pray for the sweet release of a quick loss."
+    ],
+    [
+     "The ball bounces wildly against three brass frets and settles into number thirteen."
+    ],
+    [
+     "The pit boss blinks in absolute disbelief as the stack of chips multiplies."
+    ],
+    [
+     "You try to lose it all on black during the very next high-stakes spin."
+    ],
+    [
+     "The wheel lands on green zero, triggering an unprecedented jackpot payout."
+    ],
+    [
+     "Security guards rush over, not to throw you out, but to offer you free steak."
+    ],
+    [
+     "You attempt to trip over your own shoelaces to escape the overwhelming attention."
+    ],
+    [
+     "You execute a flawless backflip and land gracefully on a VIP lounge sofa."
+    ],
+    [
+     "The probability warp field is now distorting the air pressure around your shoes."
+    ],
+    [
+     "And the casino owner was about to offer you the deed to the entire property."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "LOSS 12",
+   "name": "Loss Twelve",
+   "short_hook": "TWELVE LOSSES WARP REALITY",
+   "fact": "A multiplier of 4,096 makes statistically impossible events happen on command.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Loss twelve: your luck multiplier crosses four thousand and ninety-six times normal."
+    ],
+    [
+     "You realize the universe is actively bending physics to protect you from losing."
+    ],
+    [
+     "You try to fail a college physics exam by leaving every single question blank."
+    ],
+    [
+     "The grading professor misreads the blank spaces as an avant-garde manifesto on space."
+    ],
+    [
+     "He awards you a Nobel Prize in physics for theories you never actually wrote."
+    ],
+    [
+     "You try to miss a commercial airplane flight by arriving three hours late."
+    ],
+    [
+     "The flight is delayed due to an engine malfunction on the original aircraft."
+    ],
+    [
+     "You are upgraded to a private luxury jet with a personal chef and hot tub."
+    ],
+    [
+     "You try to burn a piece of paper in your kitchen sink with a match."
+    ],
+    [
+     "The ash pattern spells out winning lottery numbers for the upcoming mega-draw."
+    ],
+    [
+     "Local news crews gather outside your front door to interview the modern oracle."
+    ],
+    [
+     "You try to hide from the flashing cameras by walking into a dark alleyway."
+    ],
+    [
+     "You stumble upon a lost leather bag filled with antique gold bullion coins."
+    ],
+    [
+     "The universe has stopped taking no for an answer, turning every stumble into gold."
+    ],
+    [
+     "And the news anchor was about to reveal your exact GPS coordinates live on air."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "LOSS 16",
+   "name": "Loss Sixteen",
+   "short_hook": "SIXTEEN LOSSES WIN RAFFLES",
+   "fact": "At 2 to the 16th power, your luck factor reaches 65,536 times normal physics.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Loss sixteen: your luck factor reaches sixty-five thousand five hundred thirty-six."
+    ],
+    [
+     "You win a national raffle for a luxury yacht despite never buying a ticket."
+    ],
+    [
+     "The shipping company delivers the massive watercraft directly to your suburban driveway."
+    ],
+    [
+     "It crushes your neighbor's manicured garden, which instantly turns into oil fields."
+    ],
+    [
+     "You try to apologize to your neighbor by handing him a burned piece of toast."
+    ],
+    [
+     "He bites into the carbonized bread and claims it cures his chronic back pain."
+    ],
+    [
+     "Investors flood your driveway offering millions of dollars for your magical toaster."
+    ],
+    [
+     "You try to run away from the mob of investors down the suburban street."
+    ],
+    [
+     "Every car parked along the curb honks a triumphant welcoming fanfare for you."
+    ],
+    [
+     "Traffic lights turn green fifty feet before your feet even touch the crosswalk."
+    ],
+    [
+     "Pigeons drop rare diamonds into your open palms as you jog past the park."
+    ],
+    [
+     "You are trapped in a golden cage of infinite, inescapable positive probability."
+    ],
+    [
+     "Failure is no longer a mathematical concept that your body is capable of executing."
+    ],
+    [
+     "You pick up a pair of loaded dice, aiming for snake eyes to finally lose."
+    ],
+    [
+     "And the dice melt mid-air and resolidify into solid platinum winning cubes."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "LOSS 20",
+   "name": "Loss Twenty",
+   "short_hook": "TWENTY LOSSES BREAK MATH",
+   "fact": "A multiplier of over one million turns every minor annoyance into a planetary event.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Loss twenty: your luck multiplier crosses one million forty-eight thousand."
+    ],
+    [
+     "A single tiny bad day cascades into a literal planetary-level miracle event."
+    ],
+    [
+     "You stub your toe on the coffee table while walking in the dark."
+    ],
+    [
+     "The impact triggers a seismic shift that uncovers a lost ancient city underneath."
+    ],
+    [
+     "Archaeologists name the sprawling underground civilization entirely after your middle name."
+    ],
+    [
+     "You try to stub your other toe to balance out the cosmic irony of the event."
+    ],
+    [
+     "The second kick discovers a functioning geothermal power source for the continent."
+    ],
+    [
+     "World leaders call an emergency summit to discuss your daily clumsy household chores."
+    ],
+    [
+     "You drop a piece of toast with butter face-down onto the brand-new kitchen rug."
+    ],
+    [
+     "The buttered side defies gravity, hovers in mid-air, and powers an LED bulb."
+    ],
+    [
+     "You try to throw the toast into the garbage can to end the absurdity."
+    ],
+    [
+     "It loops around the atmosphere like a satellite and lands on the international space station."
+    ],
+    [
+     "Astronauts beam a live video feed thanking you for their delicious zero-gravity breakfast."
+    ],
+    [
+     "The laws of thermodynamics have officially filed for bankruptcy in your presence."
+    ],
+    [
+     "And the United Nations was about to vote you supreme ruler of Earth's atmosphere."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "LOSS 24",
+   "name": "Loss Twenty-Four",
+   "short_hook": "TWENTY-FOUR LOSSES DEFY PHYSICS",
+   "fact": "At 2 to the 24th power, your luck factor exceeds sixteen million times baseline.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Loss twenty-four: your luck factor exceeds sixteen million times baseline physics."
+    ],
+    [
+     "You try to accidentally trip over a curb to experience a normal human scrape."
+    ],
+    [
+     "The pavement cushions your fall with a cushion of compressed quantum probability."
+    ],
+    [
+     "You bounce back up into the air like a superhero landing in a blockbuster movie."
+    ],
+    [
+     "A Hollywood scout filming down the street signs you to a billion-dollar franchise deal."
+    ],
+    [
+     "You try to ruin your audition by mumbling gibberish and staring at the floor."
+    ],
+    [
+     "Critics call your avant-garde performance a groundbreaking masterpiece of modern cinema."
+    ],
+    [
+     "You win an Oscar without ever reading a single line of the movie script."
+    ],
+    [
+     "You try to lose the trophy by leaving it unattended on a crowded New York sidewalk."
+    ],
+    [
+     "A museum curator finds it and builds an entire wing around your golden statuette."
+    ],
+    [
+     "Tourists pay fifty dollars a ticket just to stand near the shadow of your mistakes."
+    ],
+    [
+     "You try to hide from the crowds by booking a flight to the most remote island."
+    ],
+    [
+     "The pilot gets sick, looks at you, and appoints you captain of the jumbo jet."
+    ],
+    [
+     "You have never flown a plane in your life, but the autopilot auto-calibrates."
+    ],
+    [
+     "And the control tower was about to clear you for an emergency landing on Mars."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "THE FINAL CHOICE",
+   "name": "The Threshold",
+   "beat": "door",
+   "short_hook": "THE FINAL PROBABILITY COLLAPSE",
+   "fact": "When probability exceeds infinity, all outcomes collapse into a single choice.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Loss thirty-two: your luck multiplier hits over four billion, breaking the counter."
+    ],
+    [
+     "You stand at the edge of the atmosphere with the entire universe bending to your will."
+    ],
+    [
+     "Every breath you take creates a gold rush; every blink shifts the tectonic plates."
+    ],
+    [
+     "You can accept your reign as the undisputed, invincible god of accidental success."
+    ],
+    [
+     "Or you can try one final, impossible loss to see if the fabric of space can hold."
+    ],
+    [
+     "You have ten seconds to pick your path before the probability engine overloads."
+    ],
+    [
+     "Ten. Nine. Eight. Seven. Six. Five. Four. Three. Two. One."
+    ],
+    [
+     "Both endings are waiting right now in the Shorts on this channel. Choose your door."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Outro",
+   "lines": [
+    [
+     "That is how far reality bends before winning becomes an absolute cage."
+    ],
+    [
+     "Next up: You Started With $1 and Doubled It Every Hour."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}

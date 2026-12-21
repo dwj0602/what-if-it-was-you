@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Qué Pasaría Si Tu Suerte Se Duplicara Cada Vez Que Pierdes",
+  "intro": "Para la pérdida veinte, vacías todas las máquinas de peluches del centro comercial. Retrocede hasta la pérdida uno.",
+  "chapters": [
+   "Hook",
+   "Pérdida Uno",
+   "Cuatro Pérdidas",
+   "Ocho Pérdidas",
+   "Doce Pérdidas",
+   "Dieciséis Pérdidas",
+   "Veinte Pérdidas",
+   "Veinticuatro Pérdidas",
+   "El Umbral",
+   "Outro"
+  ]
+ },
+ "pt": {
+  "title": "E Se Sua Sorte Dobrasse Cada Vez Que Você Perdesse",
+  "intro": "Na vigésima perda, você esvazia todas as máquinas de garra do shopping. Volte para a primeira perda.",
+  "chapters": [
+   "Hook",
+   "Perda Um",
+   "Quatro Perdas",
+   "Oito Perdas",
+   "Doze Perdas",
+   "Dezesseis Perdas",
+   "Vinte Perdas",
+   "Vinte e Quatro Perdas",
+   "O Limiar",
+   "Outro"
+  ]
+ },
+ "hi": {
+  "title": "क्या हो अगर हर हार के साथ आपकी किस्मत दोगुनी हो जाए",
+  "intro": "बीसवीं हार तक, आप मॉल की सभी क्लॉ मशीनों को खाली कर देते हैं। पहली हार पर वापस जाएं।",
+  "chapters": [
+   "Hook",
+   "Loss One",
+   "Loss Four",
+   "Loss Eight",
+   "Loss Twelve",
+   "Loss Sixteen",
+   "Loss Twenty",
+   "Loss Twenty-Four",
+   "The Threshold",
+   "Outro"
+  ]
+ },
+ "fr": {
+  "title": "Et Si Votre Chance Doublait À Chaque Fois Que Vous Perdiez",
+  "intro": "À la vingtième perte, vous videz toutes les machines à pinces du centre commercial. Retour à la première perte.",
+  "chapters": [
+   "Hook",
+   "Perte Un",
+   "Quatre Pertes",
+   "Huit Pertes",
+   "Douze Pertes",
+   "Seize Pertes",
+   "Vingt Pertes",
+   "Vingt-Quatre Pertes",
+   "Le Seuil",
+   "Outro"
+  ]
+ },
+ "de": {
+  "title": "Was Wäre, Wenn Sich Dein Glück Bei Jedem Verlust Verdoppeln würde",
+  "intro": "Beim zwanzigsten Verlust räumst du alle Greifarmautomaten im Einkaufszentrum leer. Zurück zu Verlust eins.",
+  "chapters": [
+   "Hook",
+   "Verlust Eins",
+   "Vier Verluste",
+   "Acht Verluste",
+   "Zwölf Verluste",
+   "Sechzehn Verluste",
+   "Zwanzig Verluste",
+   "Vierundzwanzig Verluste",
+   "Die Schwelle",
+   "Outro"
+  ]
+ }
+}

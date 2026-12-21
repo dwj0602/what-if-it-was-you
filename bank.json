@@ -8,5 +8,15 @@
   "asset_id": 915559961,
   "size_mb": 143.8,
   "created_at": "2026-12-21T11:39:52Z"
+ },
+ {
+  "episode": 9,
+  "slug": "luck-doubles-every-loss",
+  "title": "What If Your Luck Doubled Every Time You Lost",
+  "ep_dir": "episodes/ep09-luck-doubles-every-loss",
+  "asset": "ep09-luck-doubles-every-loss.tar.gz",
+  "asset_id": 915706069,
+  "size_mb": 135.4,
+  "created_at": "2026-12-21T12:15:21Z"
  }
 ]
