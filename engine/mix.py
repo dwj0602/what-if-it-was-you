@@ -62,6 +62,13 @@ def put(buf, x, t, g=1.0):
     i = int(t * SR)
     if i >= len(buf):
         return
+    if i < 0:
+        # Clip starts before t=0 (e.g. title whoosh on a one-line cold open such as a Door Short):
+        # drop the part before the start and place the rest at index 0, so numpy never negative-indexes.
+        x = x[-i:]
+        i = 0
+        if len(x) == 0:
+            return
     j = min(len(buf), i + len(x))
     buf[i:j] += g * x[:j - i]
 
@@ -119,7 +126,7 @@ def _is_close(s):
 
 
 first = T['scenes'][0]
-ttl = first['lines'][-1]['start'] - 0.1
+ttl = max(0.0, first['lines'][-1]['start'] - 0.1)
 levels = [s for s in T['scenes'] if s['level'] >= 1 and not _is_close(s)]
 lastlvl = levels[-1] if levels else T['scenes'][-1]
 closing = [s for s in T['scenes'] if _is_close(s)]
