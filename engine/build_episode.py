@@ -982,7 +982,10 @@ def main():
             f'Inspect this 1280x720 YouTube thumbnail for "{meta["title"]}". '
             'Check: high visual contrast, bold legible text clear of YouTube bottom-right duration badge, '
             'no overlapping/garbled text, and compelling split composition. For a thumbnail, text in the bottom-right '
-            'corner (under YouTube\'s duration badge) or text too small to read on a phone is also a BLOCKER.',
+            'corner (under YouTube\'s duration badge) or text too small to read on a phone is also a BLOCKER. '
+            f'TOPIC MATCH: the artwork must show THIS topic, "{topic_obj["topic"]}". If either half shows imagery that '
+            'clearly belongs to a different topic (for example an astronaut or space scene on a thumbnail about '
+            'avalanches), that is a BLOCKER; name what is off-topic in blockers.',
             [thumb_path],
         )
         if thumb_qa['pass'] or t_try == 3:
