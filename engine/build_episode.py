@@ -966,7 +966,7 @@ QA_RULES = (
     '\nHow to judge: these are small preview copies, so tiny text can look soft; that alone is not a defect. '
     'Captions at the bottom and the HUD at the top left are drawn by the engine and are known good, so do not judge '
     'caption wording or spacing. Next-episode teasers in the outro are intended. '
-    'A BLOCKER is: a black, blank or corrupt frame; ANY faceless grey silhouette/figure (legacy person()), ANY overwhelmingly dark/black background (>75% dark), or ANY static/frozen scene across frames in the same chapter; drawn text that is garbled, misspelled, cut off by the frame '
+    'A BLOCKER is: a black, blank or corrupt frame; ANY faceless grey silhouette/figure (the legacy person() drawing: a solid grey blob with no face, no outline and no colour; the approved stickman() characters are black-outlined, expressive stick figures with faces and coloured clothes/auras and are NOT blockers), ANY overwhelmingly dark/black background (>75% dark), or ANY static/frozen scene across frames in the same chapter; drawn text that is garbled, misspelled, cut off by the frame '
     'edge, or covering the caption zone or the HUD; a broken or missing drawing where a scene should show one; anything '
     'graphic, a brand name, or a break of the channel content rules; imagery that clearly belongs to a different topic '
     '(for example an astronaut in a video about avalanches). Everything else is MINOR (style, taste, clutter).\n'
