@@ -78,8 +78,57 @@ for si, sc in enumerate(S['scenes']):
         'start': round(start, 3), 'end': round(end, 3), 'lines': lines,
     })
     t = end
+# Cold-open fit: the Kokoro fallback reads slower than Gemini TTS, and a wordy hook can push the intro past
+# validate.py's 10.5 s cold-open limit (bank runs failed with a 12.3 s intro). Gently speed up ONLY the intro
+# lines (pitch preserved, at most 1.35x) so Chapter 1 starts by ~10 s. Short hooks are left untouched.
+def _fit_cold_open(tl, target=10.0, limit=10.5, max_tempo=1.35):
+    import subprocess
+    scenes = tl['scenes']
+    if len(scenes) < 2 or scenes[0].get('id') != 'intro':
+        return
+    sc0 = scenes[0]
+    dur0 = sc0['end'] - sc0['start']
+    speech = sum(ln['dur'] for ln in sc0['lines'])
+    if dur0 <= limit or speech <= 0:
+        return
+    overhead = dur0 - speech
+    tempo = min(max_tempo, speech / max(1.0, target - overhead))
+    if tempo <= 1.01:
+        return
+    old_lines = [(ln['start'], ln['dur']) for ln in sc0['lines']]
+    cur = old_lines[0][0]
+    for li, ln in enumerate(sc0['lines']):
+        tmp = ln['file'] + '.fit.wav'
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', ln['file'], '-af', 'atempo=%.4f' % tempo,
+                        '-ar', str(SR), tmp], check=True)
+        os.replace(tmp, ln['file'])
+        d = len(sf.read(ln['file'])[0]) / SR
+        ln['start'] = round(cur, 3)
+        ln['dur'] = round(d, 3)
+        if li + 1 < len(old_lines):
+            gap = old_lines[li + 1][0] - (old_lines[li][0] + old_lines[li][1])
+            cur = cur + d + gap
+        else:
+            cur = cur + d
+    old_last_end = old_lines[-1][0] + old_lines[-1][1]
+    tail = sc0['end'] - old_last_end  # keep the intro's original tail exactly
+    new_end = cur + tail
+    shift = new_end - sc0['end']
+    sc0['end'] = round(new_end, 3)
+    for sc in scenes[1:]:
+        sc['start'] = round(sc['start'] + shift, 3)
+        sc['end'] = round(sc['end'] + shift, 3)
+        for ln in sc['lines']:
+            ln['start'] = round(ln['start'] + shift, 3)
+    tl['total'] = round(tl['total'] + shift, 3)
+    tl['cold_open_tempo'] = round(tempo, 4)
+    print('COLD OPEN FIT: intro was %.1fs; sped intro lines %.2fx -> %.1fs' % (dur0, tempo, sc0['end'] - sc0['start']),
+          flush=True)
+
+
 tl['total'] = round(t, 3)
+_fit_cold_open(tl)
 json.dump(tl, open(os.path.join(build, 'timeline.json'), 'w'), indent=1)
-print('TOTAL %.1f s (max cap %.0f s)' % (t, MAX_DUR))
-if t > MAX_DUR:
-    print('!! WARNING: timeline %.1fs exceeds max_duration_sec %.0fs' % (t, MAX_DUR), flush=True)
+print('TOTAL %.1f s (max cap %.0f s)' % (tl['total'], MAX_DUR))
+if tl['total'] > MAX_DUR:
+    print('!! WARNING: timeline %.1fs exceeds max_duration_sec %.0fs' % (tl['total'], MAX_DUR), flush=True)

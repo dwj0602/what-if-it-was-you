@@ -321,8 +321,8 @@ def validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
     if IS_WHAT_IF:
         errors.extend(door_errors(script))
         intro_words = sum(len(ln[0].split()) for ln in scenes[0].get('lines', []))
-        if intro_words > 34:
-            errors.append('intro has %d words (max 34 words so cold open stays <= 10 seconds)' % intro_words)
+        if intro_words > 28:
+            errors.append('intro has %d words (max 28 words so cold open stays <= 10 seconds)' % intro_words)
         outro_lines = scenes[-1].get('lines', [])
         outro_text = ' '.join(ln[0] for ln in outro_lines)
         outro_words = len(outro_text.split())
