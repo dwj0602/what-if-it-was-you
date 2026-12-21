@@ -140,6 +140,9 @@ info = {
     'created_at': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
     'shorts': shorts,
 }
+# Instagram/Reels disclosure metadata (additive; Make ignores unknown keys): realistic AI TTS narration needs
+# Instagram's 'Add AI label' since Dec 2, 2026.
+info.update({'ai_generated_audio': True, 'instagram_ai_label_required': True})
 json.dump(info, open(os.path.join(BUILD, 'episode.json'), 'w'), indent=1, ensure_ascii=False)
 print(json.dumps({k: v for k, v in info.items() if k not in ('description', 'shorts')}, indent=1))
 for sh in shorts:

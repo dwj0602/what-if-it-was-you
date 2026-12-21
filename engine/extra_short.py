@@ -67,10 +67,12 @@ sj = os.path.join(tmp, 'social.json')
 queue = json.load(open(sj)) if os.path.exists(sj) else []
 queue = [e for e in queue if e.get('key') != 'extra-' + slug]
 cap = '%s\n\nFull videos on YouTube: %s\n\n%s' % (plain, HANDLE, ' '.join(tags + ['#reels']))
+import social  # noqa: E402  (2026 Instagram caption: hook + SEO body + DM share CTA + <=5 niche hashtags)
+ig_cap = social.instagram_caption(plain)
 queue.append({'episode': 0, 'k': 1, 'file': name, 'post_at': A.post, 'title': plain,
-              'caption_instagram': cap, 'caption_facebook': cap,
+              'caption_instagram': ig_cap, 'caption_facebook': cap,
               'caption_tiktok': ('%s %s' % (plain, ' '.join(tags[:3])))[:150],
-              'cover': cover, 'key': 'extra-' + slug})
+              'cover': cover, 'key': 'extra-' + slug, **social.reel_metadata()})
 queue.sort(key=lambda e: e['post_at'])
 json.dump(queue, open(sj, 'w'), indent=1, ensure_ascii=False)
 g = ['git', '-C', tmp, '-c', 'user.name=Claude', '-c', 'user.email=noreply@anthropic.com']

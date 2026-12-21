@@ -28,5 +28,29 @@
  "make_check": [
   10,
   37
- ]
+ ],
+ "instagram": {
+  "seo_name": "What If It Was You | Stick Figure Scenarios",
+  "bio": "What happens to YOU if you break the rules of reality?\nStick-figure survival & escalating \"What If\" stories\nFull 12-min episodes on YouTube",
+  "hashtags": [
+   "#whatif",
+   "#stickfigureanimation",
+   "#hypotheticalscenarios",
+   "#survivalscience",
+   "#whatifitwasyou"
+  ],
+  "account_type": "Creator",
+  "share_cta": "Send this to the friend who swears they'd survive to the end.",
+  "discussion": "How far would YOU make it?",
+  "max_hashtags": 5,
+  "hook_max_chars": 125,
+  "settings": {
+   "upload_highest_quality": true,
+   "allow_remix_and_story_share": true,
+   "google_search_indexing": true,
+   "ai_label_for_tts": true
+  },
+  "monetization_angle": "DM-trigger keyword automation + sponsorships (gaming, VPN, sleep/focus apps) + Shoppable Reels for survival/gadget tie-ins",
+  "body": "This stick-figure What If story walks through every escalating stage of the scenario, step by step, until the stakes turn deadly. Stick-figure survival and hypothetical \"what if you\" stories."
+ }
 }
