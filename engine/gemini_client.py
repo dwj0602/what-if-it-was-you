@@ -15,7 +15,7 @@ import urllib.error
 import urllib.request
 
 DEFAULT_MODEL = 'gemini-3.5-flash-lite'
-FALLBACK_MODELS = ('gemini-flash-lite-latest',)
+FALLBACK_MODELS = ('gemini-flash-lite-latest', 'gemini-2.5-flash')  # separate free-tier daily quota; used only when the flash-lite models are 429/exhausted
 API_BASE = 'https://generativelanguage.googleapis.com/v1beta/models'
 
 
