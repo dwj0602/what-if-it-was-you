@@ -38,12 +38,22 @@ rng = np.random.default_rng(7)
 S = {s['id']: s for s in T['scenes']}
 
 
+def _line(sid, i):
+    # Gemini-written sfx.py sometimes asks for a line that a scene does not have (e.g. L('open', 1) on a
+    # one-line cold open of a Door Short). Clamp to the nearest real line instead of crashing the whole build.
+    lines = S[sid]['lines']
+    i = int(i)
+    if i < 0:
+        i = max(0, len(lines) + i)
+    return lines[min(i, len(lines) - 1)]
+
+
 def L(sid, i):
-    return S[sid]['lines'][i]['start']
+    return _line(sid, i)['start']
 
 
 def D(sid, i):
-    return S[sid]['lines'][i]['dur']
+    return _line(sid, i)['dur']
 
 
 def movavg(x, k):
