@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "¿Qué pasaría si empezaras con $1 y se duplicara cada hora?",
+  "intro": "Para la hora 30, estás enterrado bajo una montaña de dinero más alta que el Everest.",
+  "chapters": [
+   "Hook",
+   "El Billete Único",
+   "Comida para Todos",
+   "Autos de Lujo",
+   "Mansiones por Hora",
+   "Millonarios Desayunando",
+   "Colapso Económico Global",
+   "Colapso del Patio",
+   "La Elección Final",
+   "Siguiente escenario"
+  ]
+ },
+ "pt": {
+  "title": "E Se Você Começasse com $1 e Dobrasse a Cada Hora?",
+  "intro": "Na hora 30, você está enterrado sob uma montanha de dinheiro maior que o Everest.",
+  "chapters": [
+   "Hook",
+   "A Nota Única",
+   "Almoço para Todos",
+   "Carros de Luxo",
+   "Mansões por Hora",
+   "Milionários no Café",
+   "Colapso Econômico Global",
+   "Colapso no Quintal",
+   "A Escolha Final",
+   "Próximo cenário"
+  ]
+ },
+ "hi": {
+  "title": "What If You Started With $1 and Doubled It Every Hour",
+  "intro": "घंटे 30 तक, आप एवरेस्ट से ऊँचे पैसों के पहाड़ के नीचे दबे हैं।",
+  "chapters": [
+   "Hook",
+   "एक डॉलर",
+   "सबके लिए लंच",
+   "कार शोरूम",
+   "हॉर्ली हवेली",
+   "अरबपति नाश्ता",
+   "वैश्विक अर्थव्यवस्था",
+   "पिछवाड़ा पतन",
+   "अंतिम विकल्प",
+   "अगला दृश्य"
+  ]
+ },
+ "fr": {
+  "title": "Et Si Vous Commenciez avec 1$ et le Doubliez Toutes les Heures",
+  "intro": "À l'heure 30, vous êtes enseveli sous une montagne d'argent plus haute que l'Everest.",
+  "chapters": [
+   "Hook",
+   "Le Billet Unique",
+   "Repas pour Tous",
+   "Concessionnaire Auto",
+   "Mansions Horaires",
+   "Milliardaires au Petit Déjeuner",
+   "Effondrement Économique Global",
+   "Effondrement du Jardin",
+   "Le Choix Final",
+   "Scénario suivant"
+  ]
+ },
+ "de": {
+  "title": "Was Wäre Wenn Du Mit 1$ Startetest und Jede Stunde Verdoppeltest",
+  "intro": "Um Stunde 30 bist du unter einem Bargeldberg begraben, der höher ist als der Everest.",
+  "chapters": [
+   "Hook",
+   "Der Einzelne Schein",
+   "Mittagessen für Alle",
+   "Autohaus Rausch",
+   "Stündliche Villen",
+   "milliardäre beim Frühstück",
+   "Globaler Wirtschaftskollaps",
+   "Hinterhof Kollaps",
+   "Die Letzte Wahl",
+   "Nächstes Szenario"
+  ]
+ }
+}

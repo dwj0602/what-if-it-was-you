@@ -1,0 +1,568 @@
+{
+ "episode": 10,
+ "slug": "one-dollar-doubles-every-hour",
+ "topic": "You Started With $1 and Doubled It Every Hour",
+ "title": "What If You Started With $1 and Doubled It Every Hour",
+ "short_kicker": "ONE DOLLAR DOUBLES HOURLY",
+ "next_topic": "You Jumped Twice as High Every Day",
+ "shorts": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "CASH",
+  "left_label": "HOUR 1",
+  "right_label": "HOUR 30"
+ },
+ "auto_thumb_beats": [
+  {
+   "badge": "HOUR 6",
+   "headline": "64 DOLLARS",
+   "theme": "comic",
+   "pose": "celebrate",
+   "expression": "smug",
+   "prop": "money"
+  },
+  {
+   "badge": "HOUR 18",
+   "headline": "262K DOLLARS",
+   "theme": "city",
+   "pose": "lift",
+   "expression": "hero",
+   "prop": "car"
+  },
+  {
+   "badge": "HOUR 30",
+   "headline": "FORTUNE COLLAPSE",
+   "theme": "sunset",
+   "pose": "run",
+   "expression": "shocked",
+   "prop": "clock"
+  }
+ ],
+ "doors": {
+  "A": {
+   "label": "Burn the cash stack",
+   "title": "What Happens When You Burn A Billion Dollars",
+   "lines": [
+    [
+     "You picked Door A: You decided to feed the unstoppable cash mountain into a giant industrial furnace."
+    ],
+    [
+     "You throw in millions by the second while sirens wail across the entire neighborhood."
+    ],
+    [
+     "The bills burn so hot they melt the steel incinerator walls into glowing liquid slag."
+    ],
+    [
+     "Yet the exponential math laughs at your bonfire as fresh stacks materialize faster than fire can consume them."
+    ],
+    [
+     "Within minutes the burning cash volcano erupts into the sky like a terrifying financial super-volcano."
+    ],
+    [
+     "You stare in horror as smoke rings made of charred hundred-dollar bills drift across the atmosphere."
+    ],
+    [
+     "Destruction only fuels the algorithm, turning your backyard into a permanent monetary crater."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Feed the bank vault",
+   "title": "What Happens When You Break Every Global Bank",
+   "lines": [
+    [
+     "You picked Door B: You marched straight to the federal reserve to deposit your ridiculous hourly fortune."
+    ],
+    [
+     "Bank guards freeze as your wheelbarrow of cash swells from a mountain into a towering skyscraper."
+    ],
+    [
+     "Digital banking systems crash simultaneously across every continent as the numbers overflow past maximum limits."
+    ],
+    [
+     "The Federal Reserve chairman drops his phone in sheer disbelief while watching your account ticker spin."
+    ],
+    [
+     "Every ATM on Earth starts dispensing hundred-dollar bills like malfunctioning slot machines."
+    ],
+    [
+     "Global currencies collapse into absolute worthlessness in less than sixty seconds of compounding."
+    ],
+    [
+     "You walk out of the ruined bank holding the entire planetary economy in your left pocket."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By Hour 30, you are buried under a mountain of cash taller than Mount Everest."
+    ],
+    [
+     "Rewind to Hour 1 holding a single crumpled dollar."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "HOUR 1",
+   "name": "The Single Bill",
+   "short_hook": "ONE DOLLAR TO START",
+   "fact": "Exponential growth doubles the total sum at every fixed interval without slowing down.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "When you start with one dollar doubling every hour, you expect a cute little savings account."
+    ],
+    [
+     "Hour one begins with a single crisp paper bill sitting on your kitchen table."
+    ],
+    [
+     "You fold the note in half and watch the magic trick of compound math ignite instantly."
+    ],
+    [
+     "Mathematics never gets tired, never takes a break, and certainly never stops counting."
+    ],
+    [
+     "By sixty minutes flat, that single Lincoln turns into two dollars without warning."
+    ],
+    [
+     "It feels like a silly parlor trick you would show friends at a boring diner."
+    ],
+    [
+     "You grab two bills and stack them neatly while sipping your morning tap water."
+    ],
+    [
+     "Two dollars becomes four dollars as the clock ticks forward with ruthless robotic precision."
+    ],
+    [
+     "Four dollars becomes eight dollars before you can even finish scrolling your timeline."
+    ],
+    [
+     "Eight dollars becomes sixteen dollars as your wallet stretches dangerously at the seams."
+    ],
+    [
+     "Sixteen dollars becomes thirty-two dollars and suddenly your pockets feel surprisingly heavy."
+    ],
+    [
+     "Thirty-two dollars hits sixty-four dollars right as your stomach starts growling fiercely."
+    ],
+    [
+     "You grab your jacket because the local lunch spot is calling your name loudly."
+    ],
+    [
+     "But lunch money was just the warm-up for the financial storm heading your way."
+    ],
+    [
+     "Because the next hour is about to feed an entire city block."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "HOUR 6",
+   "name": "Lunch For Everyone",
+   "short_hook": "BUYING LUNCH FOR THE BLOCK",
+   "fact": "At hour six, sixty-four dollars can easily buy meals for an entire neighborhood diner.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "At hour six, your pile has reached sixty-four dollars of pure unadulterated cash."
+    ],
+    [
+     "You march down to the local diner ready to become the most popular customer alive."
+    ],
+    [
+     "You slam sixty-four dollars on the counter and order burgers for everyone in sight."
+    ],
+    [
+     "The elderly cashier drops her spatula in pure shock while staring at the green cascade."
+    ],
+    [
+     "Strangers cheer your name as milkshakes and fries arrive in chaotic mountainous waves."
+    ],
+    [
+     "Sixty-four doubles to one hundred twenty-eight dollars while you take your first bite."
+    ],
+    [
+     "One hundred twenty-eight becomes two hundred fifty-six dollars before your drink refills."
+    ],
+    [
+     "Two hundred fifty-six jumps to five hundred twelve dollars sitting right inside your napkin."
+    ],
+    [
+     "Five twelve becomes one thousand twenty-four dollars as patrons watch in stunned silence."
+    ],
+    [
+     "You slide a grand across the counter just to pay for a simple turkey club."
+    ],
+    [
+     "The cook yells that you overpaid by nine hundred and ninety dollars in cash."
+    ],
+    [
+     "You wave off the change because the clock keeps ticking relentlessly toward doom."
+    ],
+    [
+     "One thousand doubles again into over two thousand dollars inside your jacket lining."
+    ],
+    [
+     "Two thousand hits four thousand ninety-six dollars right as you step back outside."
+    ],
+    [
+     "And a brand-new car dealership across the street catches your wandering eyes."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "HOUR 12",
+   "name": "Car Dealership Spree",
+   "short_hook": "PAYING OFF A BRAND NEW CAR",
+   "fact": "Four thousand dollars matches the price of reliable used commuter vehicles worldwide.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "At hour twelve, your wealth hits four thousand ninety-six dollars of heavy paper stacks."
+    ],
+    [
+     "You walk straight onto a luxury car lot wearing sweatpants and muddy sneakers."
+    ],
+    [
+     "A slick salesman tries to steer you toward affordable economy models with basic warranties."
+    ],
+    [
+     "You point at the shiniest sports car on the showroom floor with absolute confidence."
+    ],
+    [
+     "Four thousand doubles to eight thousand one hundred ninety-two dollars right on the hood."
+    ],
+    [
+     "Eight thousand becomes sixteen thousand three hundred eighty-four dollars in seconds."
+    ],
+    [
+     "Sixteen thousand jumps to thirty-two thousand seven hundred sixty-eight dollars instantly."
+    ],
+    [
+     "You slap thirty-two thousand cash down and demand the keys immediately without financing."
+    ],
+    [
+     "The salesman's calculator short-circuits as thirty-two doubles to sixty-five thousand."
+    ],
+    [
+     "Sixty-five thousand becomes one hundred thirty-one thousand dollars while opening doors."
+    ],
+    [
+     "One hundred thirty-one thousand doubles to two hundred sixty-two thousand one hundred forty-four."
+    ],
+    [
+     "You just bought a supercar outright while waiting for the paperwork to print."
+    ],
+    [
+     "Dealership managers run out with champagne bottles shaking violently in pure panic."
+    ],
+    [
+     "You toss the keys in the air because driving a car feels way too slow now."
+    ],
+    [
+     "Because hourly mansions are waiting for you down the highway."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "HOUR 18",
+   "name": "Hourly Mansions",
+   "short_hook": "BUYING A MANSION EVERY HOUR",
+   "fact": "Compounding numbers past two hundred thousand dollars accelerates faster than real estate markets.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "At hour eighteen, your pile sits at two hundred sixty-two thousand one hundred forty-four dollars."
+    ],
+    [
+     "You realize buying a fancy car is small-time when you can buy real estate hourly."
+    ],
+    [
+     "Two hundred sixty-two thousand doubles to over half a million dollars in your lap."
+    ],
+    [
+     "Half a million hits one million forty-eight thousand five hundred seventy-six dollars flat."
+    ],
+    [
+     "You buy a sprawling cliffside mansion with cash stacked like firewood in the foyer."
+    ],
+    [
+     "One million doubles to two million ninety-seven thousand one hundred fifty-two dollars."
+    ],
+    [
+     "You buy the neighboring mansion just because their garden gnome looks slightly annoying."
+    ],
+    [
+     "Two million doubles to four million one hundred ninety-four thousand three hundred four."
+    ],
+    [
+     "Four million jumps to eight million three hundred eighty-eight thousand six hundred eight."
+    ],
+    [
+     "Helicopters circle your estate as reporters try to figure out your secret money source."
+    ],
+    [
+     "Eight million doubles to sixteen million seven hundred seventy-seven thousand two hundred sixteen."
+    ],
+    [
+     "Sixteen million becomes thirty-three million five hundred fifty-four thousand four hundred thirty-two."
+    ],
+    [
+     "Your living room is now completely filled with bricks of banded hundred-dollar bills."
+    ],
+    [
+     "You are eating breakfast while out-earning entire multinational corporations before noon."
+    ],
+    [
+     "And billionaires are starting to look like peasants compared to your breakfast cereal."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "HOUR 22",
+   "name": "Billionaires At Breakfast",
+   "short_hook": "OUT EARNING BILLIONAIRES EATING CEREAL",
+   "fact": "Exponential doubling past sixty-seven million dollars surpasses the GDP of small island nations.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "At hour twenty-two, your wealth explodes past sixty-seven million one hundred eight thousand dollars."
+    ],
+    [
+     "You sit in your golden bathrobe eating generic sugary cereal while checking your stash."
+    ],
+    [
+     "Sixty-seven million doubles to one hundred thirty-four million two hundred seventeen thousand."
+    ],
+    [
+     "One hundred thirty-four million becomes two hundred sixty-eight million four hundred thirty-five thousand."
+    ],
+    [
+     "Tech billionaires are calling your phone begging to borrow pocket change for coffee."
+    ],
+    [
+     "Two hundred sixty-eight million doubles to five hundred thirty-six million eight hundred seventy thousand."
+    ],
+    [
+     "Five hundred thirty-six million smashes straight through the one billion dollar mark."
+    ],
+    [
+     "One billion doubles to two billion one hundred forty-seven million four hundred eighty-three thousand."
+    ],
+    [
+     "Your cereal bowl overflows with hundred-dollar bills because you ran out of napkins."
+    ],
+    [
+     "Two billion becomes four billion two hundred ninety-four million nine hundred sixty-seven thousand."
+    ],
+    [
+     "Wall Street stock exchanges halt trading nationwide as your cash volume breaks tickers."
+    ],
+    [
+     "Four billion doubles to eight billion five hundred eighty-nine million nine hundred thirty-four thousand."
+    ],
+    [
+     "Central banks across the globe are sounding emergency sirens in underground bunkers."
+    ],
+    [
+     "Your house is groaning under the physical weight of trillions in crisp paper currency."
+    ],
+    [
+     "And global financial systems are about to experience a catastrophic meltdown."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "HOUR 26",
+   "name": "Global Economy Collapse",
+   "short_hook": "BREAKING THE GLOBAL ECONOMY",
+   "fact": "At hour twenty-six, the total sum exceeds thirty-four trillion dollars, surpassing US national debt.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "At hour twenty-six, your funds hit thirty-four billion three hundred fifty-nine million dollars."
+    ],
+    [
+     "Thirty-four billion doubles to sixty-eight billion seven hundred nineteen million seven0."
+    ],
+    [
+     "Sixty-eight billion jumps to one hundred thirty-seven billion four hundred thirty-eight million."
+    ],
+    [
+     "You single-handedly outpace the richest person on Earth every single sixty seconds."
+    ],
+    [
+     "One hundred thirty-seven billion doubles to two hundred seventy-four billion eight hundred million."
+    ],
+    [
+     "Two hundred seventy-four billion becomes five hundred forty-nine billion seven00 million."
+    ],
+    [
+     "Five hundred forty-nine billion smashes past one trillion three hundred seventy billion dollars."
+    ],
+    [
+     "One trillion doubles to two trillion seven hundred forty-8 billion nine00 million dollars."
+    ],
+    [
+     "International trade agreements shatter into dust because money no longer has any stable value."
+    ],
+    [
+     "Two trillion becomes five trillion four09 billion nine00 million four hundred thousand."
+    ],
+    [
+     "Five trillion doubles to ten trillion nine09 billion eight00 million eight hundred thousand."
+    ],
+    [
+     "Presidential cabinets hold emergency televised addresses about your backyard cash volcano."
+    ],
+    [
+     "Ten trillion doubles to twenty-one trillion nine07 billion six01 million six00 thousand."
+    ],
+    [
+     "Twenty-one trillion jumps to forty-3 trillion nine05 billion two03 million two00 thousand."
+    ],
+    [
+     "Your mansion walls bulge outward as green paper currency spills through every window."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "HOUR 30",
+   "name": "Backyard Collapse",
+   "short_hook": "BACKYARD COLLAPSE UNDER CASH MOUNTAINS",
+   "fact": "At hour thirty, the physical volume of paper currency exceeds one quintillion cubic feet of mass.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "At hour thirty, your compounding wealth reaches five hundred forty-9 trillion seven00 billion."
+    ],
+    [
+     "Five hundred forty-9 trillion doubles to over one quintillion one hundred trillion dollars."
+    ],
+    [
+     "The sheer physical weight of paper cash collapses your backyard deep into the earth."
+    ],
+    [
+     "Billions of paper bills crush your luxury swimming pool into a dense block of pulp."
+    ],
+    [
+     "Your mansion disappears beneath an expanding avalanche of hundred-dollar bills."
+    ],
+    [
+     "The mountain of cash grows taller than Mount Everest in a terrifying green spire."
+    ],
+    [
+     "Satellites in low Earth orbit photograph your colossal monetary mountain from space."
+    ],
+    [
+     "Airplanes are forced to reroute their flight paths to avoid crashing into your vault."
+    ],
+    [
+     "The gravity of the cash pile starts warping local weather patterns and wind currents."
+    ],
+    [
+     "You climb toward the snowy peak of your cash mountain wearing a heavy winter parka."
+    ],
+    [
+     "Below you, entire suburban neighborhoods vanish under millions of tons of green paper."
+    ],
+    [
+     "The doubling continues relentlessly every single second without slowing down a fraction."
+    ],
+    [
+     "You realize you must invent a way to stop the math before it crushes planet Earth."
+    ],
+    [
+     "Your phone screen flashes red as the final hour approaches with inescapable doom."
+    ],
+    [
+     "You stand at the ultimate crossroads of survival and wealth."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "HOUR 30.5",
+   "name": "The Final Choice",
+   "short_hook": "CHOOSE YOUR FINAL ESCAPE",
+   "beat": "door",
+   "fact": "Choosing between containment and destruction is the only way to survive exponential expansion.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "At hour thirty point five, your cash mountain threatens to crush the entire northern hemisphere."
+    ],
+    [
+     "You stand at the absolute summit looking down at a world drowning in paper currency."
+    ],
+    [
+     "Two emergency buttons blink in front of you on a handheld remote control device."
+    ],
+    [
+     "Door A: Burn the cash stack in an industrial furnace to reset global math."
+    ],
+    [
+     "Door B: Feed the bank vault to crash every financial institution on Earth."
+    ],
+    [
+     "You have ten seconds to make your definitive choice before the planet collapses."
+    ],
+    [
+     "Ten. Nine. Eight. Seven. Six. Five. Four. Three. Two. One."
+    ],
+    [
+     "Both endings are waiting right now in the Shorts on this channel, Door A and Door B."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Next scenario",
+   "lines": [
+    [
+     "That is how far reality bends before money crushes physics."
+    ],
+    [
+     "Next up: You Jumped Twice as High Every Day."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}
