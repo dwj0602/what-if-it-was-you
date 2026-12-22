@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Qué Pasaría Si Saltaras El Doble de Alto Cada Día durante 30 Días",
+  "intro": "Para el día 30, lanzas un autobús urbano a la órbita. Retrocedamos al día uno.",
+  "chapters": [
+   "Hook",
+   "El Charco",
+   "La Canasta de Baloncesto",
+   "La Casa",
+   "El Rascacielos",
+   "El Avión Comercial",
+   "Velocidad de Escape",
+   "La Caminata de Arrastre",
+   "La Elección Final",
+   "Siguiente escenario"
+  ]
+ },
+ "pt": {
+  "title": "E Se Você Pulasse o Dobro da Altura Todos os Dias por 30 Dias",
+  "intro": "No dia 30, você arremessa um ônibus urbano para a órbita. Voltemos ao dia um.",
+  "chapters": [
+   "Hook",
+   "A Poça",
+   "A Tabela de Basquete",
+   "A Casa",
+   "O Arrão-céu",
+   "O Avião Comercial",
+   "Velocidade de Escape",
+   "A Caminhada de Arraste",
+   "A Escolha Final",
+   "Próximo cenário"
+  ]
+ },
+ "hi": {
+  "title": "क्या हो अगर आप 30 दिनों तक हर दिन दोगुना ऊँचा कूदें",
+  "intro": "दिन 30 तक, आप एक शहर की बस को कक्षा में फेंक देते हैं। दिन 1 पर वापस जाएं।",
+  "chapters": [
+   "Hook",
+   "छोटा गड्ढा",
+   "बास्केटबॉल हूप",
+   "घर",
+   "गगनचुम्बी इमारत",
+   "वाणिज्यिक विमान",
+   "पलायन वेग",
+   "शफन वॉक",
+   "अंतिम विकल्प",
+   "अगला परिदृश्य"
+  ]
+ },
+ "fr": {
+  "title": "Et Si Vous Sautiez Deux Fois Plus Haut Chaque Jour pendant 30 Jours",
+  "intro": "Au jour 30, vous envoyez un bus urbain en orbite. Revenons au jour un.",
+  "chapters": [
+   "Hook",
+   "La Plaque d'Eau",
+   "Le Panier de Basket",
+   "La Maison",
+   "Le Gratte-ciel",
+   "L'Avion de Ligne",
+   "Vitesse de Libération",
+   "La Marche Glissée",
+   "Le Choix Final",
+   "Scénario suivant"
+  ]
+ },
+ "de": {
+  "title": "Was Wäre, Wenn Du 30 Tage Lang Jeden Tag Doppelt So Hoch Sprungst",
+  "intro": "An Tag 30 katapolltierst du einen Stadtbus in den Orbit. Zurück zu Tag 1.",
+  "chapters": [
+   "Hook",
+   "Die Pfütze",
+   "Der Basketballkorb",
+   "Das Haus",
+   "Der Wolkenkratzer",
+   "Das Passagierflugzeug",
+   "Fluchtgeschwindigkeit",
+   "Der Schleifschritt",
+   "Die Letzte Wahl",
+   "Nächstes Szenario"
+  ]
+ }
+}

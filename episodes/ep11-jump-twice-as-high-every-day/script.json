@@ -1,0 +1,598 @@
+{
+ "episode": 11,
+ "slug": "jump-twice-as-high-every-day",
+ "topic": "You Jumped Twice as High Every Day",
+ "title": "What If You Jumped Twice as High Every Day for 30 Days",
+ "short_kicker": "TWICE AS HIGH EVERY DAY",
+ "next_topic": "Gravity Dropped 10% Every Day For Only You",
+ "shorts": [
+  "c1",
+  "c2",
+  "c3",
+  "c5"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   5.1
+  ],
+  "right": [
+   "c4",
+   60.0
+  ],
+  "word": "TOO HIGH",
+  "left_label": "DAY 1",
+  "right_label": "SPACE"
+ },
+ "auto_thumb_beats": [
+  {
+   "badge": "DAY 7",
+   "headline": "128X HIGHER LEAPS",
+   "theme": "city",
+   "pose": "jump",
+   "expression": "shocked",
+   "prop": "building"
+  },
+  {
+   "badge": "DAY 14",
+   "headline": "STRATOSPHERE BOUND",
+   "theme": "sunset",
+   "pose": "fly",
+   "expression": "hero",
+   "prop": "clouds"
+  },
+  {
+   "badge": "DAY 21",
+   "headline": "ESCAPE VELOCITY",
+   "theme": "lab",
+   "pose": "celebrate",
+   "expression": "smug",
+   "prop": "clock"
+  }
+ ],
+ "doors": {
+  "A": {
+   "label": "Stay in Low Earth Orbit",
+   "title": "Why Staying in Orbit Was a Bad Idea",
+   "lines": [
+    [
+     "You picked Door A: staying in orbit as a human satellite."
+    ],
+    [
+     "Without a spacesuit, your lungs boil in the vacuum of space within ninety seconds."
+    ],
+    [
+     "Solar radiation cooks your skin while you circle the globe every ninety minutes."
+    ],
+    [
+     "You become an eternal monument of flesh orbiting above your former hometown."
+    ],
+    [
+     "At least the view of the sunrise from up here is completely unmatched."
+    ],
+    [
+     "Until atmospheric drag finally pulls your frozen body back down in three weeks."
+    ],
+    [
+     "And you realize gravity always collects its debts in the end."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Bounce Back Down Immediately",
+   "title": "What Happens When You Bounce Back to Earth",
+   "lines": [
+    [
+     "You picked Door B: calculating the angle to bounce right back down."
+    ],
+    [
+     "You aim your final leap straight through the cloud layer toward a dense forest."
+    ],
+    [
+     "Terminal velocity hits you like a brick wall at one hundred and twenty miles per hour."
+    ],
+    [
+     "You punch a crater the size of a swimming pool straight into the pine trees."
+    ],
+    [
+     "Miraculously, your doubled-up leg bones absorb the kinetic impact like shock absorbers."
+    ],
+    [
+     "You climb out of the smoking crater completely unhurt and utterly exhausted."
+    ],
+    [
+     "Then you accidentally sneeze and launch yourself right back into the stratosphere."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By Day 30, you accidentally flick a city bus into orbit."
+    ],
+    [
+     "Rewind to Day 1."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "DAY 1",
+   "name": "The Puddle",
+   "short_hook": "BARELY CLEARING A SINGLE PUDDLE",
+   "fact": "Average human vertical jump is about 16 to 20 inches.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day one of your bizarre condition, you barely clear a sidewalk puddle."
+    ],
+    [
+     "You push off the wet concrete with ordinary human muscle strength."
+    ],
+    [
+     "Instead of landing in the murky water, you soar a full two feet in the air."
+    ],
+    [
+     "You land safely on the dry pavement with a slightly confused stumble."
+    ],
+    [
+     "It feels like wearing springs on your shoes for the very first time."
+    ],
+    [
+     "You laugh it off as a lucky bounce and walk home for dinner."
+    ],
+    [
+     "Your leg muscles feel completely normal, holding no hint of what is coming."
+    ],
+    [
+     "You sleep soundly, unaware your cellular biology is rewriting itself overnight."
+    ],
+    [
+     "Every single muscle fiber is doubling its explosive output efficiency."
+    ],
+    [
+     "By morning, the laws of biomechanics are about to break completely."
+    ],
+    [
+     "Because when you wake up to catch the morning paper, things change."
+    ],
+    [
+     "The front step is waiting for your feet."
+    ],
+    [
+     "And tomorrow, you will not just clear a puddle."
+    ],
+    [
+     "You will clear your entire front yard before your coffee can even brew."
+    ],
+    [
+     "But the fence at the edge of the yard was standing in your way."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 3",
+   "name": "The Basketball Hoop",
+   "short_hook": "DUNKING EFFORTLESSLY ON TEN FOOT HOOPS",
+   "fact": "A standard basketball hoop is exactly ten feet high.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "On Day three, your jumping height hits eight feet with zero effort."
+    ],
+    [
+     "You wander down to the local neighborhood park asphalt court."
+    ],
+    [
+     "A standard basketball rim sits ten feet above the cracking concrete."
+    ],
+    [
+     "You bend your knees slightly and give a casual little twitch."
+    ],
+    [
+     "Suddenly you are floating eye to eye with the orange steel rim."
+    ],
+    [
+     "You slam the basketball down with the fury of a professional athlete."
+    ],
+    [
+     "The chain-link net rattles violently from the sheer unexpected force."
+    ],
+    [
+     "The teenagers on the court stare at you with absolute dropped jaws."
+    ],
+    [
+     "You try to play it cool like you did not just defy physics."
+    ],
+    [
+     "Gravity feels lighter on your calves, like you are walking on trampolines."
+    ],
+    [
+     "You take another step to walk away and accidentally leap over the backboard."
+    ],
+    [
+     "You grab onto the top of the metal structure to keep from flying higher."
+    ],
+    [
+     "Your sneakers dangle three stories above the startled kids below."
+    ],
+    [
+     "You realize your jumping power is compounding exponentially every twenty four hours."
+    ],
+    [
+     "And tomorrow's leap is going to put you right over the rooftops."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 6",
+   "name": "The House",
+   "short_hook": "CLEARING A TWO STORY HOUSE",
+   "fact": "A standard two-story suburban house is roughly twenty feet tall.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day six, your maximum vertical leap reaches sixty four feet high."
+    ],
+    [
+     "You stand in your backyard staring at your two-story suburban house."
+    ],
+    [
+     "It looks tiny now, like a child's toy block on the grass."
+    ],
+    [
+     "You flex your quads and compress your joints into a tight spring."
+    ],
+    [
+     "A gentle push sends you rocketing straight past the bedroom windows."
+    ],
+    [
+     "You clear the peaked roof by a clean thirty feet in the air."
+    ],
+    [
+     "For a brief second, you hover at the apex of your miraculous arc."
+    ],
+    [
+     "You look down at the entire neighborhood laid out like a map."
+    ],
+    [
+     "Then gravity remembers you and pulls you down like an anvil."
+    ],
+    [
+     "You land on your lawn with a shockwave that rattles the patio chairs."
+    ],
+    [
+     "The turf caves in under your sneakers in a dramatic dusty crater."
+    ],
+    [
+     "Your neighbors run out of their front doors shouting in pure panic."
+    ],
+    [
+     "You wave awkwardly while dusting grass clippings off your knees."
+    ],
+    [
+     "You calculate tomorrow's multiplier and break out into a cold sweat."
+    ],
+    [
+     "Because tomorrow, houses won't be high enough to contain your legs."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 10",
+   "name": "The Skyscraper",
+   "short_hook": "LEAPING OVER SKYSCRAPERS WITH A PARACHUTE",
+   "fact": "Skyscrapers typically start around five hundred feet in height.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day ten, your leap hits one thousand feet and you need a parachute."
+    ],
+    [
+     "You strap a bright orange skydiving rig tightly across your chest."
+    ],
+    [
+     "Downtown office towers loom around you like concrete mountains."
+    ],
+    [
+     "You crouch down between two downtown bank headquarters."
+    ],
+    [
+     "A microscopic twitch of your toes launches you past the fiftieth floor."
+    ],
+    [
+     "Wind howls past your ears at hurricane speeds in the upper air."
+    ],
+    [
+     "You sail right over the corporate spire of the tallest building in town."
+    ],
+    [
+     "Pigeons look like specks of dust far below your flying sneakers."
+    ],
+    [
+     "Panic sets in as the upward momentum finally starts to fade away."
+    ],
+    [
+     "You pull the rip cord and the nylon canopy snaps open with a crack."
+    ],
+    [
+     "The sudden deceleration jerks your shoulders with brutal G-force."
+    ],
+    [
+     "You drift slowly downward past bewildered office workers drinking coffee."
+    ],
+    [
+     "You land right on a public bus stop roof, shattering the glass shelter."
+    ],
+    [
+     "Commuters scatter in all directions while you untangle your parachute lines."
+    ],
+    [
+     "You need to get inside before the math gets even more terrifying."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DAY 14",
+   "name": "The Airliner",
+   "short_hook": "REACHING COMMERCIAL AIRLINE ALTITUDES",
+   "fact": "Commercial airliners cruise at roughly thirty five thousand feet.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day fourteen, your jump reaches thirty two thousand feet in altitude."
+    ],
+    [
+     "You pack a heavy winter parka and an oxygen mask in a duffel."
+    ],
+    [
+     "Standing in an open desert field, you prepare for the biggest hop yet."
+    ],
+    [
+     "You push off the sand and the ground vanishes instantly beneath you."
+    ],
+    [
+     "Within seconds, you rocket right through the fluffy white cumulus clouds."
+    ],
+    [
+     "The air temperature plummets below zero as the atmosphere thins out."
+    ],
+    [
+     "Your breath freezes into tiny crystals against your heavy winter jacket."
+    ],
+    [
+     "A commercial Boeing passenger jet flies horizontally fifty feet to your left."
+    ],
+    [
+     "Passengers inside peer out their tiny oval windows and stare at you."
+    ],
+    [
+     "A businessman drops his laptop bag in absolute frozen disbelief."
+    ],
+    [
+     "You wave politely at the flustered co-pilot through the cockpit glass."
+    ],
+    [
+     "Then your upward trajectory finally peaks at cruising altitude."
+    ],
+    [
+     "You pull your emergency parachute cord and begin the long, freezing descent."
+    ],
+    [
+     "Your fingers are numb with frostbite by the time you touch the dirt."
+    ],
+    [
+     "And the numbers for next week defy all known laws of physics."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 18",
+   "name": "Escape Velocity",
+   "short_hook": "REACHING ESCAPE VELOCITY FROM ONE TINY HOP",
+   "fact": "Earth's escape velocity is roughly twenty five thousand miles per hour.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day eighteen, a single tiny hop hits millions of feet."
+    ],
+    [
+     "You are standing in an empty salt flat wearing a custom astronaut suit."
+    ],
+    [
+     "You accidentally bounce with the force of a Saturn V rocket launch."
+    ],
+    [
+     "The ground blurs into a green and blue sphere beneath your boots."
+    ],
+    [
+     "You break through the stratosphere and enter the black void of space."
+    ],
+    [
+     "Earth shrinks into a glowing marble cradled in the vast darkness."
+    ],
+    [
+     "You realize your legs have officially exceeded Earth escape velocity."
+    ],
+    [
+     "Without a tether, you are never coming back down to the surface."
+    ],
+    [
+     "You drift silently past communication satellites orbiting the planet."
+    ],
+    [
+     "Astronauts on the International Space Station wave as you float past them."
+    ],
+    [
+     "You use a compressed air canister from your suit to alter your trajectory."
+    ],
+    [
+     "You aim yourself back toward the atmospheric entry interface."
+    ],
+    [
+     "Friction heats your heat-resistant shield to a glowing orange plasma."
+    ],
+    [
+     "You punch back through the cloud deck like a blazing shooting star."
+    ],
+    [
+     "Landing in the ocean with a colossal splash, you hatch a desperate plan."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DAY 21",
+   "name": "The Shuffle Walk",
+   "short_hook": "LEARNING TO SHUFFLE WALK EVERYWHERE ON EARTH",
+   "fact": "A normal human step covers about two and a half feet of ground.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day twenty one, a single ordinary sneeze sends you to the Moon."
+    ],
+    [
+     "You must now shuffle your feet across the floor like an ice skater."
+    ],
+    [
+     "Lifting either foot even a millimeter launches you into low orbit."
+    ],
+    [
+     "You slide your weighted boots along your kitchen linoleum very carefully."
+    ],
+    [
+     "Your grocery bags are bolted to lead plates on the floor."
+    ],
+    [
+     "A sudden itch in your nose makes your whole body tense up in terror."
+    ],
+    [
+     "You slap your hand over your face to stifle the incoming sneeze."
+    ],
+    [
+     "Even the tiny muscle twitch of a sneeze threatens to launch you skyward."
+    ],
+    [
+     "Your friends visit you by wearing magnetic boots and sliding along too."
+    ],
+    [
+     "The entire house is anchored to bedrock with heavy steel anchor cables."
+    ],
+    [
+     "You live in constant fear of tripping over the living room rug."
+    ],
+    [
+     "Because tripping means leaving the atmosphere for a very long trip."
+    ],
+    [
+     "You look at your calculator and check the projected multiplier for Day 30."
+    ],
+    [
+     "The math suggests you will shatter the solar system with a calf flex."
+    ],
+    [
+     "And time is running out to make your ultimate final decision."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "DAY 30",
+   "name": "The Choice",
+   "short_hook": "THE FINAL CHOICE BEFORE THE COSMIC LEAP",
+   "fact": "The multiplier after thirty days reaches over one billion times.",
+   "fact_at": 3,
+   "beat": "door",
+   "lines": [
+    [
+     "On Day thirty, your jumping power reaches one billion times normal."
+    ],
+    [
+     "Your calves hum with enough potential energy to crack the planet."
+    ],
+    [
+     "A single heartbeat makes your body vibrate against the anchor cables."
+    ],
+    [
+     "Scientists surround your fortified bunker with Geiger counters and cameras."
+    ],
+    [
+     "You have ten seconds to choose your final destination before liftoff."
+    ],
+    [
+     "Do you stay in orbit forever or bounce back down to the dirt."
+    ],
+    [
+     "You have 10 seconds."
+    ],
+    [
+     "10."
+    ],
+    [
+     "9."
+    ],
+    [
+     "8."
+    ],
+    [
+     "7."
+    ],
+    [
+     "6."
+    ],
+    [
+     "5."
+    ],
+    [
+     "4."
+    ],
+    [
+     "3."
+    ],
+    [
+     "2."
+    ],
+    [
+     "1."
+    ],
+    [
+     "Both endings are waiting right now in the Shorts on this channel, Door A and Door B."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Next scenario",
+   "lines": [
+    [
+     "That is how far reality bends before your legs break the math."
+    ],
+    [
+     "Next up: Gravity Dropped 10% Every Day For Only You."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}
