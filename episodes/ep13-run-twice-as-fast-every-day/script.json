@@ -1,0 +1,563 @@
+{
+ "episode": 13,
+ "slug": "run-twice-as-fast-every-day",
+ "topic": "You Ran Twice as Fast Every Day",
+ "title": "What If You Doubled Your Running Speed Every Single Day",
+ "short_kicker": "DOUBLING SPEED EVERY 24 HOURS",
+ "next_topic": "Your IQ Increased by 10 Points Every Day",
+ "shorts": [
+  "c1",
+  "c3",
+  "c5",
+  "c7"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "MACH 100",
+  "left_label": "DAY 1",
+  "right_label": "DAY 20"
+ },
+ "doors": {
+  "A": {
+   "label": "Run through the void",
+   "title": "What Happens When You Run Fast Enough to Leave Earth Entirely",
+   "lines": [
+    [
+     "You picked Door A: launching yourself straight off the curve of the planet into open space."
+    ],
+    [
+     "Without atmospheric drag to slow you down, your daily doubling compounds instantly."
+    ],
+    [
+     "By midnight you skip across moon craters like stepping stones on a garden path."
+    ],
+    [
+     "Gravity loses its grip completely as your momentum hurls you past the asteroid belt."
+    ],
+    [
+     "You are sprinting through the vacuum of the solar system at multiple times the speed of light."
+    ],
+    [
+     "Starlight stretches into neon lasers while your sneakers burn up in a final flash of pure energy."
+    ],
+    [
+     "And then, you realize you have nowhere left to run because you already circled the universe."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Brake against the ground",
+   "title": "What Happens When You Try to Stop Running at Light Speed",
+   "lines": [
+    [
+     "You picked Door B: slamming your heels down to stop before your velocity tears reality apart."
+    ],
+    [
+     "The friction of your soles against the continental crust generates a wall of incandescent plasma."
+    ],
+    [
+     "Entire mountain ranges flatten into glass as your body slides across half a continent."
+    ],
+    [
+     "Cities blur into a single streak of white-hot concrete while the shockwave circles the globe."
+    ],
+    [
+     "You finally come to a dead stop right in the middle of the Pacific Ocean."
+    ],
+    [
+     "The water boils away instantly, leaving you standing on the exposed ocean floor in absolute silence."
+    ],
+    [
+     "Then, the displaced water rushes back in from every direction to close the gap."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By Day 10, your sneakers melt off your feet as you circle the entire planet in forty seconds."
+    ],
+    [
+     "Rewind to Day 1."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "DAY 1",
+   "name": "The Jogger",
+   "short_hook": "STARTING OUT AT SIX MILES",
+   "fact": "Average human jogging speed is about six miles per hour.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day 1 of running twice as fast every day, you step outside for a normal six mile per hour morning jog."
+    ],
+    [
+     "Your sneakers hit the sidewalk with a steady rhythmic thud against the concrete."
+    ],
+    [
+     "Neighborhood dogs bark as you breeze past mailboxes without breaking a sweat."
+    ],
+    [
+     "Your morning exercise feels completely effortless, like floating on air."
+    ],
+    [
+     "You finish your usual three mile loop in record time and head back inside for breakfast."
+    ],
+    [
+     "Your calves feel slightly warm, but nothing out of the ordinary for a fit person."
+    ],
+    [
+     "You check your watch and smile at how easy staying healthy is going to be."
+    ],
+    [
+     "Even your breathing rate is completely normal and relaxed."
+    ],
+    [
+     "You grab a glass of water and stretch your legs on the living room rug."
+    ],
+    [
+     "The sun is barely rising over the rooftops as you sip your orange juice."
+    ],
+    [
+     "You have no idea what tomorrow's math is going to do to your daily routine."
+    ],
+    [
+     "Two times six is twelve, which sounds fast, but totally manageable."
+    ],
+    [
+     "You rest your legs on the couch and wait for tomorrow morning."
+    ],
+    [
+     "Because tomorrow, the multiplication table is going to rewrite physics."
+    ],
+    [
+     "Little did you know, the pavement was already preparing to fight back."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 2",
+   "name": "The Sprinter",
+   "short_hook": "TWELVE MILES PER HOUR SPRINT",
+   "fact": "Twelve mph matches the pace of a competitive marathon runner.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day 2 of running twice as fast every day, your morning jog jumps straight to twelve miles per hour."
+    ],
+    [
+     "You step out your front door and instantly rocket past the garbage cans."
+    ],
+    [
+     "Cyclists in full gear look like they are standing completely still as you fly by."
+    ],
+    [
+     "Your stride lengthens and your sneakers start gripping the asphalt with serious force."
+    ],
+    [
+     "Wind rushes past your ears, howling like a miniature hurricane."
+    ],
+    [
+     "You clear your entire neighborhood block in less than thirty seconds."
+    ],
+    [
+     "People waiting at the bus stop just stare with dropped jaws as a blur of a hoodie."
+    ],
+    [
+     "Your heart rate spikes as your muscles adapt to the sudden surge in output."
+    ],
+    [
+     "Stopping requires planning because your momentum carries you half a block past your driveway."
+    ],
+    [
+     "You skid to a halt on the lawn, leaving two smoking rubber streaks in the grass."
+    ],
+    [
+     "Your shoes are already showing faint wisps of smoke from the friction."
+    ],
+    [
+     "You pant heavily, wiping sweat from your forehead with a shaking hand."
+    ],
+    [
+     "Twelve miles per hour was exhausting, but tomorrow the multiplier doubles again."
+    ],
+    [
+     "Twenty-four miles per hour is coming, and your local highway is waiting."
+    ],
+    [
+     "Before you could catch your breath, the speed limit signs became a blurry joke."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 3",
+   "name": "The Highway Racer",
+   "short_hook": "OUTRUNNING CARS ON THE FREEWAY",
+   "fact": "Twenty-four mph exceeds the top speed of most domestic pets.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day 3 of running twice as fast every day, you hit twenty-four miles per hour right out of the gate."
+    ],
+    [
+     "You decide to take your morning run directly onto the interstate shoulder."
+    ],
+    [
+     "Commuters in sedans do double takes as you match their exact speed in the slow lane."
+    ],
+    [
+     "You exchange confused glances with a driver eating a breakfast sandwich in traffic."
+    ],
+    [
+     "Your sneakers slap against the concrete with the sound of a rapid-fire drum."
+    ],
+    [
+     "Potholes appear and disappear beneath your feet before your brain can even register them."
+    ],
+    [
+     "The wind resistance feels like pushing against a solid wall of water."
+    ],
+    [
+     "You weave effortlessly between highway markers like a living race car."
+    ],
+    [
+     "Your lungs burn from the sheer volume of air rushing down your throat."
+    ],
+    [
+     "A semi-truck honks its horn in absolute disbelief as you accelerate past its trailer."
+    ],
+    [
+     "You peel off the exit ramp at twenty miles an hour and slide across the intersection."
+    ],
+    [
+     "Your running shoes are melting at the heels, smelling intensely of burnt rubber."
+    ],
+    [
+     "You collapse onto a park bench, legs vibrating from the sheer velocity."
+    ],
+    [
+     "Forty-eight miles per hour is tomorrow, and the speed limit is no longer optional."
+    ],
+    [
+     "Little did you know, the insects were about to become lethal projectiles."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 5",
+   "name": "The Bullet Dodger",
+   "short_hook": "BREAKING ONE HUNDRED MILES PER HOUR",
+   "fact": "Ninety-six mph is faster than a professional baseball pitch.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day 5 of running twice as fast every day, your speed crosses ninety-six miles per hour."
+    ],
+    [
+     "You step onto an empty desert highway because local roads are far too crowded."
+    ],
+    [
+     "You push off the ground and instantly leave a shockwave rippling through the dust."
+    ],
+    [
+     "Bumblebees hit your chest like high-velocity paintballs fired from a cannon."
+    ],
+    [
+     "You have to tilt your head down to keep your eyes from watering shut in the slipstream."
+    ],
+    [
+     "Telegraph poles blur together into a single continuous gray wall on your right."
+    ],
+    [
+     "Your sneakers are practically gone, leaving glowing red embers on the asphalt."
+    ],
+    [
+     "You are moving faster than a cheetah falling out of an airplane."
+    ],
+    [
+     "Every pebble on the road feels like a mine waiting to detonate under your toes."
+    ],
+    [
+     "You lean into the turns with the aggressive posture of a fighter jet pilot."
+    ],
+    [
+     "The sound of your footsteps merges into a continuous mechanical roar."
+    ],
+    [
+     "You overshoot your stopping point by three whole miles before scrubbing off speed."
+    ],
+    [
+     "Your bare feet are glowing with frictional heat against the cool desert air."
+    ],
+    [
+     "One hundred ninety-two miles per hour is tomorrow, and the sound barrier is calling."
+    ],
+    [
+     "But the atmosphere was about to push back with devastating fury."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DAY 7",
+   "name": "The Sonic Crusher",
+   "short_hook": "SHATTERING WINDOWS AT MACH ONE",
+   "fact": "Mach one is seven hundred sixty-seven miles per hour at sea level.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day 7 of running twice as fast every day, you shatter the sound barrier at seven hundred sixty-seven miles per hour."
+    ],
+    [
+     "You launch yourself across the salt flats as a gigantic sonic boom echoes behind you."
+    ],
+    [
+     "Every window in a ten-mile radius shatters into sparkling diamonds of glass."
+    ],
+    [
+     "Birds in mid-flight are knocked unconscious by the sheer pressure wave of your passing."
+    ],
+    [
+     "You cannot hear your own footsteps because you are traveling faster than sound itself."
+    ],
+    [
+     "A cone of white vapor condenses around your shoulders in the humid air."
+    ],
+    [
+     "Your running shorts shred into ribbons from the violent atmospheric drag."
+    ],
+    [
+     "The ground beneath your incinerated feet cracks from the thermal shock."
+    ],
+    [
+     "You cross state lines in the time it takes to blink your eyes."
+    ],
+    [
+     "Mountain ranges appear on the horizon and vanish behind you instantly."
+    ],
+    [
+     "You try to slow down, but your kinetic energy is staggering."
+    ],
+    [
+     "You skid across a dry lake bed, carving a trench fifty feet wide into the dirt."
+    ],
+    [
+     "Smoke billows from your charred footprints as you finally come to a stop."
+    ],
+    [
+     "Fifteen hundred miles per hour is tomorrow, and orbital physics await."
+    ],
+    [
+     "And then, the friction started turning your clothes into plasma."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 10",
+   "name": "The Plasma Trail",
+   "short_hook": "CIRCULAR ORBIT AT SIX THOUSAND MPH",
+   "fact": "Six thousand mph is about eight times the speed of a high-powered rifle bullet.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day 10 of running twice as fast every day, your velocity reaches six thousand one hundred forty-four miles per hour."
+    ],
+    [
+     "Air molecules slam into your chest so violently they ionize into glowing purple plasma."
+    ],
+    [
+     "Your cotton hoodie bursts into bright orange flames within a fraction of a second."
+    ],
+    [
+     "You are running so fast that the curvature of the Earth starts dropping away beneath you."
+    ],
+    [
+     "Clouds streak past your face like cotton candy caught in a jet turbine."
+    ],
+    [
+     "The friction generates enough heat to melt the asphalt into molten glass behind you."
+    ],
+    [
+     "You circle the entire planet in just forty seconds flat."
+    ],
+    [
+     "Oceans look like tiny blue puddles and continents fit inside your peripheral vision."
+    ],
+    [
+     "Radio towers blur into dashed lines as you leap across entire time zones."
+    ],
+    [
+     "Your body weight shifts dynamically to counteract the centrifugal forces trying to fling you into space."
+    ],
+    [
+     "You feel like a falling meteor leaving a blazing trail across the stratosphere."
+    ],
+    [
+     "Slowing down takes half an ocean to dissipate your insane momentum."
+    ],
+    [
+     "You splash down in the middle of the Pacific, boiling a cubic mile of seawater instantly."
+    ],
+    [
+     "Twelve thousand miles per hour is tomorrow, and the ocean surface is your treadmill."
+    ],
+    [
+     "Little did you know, the water tension was about to treat your feet like skipping stones."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DAY 14",
+   "name": "The Ocean Glider",
+   "short_hook": "RUNNING ACROSS THE OPEN OCEAN",
+   "fact": "At ninety-eight thousand mph, you travel twelve miles every single second.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day 14 of running twice as fast every day, your speed hits ninety-eight thousand three hundred four miles per hour."
+    ],
+    [
+     "You sprint off the coast of California directly onto the surface of the Pacific Ocean."
+    ],
+    [
+     "Surface tension and velocity combine so perfectly that you skip across the waves without sinking."
+    ],
+    [
+     "Every time your foot strikes the water, a massive geyser erupts behind you like a depth charge."
+    ],
+    [
+     "You cross from America to Japan in less than ninety seconds."
+    ],
+    [
+     "The wake of your passage creates a tsunami warning across three different continents."
+    ],
+    [
+     "Satellites in low Earth orbit look down and mistake your plasma trail for a shooting star."
+    ],
+    [
+     "The air ahead of you compresses into a solid wall of heat that glows blinding white."
+    ],
+    [
+     "You are moving fast enough to escape Earth's gravity well purely on horizontal momentum."
+    ],
+    [
+     "Whales breaching beneath your path see a streak of lightning flash across the brine."
+    ],
+    [
+     "Your boots vaporized days ago, so you are essentially running on barefoot plasma."
+    ],
+    [
+     "You make three full loops around the globe before you even finish your morning exhale."
+    ],
+    [
+     "Deceleration requires skimming the ice sheets of Antarctica to bleed off kinetic energy."
+    ],
+    [
+     "Nearly two hundred thousand miles per hour is tomorrow, and time dilation begins."
+    ],
+    [
+     "Before you could comprehend the math, your toast back home was still sitting in the toaster."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "DAY 20",
+   "name": "The Time Traveler",
+   "short_hook": "CROSSING THE GLOBE BEFORE BREAKFAST",
+   "fact": "At 6.2 million mph, you are traveling at roughly one percent of the speed of light.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day 20 of running twice as fast every day, your speed reaches six million two hundred ninety-one thousand four hundred fifty-six miles per hour."
+    ],
+    [
+     "You drop your piece of toast into the toaster in your kitchen."
+    ],
+    [
+     "Before the heating element even turns red, you sprint out the door and circle the planet eight hundred times."
+    ],
+    [
+     "You return to your kitchen and catch the toast as it pops up from the slot."
+    ],
+    [
+     "Special relativity kicks in hard as clock hands in your house slow down relative to your stride."
+    ],
+    [
+     "Starlight bends around your shoulders due to your extreme gravitational mass distortion."
+    ],
+    [
+     "You can see yesterday's sunset chasing tomorrow's sunrise across the Pacific horizon."
+    ],
+    [
+     "Your foot impacts create miniature craters on every continent simultaneously."
+    ],
+    [
+     "The atmosphere turns into an incandescent aurora borealis that wraps around the entire planet."
+    ],
+    [
+     "You are running so fast that your past self is still trying to figure out Day 1."
+    ],
+    [
+     "The entire globe spins like a blurred marble beneath your glowing footsteps."
+    ],
+    [
+     "You stop for a split second, and the sudden cessation of momentum nearly tears reality in half."
+    ],
+    [
+     "You stand in your kitchen holding your warm toast, breathing slightly faster than normal."
+    ],
+    [
+     "Choose your final path before your next stride shatters the universe into pieces."
+    ],
+    [
+     "You have ten seconds. Door A: run through the void. Door B: brake against the ground."
+    ]
+   ],
+   "beat": "door"
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Next scenario",
+   "lines": [
+    [
+     "That is how far reality bends before physics simply gives up."
+    ],
+    [
+     "Next up: Your IQ Increased by 10 Points Every Day."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}

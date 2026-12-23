@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "¿Qué pasaría si duplicaras tu velocidad al correr todos los días?",
+  "intro": "Para el Día 10, tus zapatillas se derriten mientras das la vuelta al planeta en cuarenta segundos. Retrocede al Día 1.",
+  "chapters": [
+   "El trote",
+   "El velocista",
+   "El corredor de autopista",
+   "El esquivador de balas",
+   "El triturador sónico",
+   "El rastro de plasma",
+   "El planeador oceánico",
+   "El viajero del tiempo",
+   "Elección final",
+   "Siguiente"
+  ]
+ },
+ "pt": {
+  "title": "E se você dobrasse sua velocidade de corrida todos os dias",
+  "intro": "No Dia 10, seus tênis derretem enquanto você dá a volta ao planeta em quarenta segundos. Volte para o Dia 1.",
+  "chapters": [
+   "A corrida leve",
+   "O velocista",
+   "O corredor de rodovia",
+   "O desviador de balas",
+   "O triturador sônico",
+   "O rastro de plasma",
+   "O planador oceánico",
+   "O viajante do tempo",
+   "Escolha final",
+   "Próximo"
+  ]
+ },
+ "hi": {
+  "title": "क्या हो अगर आप हर दिन अपनी दौड़ने की गति दोगुनी कर दें",
+  "intro": "दसवें दिन, आपके जूते पिघल जाते हैं जब आप चालीस सेकंड में पूरी पृथ्वी का चक्कर लगाते हैं। पहले दिन पर वापस जाएं।",
+  "chapters": [
+   "जॉगिंग",
+   "धावक",
+   "राजमार्ग धावक",
+   "बुलेट डोजर",
+   "सोनिक क्रशर",
+   "प्लाज्मा ट्रेल",
+   "महासागर ग्लाइंडर",
+   "समय यात्री",
+   "अंतिम विकल्प",
+   "अगला"
+  ]
+ },
+ "fr": {
+  "title": "Et si vous doublez votre vitesse de course chaque jour",
+  "intro": "Au 10e jour, vos baskets fondent pendant que vous faites le tour de la planète en quarante secondes. Retour au 1er jour.",
+  "chapters": [
+   "Le footing",
+   "Le sprinteur",
+   "Le coureur d'autoroute",
+   "L'esquiveur de balles",
+   "Le broyeur sonique",
+   "La traînée de plasma",
+   "Le planeur océanique",
+   "Le voyageur temporel",
+   "Choix final",
+   "Suivant"
+  ]
+ },
+ "de": {
+  "title": "Was wäre, wenn du deine Laufgeschwindigkeit jeden Tag verdoppelst",
+  "intro": "An Tag 10 schmelzen deine Sneaker, während du die Erde in vierzig Sekunden umrundest. Zurück zu Tag 1.",
+  "chapters": [
+   "Das Joggen",
+   "Der Sprinter",
+   "Der Autobahnläufer",
+   "Der Kugel-Ausweicher",
+   "Der Schall-Brecher",
+   "Die Plasmaspur",
+   "Der Ozeangleiter",
+   "Der Zeitreisende",
+   "Letzte Wahl",
+   "Weiter"
+  ]
+ }
+}

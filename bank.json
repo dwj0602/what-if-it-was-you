@@ -48,5 +48,15 @@
   "asset_id": 928166425,
   "size_mb": 136.5,
   "created_at": "2026-12-23T13:22:36Z"
+ },
+ {
+  "episode": 13,
+  "slug": "run-twice-as-fast-every-day",
+  "title": "What If You Doubled Your Running Speed Every Single Day",
+  "ep_dir": "episodes/ep13-run-twice-as-fast-every-day",
+  "asset": "ep13-run-twice-as-fast-every-day.tar.gz",
+  "asset_id": 928330315,
+  "size_mb": 135.7,
+  "created_at": "2026-12-23T13:54:47Z"
  }
 ]
