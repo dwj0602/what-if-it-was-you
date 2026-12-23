@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Qué pasa cuando la gravedad baja 10 por ciento cada día",
+  "intro": "Para el Día 10, la gravedad te repele mientras todos caminan normal. Retrocede al Día 1.",
+  "chapters": [
+   "El primer descenso",
+   "El rebote loco",
+   "Mitad normal",
+   "La zona del treinta por ciento",
+   "Deriva al diez por ciento",
+   "Cero gravedad real",
+   "Comienza la gravedad negativa",
+   "La elección final",
+   "Final",
+   "Siguiente"
+  ]
+ },
+ "pt": {
+  "title": "O que acontece quando a gravidade cai 10 por cento todo dia",
+  "intro": "No Dia 10, a gravidade te repele enquanto todos caminham normal. Volte para o Dia 1.",
+  "chapters": [
+   "A primeira queda",
+   "O salto maluco",
+   "Metade normal",
+   "A zona de trinta porcento",
+   "Deriva de dez porcento",
+   "Gravidade zero real",
+   "Começa a gravidade negativa",
+   "A escolha final",
+   "Fim",
+   "Próximo"
+  ]
+ },
+ "hi": {
+  "title": "Jab Gravity Har Din 10 Percent Kam Ho Jaye",
+  "intro": "Din 10 tak gravity aapko dhakelti hai jabki sabhi normal chalte hain. Din 1 par wapas chalo.",
+  "chapters": [
+   "Pehla girtav",
+   "Uchhalne wala din",
+   "Aadha normal",
+   "Tees percent zone",
+   "Das percent drift",
+   "Zero gravity reality",
+   "Negative gravity shuru",
+   "Antim chunav",
+   "Samapt",
+   "Agle"
+  ]
+ },
+ "fr": {
+  "title": "Que se passe-t-il quand la gravité baisse de 10 pour cent par jour",
+  "intro": "Au Jour 10, la gravité vous repousse alors que tout le monde marche normalement. Retour au Jour 1.",
+  "chapters": [
+   "La première baisse",
+   "Le rebond fou",
+   "Moitié normal",
+   "La zone trente pour cent",
+   "Dérive dix pour cent",
+   "Zéro gravité réelle",
+   "La gravité négative commence",
+   "Le choix final",
+   "Fin",
+   "Suivant"
+  ]
+ },
+ "de": {
+  "title": "Was passiert wenn die Schwerkraft jeden Tag um 10 Prozent sinkt",
+  "intro": "An Tag 10 stößt dich die Schwerkraft ab während alle normal gehen. Zurück zu Tag 1.",
+  "chapters": [
+   "Der erste Abfall",
+   "Das verrückte Hüpfen",
+   "Halb normal",
+   "Die Dreißigprozentzone",
+   "Zehnprozent Drift",
+   "Echte Schwerelosigkeit",
+   "Negative Schwerkraft beginnt",
+   "Die letzte Wahl",
+   "Ende",
+   "Nächste"
+  ]
+ }
+}

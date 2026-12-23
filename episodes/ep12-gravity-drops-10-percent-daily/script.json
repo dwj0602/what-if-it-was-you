@@ -1,0 +1,540 @@
+{
+ "episode": 12,
+ "slug": "gravity-drops-10-percent-daily",
+ "topic": "Gravity Dropped 10% Every Day For Only You",
+ "title": "What Happens When Gravity Drops 10 Percent Every Day",
+ "short_kicker": "GRAVITY DROPS 10% EVERY SINGLE DAY",
+ "next_topic": "You Ran Twice as Fast Every Day",
+ "shorts": [
+  "c1",
+  "c3",
+  "c5",
+  "c7"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "ZERO G",
+  "left_label": "DAY 1",
+  "right_label": "DAY 11"
+ },
+ "doors": {
+  "A": {
+   "label": "Anchor to the earth",
+   "title": "When You Bolt Yourself to the Concrete Forever",
+   "lines": [
+    [
+     "You picked Door A: driving massive steel anchor spikes straight through your boots and deep into the park asphalt."
+    ],
+    [
+     "The negative gravity pulls you upward with the force of a hydraulic lift, but the concrete holds fast."
+    ],
+    [
+     "Your joints groan under the impossible stretch as your body acts like a taut rubber band pulled both ways."
+    ],
+    [
+     "Pedestrians walk past your inverted face dangling from the sidewalk, staring in absolute silence at your pinned shoes."
+    ],
+    [
+     "You live your life upside down, eating upside down cereal while staring down at the distant, normal clouds."
+    ],
+    [
+     "Until a massive city construction crew arrives with jackhammers to fix a broken water pipe right under your boots."
+    ],
+    [
+     "The moment the last anchor bolt breaks free from the shattered concrete, you launch into the upper atmosphere like a missile."
+    ],
+    [
+     "And you keep climbing past commercial airliners while waving goodbye to the only home you ever knew."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Embrace the sky",
+   "title": "What Happens When You Let Go and Become a Satellite",
+   "lines": [
+    [
+     "You picked Door B: letting go of the heavy iron chains entirely and letting the negative gravity claim you."
+    ],
+    [
+     "You shoot past the rooftop antennas, piercing the lowest clouds in a matter of seconds as Earth shrinks below."
+    ],
+    [
+     "The air gets freezing cold and desperately thin, burning your lungs as you accelerate higher into the stratosphere."
+    ],
+    [
+     "Satellites streak past your blinking peripheral vision while weather balloons pop like tiny party favors in your wake."
+    ],
+    [
+     "You cross the Karman line, entering the silent, beautiful black void of outer space where up and down vanish forever."
+    ],
+    [
+     "Your body stabilizes in a stable orbit, circling the blue marble once every ninety minutes like a human moon."
+    ],
+    [
+     "Mission control radios are nothing more than static fuzz as you watch sunsets happen sixteen times a day."
+    ],
+    [
+     "You are no longer a pedestrian, but Earth's newest, loneliest, and most permanent artificial satellite."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By Day 10, gravity repels you while everyone else walks normally."
+    ],
+    [
+     "Rewind to Day 1."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "DAY 1",
+   "name": "The First Drop",
+   "short_hook": "GRAVITY DROPS TEN PERCENT TODAY",
+   "fact": "Earth gravity is 9.807 meters per second squared.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Day 1 of gravity dropping 10 percent begins with your morning commute down the apartment stairs."
+    ],
+    [
+     "You step forward and immediately feel lighter than usual, floating slightly off the wooden tread."
+    ],
+    [
+     "Your stride carries you twice as far as normal, bouncing like you are walking on hard-packed snow."
+    ],
+    [
+     "According to standard physics, your effective weight just dropped from one hundred eighty pounds to one hundred sixty."
+    ],
+    [
+     "You catch your reflection in the hallway mirror and notice you are standing an inch taller without slouching."
+    ],
+    [
+     "Walking to the subway feels like jogging on the Moon while everyone else trudges through normal drag."
+    ],
+    [
+     "You step onto the train platform and accidentally leap over the turnstile with a single lazy kick."
+    ],
+    [
+     "Commuters stare in sheer bewilderment as you float downward in slow motion like an action movie hero."
+    ],
+    [
+     "You laugh it off as a weird morning burst of energy, grabbing an empty seat by the window."
+    ],
+    [
+     "Your coffee cup feels noticeably weightless in your palm, spilling droplets that hover in mid-air."
+    ],
+    [
+     "You try to wipe the floating droplets away with a napkin, but they drift lazily toward the ceiling."
+    ],
+    [
+     "Other passengers whisper among themselves, pointing at the way your sneakers barely graze the rubber floor."
+    ],
+    [
+     "You step off at your stop and find yourself effortlessly bounding up the exit stairs three at a time."
+    ],
+    [
+     "It feels incredible, like discovering a cheat code hidden deep inside the fabric of everyday reality."
+    ],
+    [
+     "But tomorrow morning, the invisible dial in your personal universe is scheduled to turn down another notch."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 3",
+   "name": "The Bouncy Bounce",
+   "short_hook": "MOON WALKING IN THE GROCERY STORE",
+   "lines": [
+    [
+     "Day 3 of gravity dropping 10 percent daily puts your personal gravity down to a mere eighty percent."
+    ],
+    [
+     "Walking is now entirely obsolete; every step requires a conscious effort not to bounce into the streetlights."
+    ],
+    [
+     "You head to the local supermarket to grab milk, discovering that shopping carts are hilariously dangerous."
+    ],
+    [
+     "You push the metal cart forward and accidentally launch yourself backward into a display of cereal boxes."
+    ],
+    [
+     "Colorful oats rain down around your shoulders while store employees rush over to inspect the messy scene."
+    ],
+    [
+     "You try to stand up too fast and hit your head on the acoustic ceiling tiles with a hollow thud."
+    ],
+    [
+     "Shoppers pull out their phones to record the weird customer who keeps bouncing like an overgrown rubber ball."
+    ],
+    [
+     "Carrying groceries home requires anchoring your backpack with heavy textbooks just to stay on the pavement."
+    ],
+    [
+     "A sudden gust of autumn wind catches your jacket and lifts you three feet off the sidewalk entirely."
+    ],
+    [
+     "You paddle your arms in empty air like a panicked swimmer until your sneakers finally scrape the grass."
+    ],
+    [
+     "Back inside your apartment, you test your vertical leap and easily clear the kitchen counter from a standstill."
+    ],
+    [
+     "You drop a ceramic plate on the kitchen floor and watch it take three full seconds to shatter."
+    ],
+    [
+     "Gravity is no longer a constant law holding you down; it is becoming a slippery suggestion you can ignore."
+    ],
+    [
+     "You tape heavy lead diving weights to your ankles just to sleep flat on your mattress without drifting."
+    ],
+    [
+     "Yet as you close your eyes, you can already feel your body lifting against the straps for tomorrow's drop."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 5",
+   "name": "Halfway Normal",
+   "short_hook": "CUTTING GRAVITY IN HALF COMPLETELY",
+   "lines": [
+    [
+     "Day 5 of gravity dropping 10 percent daily hits the halfway mark at exactly fifty percent normal pull."
+    ],
+    [
+     "You wake up pressed against your bedroom ceiling because you forgot to secure your ankle weights last night."
+    ],
+    [
+     "Peeling yourself off the drywall requires grabbing the ceiling fan bracket like a ship's steering wheel."
+    ],
+    [
+     "Your coffee mug refuses to sit on the counter without industrial velcro holding it firmly in place."
+    ],
+    [
+     "You try to jog around the block, but every stride sends you soaring twenty feet into the hazy air."
+    ],
+    [
+     "Local pigeons look at you with deep professional jealousy as you glide past their rooftop nesting spots."
+    ],
+    [
+     "Traffic stops on Main Street as drivers rubbernecking at your aerial acrobatics cause a massive three-car fender bender."
+    ],
+    [
+     "Police cruisers pull up with sirens blaring, ordering you to come down immediately from a walnut tree branch."
+    ],
+    [
+     "You explain that you cannot simply come down because stepping off the branch sends you orbiting the park."
+    ],
+    [
+     "Firefighters raise their longest ladder truck, but you are already floating too high for their rescue basket."
+    ],
+    [
+     "You have to shimmy along utility wires like a squirrel until you reach the roof of the public library."
+    ],
+    [
+     "Crowds gather below chanting your name, filming your impossible rooftop survival on shaky smartphone cameras."
+    ],
+    [
+     "You realize hiding this condition is no longer an option when national news helicopters surround your position."
+    ],
+    [
+     "You grab a flagpole to keep from drifting into the jet stream while sunset paints the horizon gold."
+    ],
+    [
+     "And tomorrow, the invisible downward pull will drop down to forty percent of what humanity relies upon."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 7",
+   "name": "The Thirty Percent Zone",
+   "short_hook": "ANCHORED DOWN WITH SOLID STEEL CHAINS",
+   "lines": [
+    [
+     "Day 7 of gravity dropping 10 percent daily leaves you at thirty percent of Earth's normal downward force."
+    ],
+    [
+     "You are now tethered to a wooden park bench using heavy iron anchor chains normally meant for cargo ships."
+    ],
+    [
+     "Passersby walk normally along the paved walkway while you sit sideways against the bench slats like a flag."
+    ],
+    [
+     "The iron links clink loudly whenever the breeze shifts, keeping your boots firmly planted on the damp grass."
+    ],
+    [
+     "Scientists from the local university surround your bench with clipboards, Geiger counters, and baffled expressions."
+    ],
+    [
+     "They measure your localized gravitational field and find zero distortion anywhere outside your immediate body radius."
+    ],
+    [
+     "You are a walking physics anomaly defying every established law of mass and spatial curvature known to man."
+    ],
+    [
+     "Drinking water from a bottle requires a specialized straw because any open cup floats away instantly."
+    ],
+    [
+     "A stray dog sniffs your dangling sneakers, confused by the strange human floating horizontally off the bench."
+    ],
+    [
+     "You try to stand up to stretch your cramped legs, and the heavy chains instantly strain to their limit."
+    ],
+    [
+     "The steel links groan under the upward torque, threatening to snap like cheap plastic if you push harder."
+    ],
+    [
+     "Helicopters hover overhead broadcasting live updates about the chain-tethered citizen defying planetary physics."
+    ],
+    [
+     "You look up at the bright blue sky and wonder how your body will ever cope when the numbers hit zero."
+    ],
+    [
+     "The middle of your journey is over, but the truly terrifying descent into weightlessness is only accelerating."
+    ],
+    [
+     "Wait until you see what happens when the downward pull vanishes completely and the sky becomes your floor."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DAY 8",
+   "name": "Ten Percent Drift",
+   "short_hook": "BLOWING AWAY IN A GENTLE BREEZE",
+   "lines": [
+    [
+     "Day 8 of gravity dropping 10 percent daily reduces your personal gravity to a microscopic ten percent."
+    ],
+    [
+     "The heavy iron anchor chains are no longer enough; you now require industrial ratchet straps locked to concrete blocks."
+    ],
+    [
+     "A mild afternoon breeze catches your collar and lifts the entire concrete block off the municipal park grass."
+    ],
+    [
+     "You drift slowly across town like a giant human balloon while bystanders drop their ice cream in shock."
+    ],
+    [
+     "Traffic below comes to a total standstill as drivers honk horns and point cameras at your floating form."
+    ],
+    [
+     "You snag your sneakers on a telephone wire, spinning gently around the cables like a holiday decoration."
+    ],
+    [
+     "Utility workers in a bucket truck arrive ten minutes later to untangle you from the high-voltage lines."
+    ],
+    [
+     "They look at you in sheer disbelief as you float four inches above their fiberglass work basket."
+    ],
+    [
+     "You grab onto the bucket crane railing with white knuckles just to stay anchored to something solid."
+    ],
+    [
+     "The crane lowers you carefully back to the asphalt, where police officers secure you with heavy climbing ropes."
+    ],
+    [
+     "Your friends hold onto your jacket belt loops to keep you from drifting away during casual conversation."
+    ],
+    [
+     "Eating lunch requires swallowing your food very carefully to avoid choking while suspended upside down."
+    ],
+    [
+     "Every movement feels like swimming through molasses made of pure air and floating dust motes."
+    ],
+    [
+     "You realize with sinking dread that tomorrow's countdown will cross the threshold into complete zero gravity."
+    ],
+    [
+     "And beyond zero lies a terrifying realm where the ground below stops pulling and starts pushing away."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 9",
+   "name": "Zero G Reality",
+   "short_hook": "HITTING ABSOLUTE ZERO GRAVITY TODAY",
+   "lines": [
+    [
+     "Day 9 of gravity dropping 10 percent daily brings your personal gravity down to exactly zero percent."
+    ],
+    [
+     "You have completely stopped pulling toward the Earth, untethered from the planet that raised you."
+    ],
+    [
+     "The moment anyone lets go of your safety harness, you float effortlessly into the open gymnasium air."
+    ],
+    [
+     "Scientists secure you inside a specialized harness system designed for spacewalking astronauts in orbit."
+    ],
+    [
+     "You push off the gym floor with one finger and coast smoothly all the way to the high rafters."
+    ],
+    [
+     "The entire school district watches your live stream as you do flips near the championship banners."
+    ],
+    [
+     "Normal gravity continues around you for every other human being in the room without missing a beat."
+    ],
+    [
+     "They drop clipboards and pens that fall straight to the floor while your dropped notepad floats lazily sideways."
+    ],
+    [
+     "It is the ultimate divide between your reality and the standard laws governing everyone else on Earth."
+    ],
+    [
+     "You try to swim through the gymnasium air like an Olympic diver practicing in a zero-gravity pool."
+    ],
+    [
+     "Sweat beads on your forehead, refusing to drip down your cheeks, instead forming a growing watery orb."
+    ],
+    [
+     "The floating orb detaches and drifts into your glasses, blinding you temporarily in mid-air."
+    ],
+    [
+     "Researchers cheer from the bleachers, thrilled by the living physics experiment unfolding before their eyes."
+    ],
+    [
+     "Yet your stomach twists with profound anxiety as you look at the calendar marking tomorrow's final date."
+    ],
+    [
+     "Because when gravity drops past zero, the numbers stop being positive and turn aggressively negative."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DAY 10",
+   "name": "Negative Gravity Begins",
+   "short_hook": "THE CEILING BECOMES YOUR NEW FLOOR",
+   "lines": [
+    [
+     "Day 10 of gravity dropping 10 percent daily pushes you past zero into the nightmare of negative gravity."
+    ],
+    [
+     "The Earth beneath your feet stops being a floor and becomes a massive repelling force pushing you upward."
+    ],
+    [
+     "The moment your safety harness is unclipped in the courtyard, you shoot straight up toward the clouds."
+    ],
+    [
+     "You scream in sheer terror, paddling your arms frantically as the pavement drops away like an elevator."
+    ],
+    [
+     "Quick-thinking groundskeepers throw you a heavy gym rope attached to a bolted stadium tractor."
+    ],
+    [
+     "You catch the nylon line with both hands, dangling upside down like a kite caught in an invisible gale."
+    ],
+    [
+     "Your blood rushes entirely to your head, turning your face bright crimson as you hang from the sky."
+    ],
+    [
+     "Below you, pedestrians walk normally on the sidewalk, looking up at you dangling from the empty air."
+    ],
+    [
+     "You are no longer floating; you are literally falling upward at a steady, unstoppable acceleration."
+    ],
+    [
+     "The tractor tires begin to lift off the grass as your upward pull overpowers the vehicle's heavy engine."
+    ],
+    [
+     "Spectators rush over to sit on the tractor hood, adding extra ballast to keep the wheels on the ground."
+    ],
+    [
+     "Your shirt stretches tight against the rope harness as the negative gravitational pull grows stronger by the second."
+    ],
+    [
+     "You realize you cannot stay tethered to Earth forever without ripping yourself in half or pulling up the city grid."
+    ],
+    [
+     "The final threshold approaches in a matter of hours, threatening to launch you completely out of the atmosphere."
+    ],
+    [
+     "And now you face the ultimate choice of how to handle the sky claiming you for its own."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "DAY 11",
+   "name": "The Final Choice",
+   "beat": "door",
+   "short_hook": "CHOOSE YOUR ULTIMATE ESCAPE ROUTE",
+   "lines": [
+    [
+     "Day 11 of gravity dropping 10 percent daily brings negative gravity to negative twenty percent acceleration."
+    ],
+    [
+     "The tractor is already dangling by its front wheels as the upward pull threatens to snap the heavy steel chains."
+    ],
+    [
+     "You have ten seconds to make the final decision before the anchor gives way and you fly into the stars."
+    ],
+    [
+     "Door A: Bolt yourself permanently to the concrete foundation with massive steel spikes and live upside down forever."
+    ],
+    [
+     "Door B: Let go of the heavy chains completely and let negative gravity launch you into permanent orbit."
+    ],
+    [
+     "Ten seconds remaining on the clock."
+    ],
+    [
+     "Nine. Eight. Seven. Six."
+    ],
+    [
+     "Five. Four. Three. Two."
+    ],
+    [
+     "One."
+    ],
+    [
+     "Both endings are waiting right now in the Shorts on this channel. Pick your door."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Next scenario",
+   "lines": [
+    [
+     "That is how far reality bends before it finally breaks."
+    ],
+    [
+     "Next up: You Ran Twice as Fast Every Day."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}
