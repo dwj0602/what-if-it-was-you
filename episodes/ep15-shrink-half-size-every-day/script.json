@@ -1,0 +1,572 @@
+{
+ "episode": 15,
+ "slug": "shrink-half-size-every-day",
+ "topic": "You Shrank to Half Your Size Every Day",
+ "title": "What If You Shrank to Half Your Size Every Day",
+ "short_kicker": "SHRINKING TO NOTHING",
+ "next_topic": "You Grew 1 Foot Taller Every Day",
+ "shorts": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c6",
+   6.0
+  ],
+  "word": "SHRINK",
+  "left_label": "DAY 1",
+  "right_label": "DAY 11"
+ },
+ "doors": {
+  "A": {
+   "label": "Ride the Wi-Fi Wave",
+   "title": "What Happens When You Escape Through Your Router",
+   "lines": [
+    [
+     "You picked Door A: surfing the electromagnetic waves straight out of your home network."
+    ],
+    [
+     "At quantum scale, Wi-Fi photons hit you like massive ocean breakers crashing down."
+    ],
+    [
+     "Your subatomic body absorbs the router signal and converts your mass into pure data."
+    ],
+    [
+     "You are instantly transmitted across the global internet at the absolute speed of light."
+    ],
+    [
+     "You materialize inside the server room of a supercomputer humming in Geneva."
+    ],
+    [
+     "The cooling fans sound like a category five hurricane roaring right above your head."
+    ],
+    [
+     "And then the hard drives begin defragmenting your entire physical existence."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Stay in the Atom",
+   "title": "What Happens When You Live Inside a Single Hydrogen Atom",
+   "lines": [
+    [
+     "You picked Door B: settling down to orbit permanently inside a single hydrogen atom."
+    ],
+    [
+     "The solitary proton looms above you like a glowing red sun in a void."
+    ],
+    [
+     "An electron zips past your head at nearly the speed of sound every millisecond."
+    ],
+    [
+     "You realize ninety-nine percent of all matter in the universe is completely empty space."
+    ],
+    [
+     "You float effortlessly in the quantum vacuum with no friction or gravity left."
+    ],
+    [
+     "Time begins to warp as you approach the absolute speed of light yourself."
+    ],
+    [
+     "You watch the birth and death of stars unfold in mere seconds around you."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By Day 14, you are riding a housefly like a supersonic fighter jet across your room."
+    ],
+    [
+     "Rewind to Day 1."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "DAY 1",
+   "name": "The Six Foot Start",
+   "short_hook": "YOU START AT SIX FEET",
+   "fact": "Average human height is 5 feet 7 inches globally.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Day 1 begins at a normal six feet tall standing in your living room."
+    ],
+    [
+     "You feel entirely average as you sip coffee from a standard ceramic mug."
+    ],
+    [
+     "Gravity holds you firmly to the carpet with zero indication anything is wrong."
+    ],
+    [
+     "The morning news plays in the background while you check your phone."
+    ],
+    [
+     "Your cat looks up at you with mild, unimpressed feline indifference."
+    ],
+    [
+     "You walk over to the kitchen counter to grab a piece of toast."
+    ],
+    [
+     "The world feels solid, predictable, and reassuringly large around you."
+    ],
+    [
+     "You stretch your arms and glance at the calendar on the wall."
+    ],
+    [
+     "Midnight arrives and your biological clock triggers an irreversible countdown."
+    ],
+    [
+     "Your bones feel a strange tingling sensation as your cells compress."
+    ],
+    [
+     "You step toward the bedroom door ready for tomorrow's new reality."
+    ],
+    [
+     "Little do you know that doors are about to become your worst enemies."
+    ],
+    [
+     "Because tomorrow, everything you touch is going to double in relative size."
+    ],
+    [
+     "And the floor is about to look a whole lot farther away."
+    ],
+    [
+     "But the downward spiral had only just begun."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 2",
+   "name": "Three Feet Tall",
+   "short_hook": "DOORKNOBS TURN INTO IMPOSSIBLE MOUNTAINS",
+   "fact": "Standard interior doorknobs are placed 36 inches off the floor.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Day 2 drops you down to exactly three feet tall in your own home."
+    ],
+    [
+     "You wake up looking directly at the wooden baseboards of your bedroom."
+    ],
+    [
+     "Your coffee mug now towers above your head like an oversized water tank."
+    ],
+    [
+     "You reach for the bedroom doorknob and realize it is miles above you."
+    ],
+    [
+     "Standard doorknobs sit thirty-six inches high, making them impossible to grasp."
+    ],
+    [
+     "You have to jump and grab the handle with both hands to apply leverage."
+    ],
+    [
+     "The door swings open with a terrifying groan that echoes through the hall."
+    ],
+    [
+     "Walking down the hallway takes twice as many steps as it did yesterday."
+    ],
+    [
+     "Your own shoes look like abandoned leather canoes on the hardwood floor."
+    ],
+    [
+     "You hear footsteps approaching from the kitchen and panic instantly."
+    ],
+    [
+     "A towering human stride shakes the floorboards beneath your small feet."
+    ],
+    [
+     "You scramble underneath the living room sofa to hide in the shadows."
+    ],
+    [
+     "Dust bunnies loom over you like tumbleweeds in an abandoned ghost town."
+    ],
+    [
+     "You look up at the coffee table legs wondering how you will ever climb them."
+    ],
+    [
+     "And the shrinking protocol is already ticking down to the next cut."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 4",
+   "name": "Nine Inches Tall",
+   "short_hook": "BATTLE YOUR HOUSECAT LIKE A KAIJU",
+   "fact": "House cats can jump up to six times their body length.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Day 4 leaves you standing at a fragile nine inches tall."
+    ],
+    [
+     "Your pet cat transforms into a terrifying, skyscraper-sized domestic predator."
+    ],
+    [
+     "Its golden eyes dilate as it spots you scurrying across the rug."
+    ],
+    [
+     "A single paw swipe sends a shockwave that rattles your teeth."
+    ],
+    [
+     "You sprint for cover behind a heavy armchair as claws rake the carpet."
+    ],
+    [
+     "Every breath you take sounds ragged and hyper-accelerated in your ears."
+    ],
+    [
+     "You climb a stack of old magazines to reach the safety of the sofa."
+    ],
+    [
+     "The cat stalks closer, purring with a frequency that vibrates your sternum."
+    ],
+    [
+     "You grab a plastic toothpick to use as a makeshift defensive spear."
+    ],
+    [
+     "The beast leaps with cataclysmic force, clearing six feet in a single bound."
+    ],
+    [
+     "You dive off the cushion just as eighty pounds of fur obliterates the magazines."
+    ],
+    [
+     "You scramble toward the kitchen ductwork to escape the fluffy titan."
+    ],
+    [
+     "Darkness surrounds you inside the metal vent as you catch your breath."
+    ],
+    [
+     "You realize your clothes are far too heavy and shed your cotton shirt."
+    ],
+    [
+     "But the air inside the vent is getting thinner by the second."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 6",
+   "name": "Two Inches Tall",
+   "short_hook": "CROSSING A DEADLY CARPET JUNGLE",
+   "fact": "Carpet fibers can be up to one inch thick in modern homes.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Day 6 shrinks you down to just two inches in total height."
+    ],
+    [
+     "The living room rug has transformed into an impenetrable, dense jungle."
+    ],
+    [
+     "Individual carpet fibers tower above your head like thick bamboo stalks."
+    ],
+    [
+     "Navigating this synthetic wilderness requires hacking through stray threads."
+    ],
+    [
+     "A dropped crumb of potato chip looks like a massive golden meteor."
+    ],
+    [
+     "You tie pieces of a paper napkin around your feet for makeshift shoes."
+    ],
+    [
+     "Suddenly, a stray indoor breeze hits you like a violent gale-force wind."
+    ],
+    [
+     "The carpet forest sways wildly, threatening to bury you beneath the fibers."
+    ],
+    [
+     "You cling desperately to a sturdy yarn stalk to avoid being blown away."
+    ],
+    [
+     "A wandering house spider appears on a nearby leaf like a hairy tank."
+    ],
+    [
+     "Its multiple black eyes lock onto your tiny moving form with interest."
+    ],
+    [
+     "You drop flat into the carpet roots and hold your breath in absolute terror."
+    ],
+    [
+     "The arachnid crawls right over your back, smelling like old dust and dampness."
+    ],
+    [
+     "You wait until the monster passes before sprinting toward the hardwood floor."
+    ],
+    [
+     "And then you notice a single droplet of water blocking your path ahead."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DAY 8",
+   "name": "Grain of Rice Scale",
+   "short_hook": "WATER DROPS BECOME BOUNCY BALLS",
+   "fact": "Surface tension holds water droplets together against gravity at tiny scales.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Day 8 reduces you to a size smaller than a single grain of rice."
+    ],
+    [
+     "A spilled droplet of sink water acts like a giant bouncy ball."
+    ],
+    [
+     "Surface tension makes the water bead up into an impenetrable gelatinous dome."
+    ],
+    [
+     "You accidentally step too close and get sucked into the liquid sphere."
+    ],
+    [
+     "Inside the droplet, water molecule bonds feel like solid rubber walls."
+    ],
+    [
+     "You bounce around helplessly inside the sphere like a pinball in a machine."
+    ],
+    [
+     "Surface tension traps you inside, refusing to let your tiny body break free."
+    ],
+    [
+     "You kick and flail against the watery barrier with all your remaining strength."
+    ],
+    [
+     "Finally, your momentum bursts through the surface film in a splash of spray."
+    ],
+    [
+     "You land gasping on the smooth porcelain floor of the bathroom sink."
+    ],
+    [
+     "The drain hole looks like a bottomless volcanic crater opening below you."
+    ],
+    [
+     "A leaky faucet overhead drips water bombs that crash down like meteors."
+    ],
+    [
+     "Each impact shakes the porcelain basin with the force of an earthquake."
+    ],
+    [
+     "You crawl up the curved side of the porcelain sink using a stray hair."
+    ],
+    [
+     "And then the microscopic world opens its terrifying doors wide."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 11",
+   "name": "Microscopic Scale",
+   "short_hook": "WATCHING DUST MITES LIKE ELEPHANTS",
+   "fact": "Dust mites are microscopic arachnids living in household dust.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Day 11 drops you into the microscopic realm where dust mites rule."
+    ],
+    [
+     "These eight-legged creatures now tower over you like grey woolly elephants."
+    ],
+    [
+     "They lumber through the dust fields with slow, mechanical weightiness."
+    ],
+    [
+     "Tiny bacteria float past your face like glowing, swimming jellyfish."
+    ],
+    [
+     "Sound waves are no longer audible as normal voices through the air."
+    ],
+    [
+     "Instead, air molecules slam against your eardrums like machine-gun fire."
+    ],
+    [
+     "You communicate using hand gestures because the air is too thin to carry speech."
+    ],
+    [
+     "A stray cell flake falls from the ceiling like a massive tectonic plate."
+    ],
+    [
+     "You duck just in time as the skin cell crushes the dust mite beside you."
+    ],
+    [
+     "The biology of your own body begins to break down at this strange scale."
+    ],
+    [
+     "Red blood cells look like giant floating donuts drifting through a river."
+    ],
+    [
+     "You climb aboard a floating particle just to catch a moment of rest."
+    ],
+    [
+     "The entire room around you has vanished into a hazy quantum fog."
+    ],
+    [
+     "Light waves start bending around your body because you are smaller than their wavelength."
+    ],
+    [
+     "And the universe is about to get much stranger down in the subatomic void."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DAY 14",
+   "name": "Quantum Scale",
+   "short_hook": "ENTERING THE WEIRD QUANTUM REALM",
+   "fact": "Quantum particles can exist in multiple places at the exact same time.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Day 14 pushes you past the subatomic threshold into pure quantum weirdness."
+    ],
+    [
+     "You are now smaller than a single atom of hydrogen or carbon."
+    ],
+    [
+     "Solid matter ceases to exist, replaced by fuzzy clouds of probability."
+    ],
+    [
+     "You are suddenly in two different places in the room at once."
+    ],
+    [
+     "Your left hand is near the router while your feet are back in the kitchen."
+    ],
+    [
+     "Quarks and gluons buzz around you like angry hornets made of pure energy."
+    ],
+    [
+     "Time stops moving forward and begins looping in unpredictable circles."
+    ],
+    [
+     "You see yesterday, today, and tomorrow happening simultaneously all around you."
+    ],
+    [
+     "A blinding flash of blue Cherenkov radiation illuminates the void."
+    ],
+    [
+     "The shrink ray that started this madness begins to reverse its polarity."
+    ],
+    [
+     "Inverse quantum waves surge through your probabilistic body with force."
+    ],
+    [
+     "Your scattered particles are violently sucked back toward a single focal point."
+    ],
+    [
+     "You feel yourself expanding at the speed of light through the dimensions."
+    ],
+    [
+     "The ceiling tiles of your living room rush down to meet your eyes."
+    ],
+    [
+     "You have ten seconds to choose how this wild ride finally concludes."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "DOOR",
+   "name": "The Final Choice",
+   "beat": "door",
+   "short_hook": "CHOOSE YOUR FINAL ESCAPE ROUTE",
+   "fact": "There are two fundamental forces left to choose from in physics.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "You return to your normal six-foot height in a blinding flash of light."
+    ],
+    [
+     "But the shrink ray is still humming and sparking on the coffee table."
+    ],
+    [
+     "You can dive into the router to surf the internet as pure quantum data."
+    ],
+    [
+     "Or you can shrink down permanently to orbit inside a single hydrogen atom."
+    ],
+    [
+     "Door A: Ride the Wi-Fi wave straight out of your home network."
+    ],
+    [
+     "Door B: Stay in the atom and watch stars burn in seconds."
+    ],
+    [
+     "You have ten seconds."
+    ],
+    [
+     "Ten."
+    ],
+    [
+     "Nine."
+    ],
+    [
+     "Eight."
+    ],
+    [
+     "Seven."
+    ],
+    [
+     "Six."
+    ],
+    [
+     "Five."
+    ],
+    [
+     "Four."
+    ],
+    [
+     "Three."
+    ],
+    [
+     "Two."
+    ],
+    [
+     "One."
+    ],
+    [
+     "Both endings are waiting for you in the Shorts on this channel, Door A and Door B."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Outro",
+   "lines": [
+    [
+     "That is how far reality bends before it finally breaks."
+    ],
+    [
+     "Next up: You Grew 1 Foot Taller Every Day."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}
