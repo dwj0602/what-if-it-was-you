@@ -1,0 +1,77 @@
+{
+ "es": {
+  "title": "Qué pasa cuando tu Coeficiente Intelectual aumenta 10 puntos cada día",
+  "intro": "Para el día 30, construyes un reactor de fusión funcional con un microondas por aburrimiento. Retrocede al día 1 con un CI humano promedio.",
+  "chapters": [
+   "Gancho",
+   "Base promedio",
+   "La prueba del libro",
+   "Reconocimiento de patrones",
+   "Matemáticas de servilleta",
+   "La maldición de la cámara lenta",
+   "Energía limpia y traducción",
+   "El giro del genio solitario",
+   "Siguiente escenario"
+  ]
+ },
+ "pt": {
+  "title": "O que acontece quando seu QI aumenta 10 pontos todos os dias",
+  "intro": "No 30º dia, você constrói um reator de fusão funcional com um micro-ondas por tédio. Volte ao 1º dia com um QI humano médio.",
+  "chapters": [
+   "Gancho",
+   "Base média",
+   "O teste do livro",
+   "Reconhecimento de padrões",
+   "Matemática de guardanapo",
+   "A maldição da câmera lenta",
+   "Energia limpa e tradução",
+   "A reviravolta do gênio solitário",
+   "Próximo cenário"
+  ]
+ },
+ "hi": {
+  "title": "क्या होता है जब आपका IQ हर दिन 10 पॉइंट बढ़ जाता है",
+  "intro": "दिन 30 तक, आप बोरियत के कारण माइक्रोवेव से एक काम करने वाला फ्यूजन रिएक्टर बना लेते हैं। औसत मानव IQ के साथ दिन 1 पर वापस जाएं।",
+  "chapters": [
+   "हुक",
+   "औसत बेसलाइन",
+   "पाठ्यपुस्तक परीक्षण",
+   "पैटर्न पहचान",
+   "नैपकिन गणित",
+   "धीमी गति का अभिशाप",
+   "स्वच्छ ऊर्जा और अनुवाद",
+   "अकेले जीनियस का मोड़",
+   "अगला परिदृश्य"
+  ]
+ },
+ "fr": {
+  "title": "Que se passe-t-il lorsque votre QI augmente de 10 points chaque jour",
+  "intro": "Au 30e jour, vous construisez un réacteur à fusion fonctionnel à partir d'un micro-ondes par ennui. Revenez au 1er jour avec un QI humain moyen.",
+  "chapters": [
+   "Accroche",
+   "Base moyenne",
+   "Le test du manuel",
+   "Reconnaissance de motifs",
+   "Mathématiques de napkin",
+   "La malédiction du ralenti",
+   "Énergie propre et traduction",
+   "Le twist du génie solitaire",
+   "Scénario suivant"
+  ]
+ },
+ "de": {
+  "title": "Was passiert, wenn dein IQ jeden Tag um 10 Punkte steigt",
+  "intro": "An Tag 30 baust du aus Langeweile einen funktionsfähigen Fusionsreaktor aus einer Mikrowelle. Zurück zu Tag 1 mit durchschnittlichem menschlichen IQ.",
+  "chapters": [
+   "Haken",
+   "Durchschnittliche Basis",
+   "Der Lehrbuch-Test",
+   "Mustererkennung",
+   "Servietten-Mathematik",
+   "Der Zeitlupen-Fluch",
+   "Saubere Energie & Übersetzung",
+   "Der einsame Genie-Twist",
+   "Nächstes Szenario"
+  ]
+ }
+}
