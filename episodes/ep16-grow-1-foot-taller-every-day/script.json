@@ -1,0 +1,504 @@
+{
+ "episode": 16,
+ "slug": "grow-1-foot-taller-every-day",
+ "topic": "You Grew 1 Foot Taller Every Day",
+ "title": "What If You Grew 1 Foot Taller Every Day for 100 Days",
+ "short_kicker": "ONE FOOT TALLER EVERY SINGLE DAY",
+ "next_topic": "Every Small Lie You Told Came True",
+ "shorts": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c2",
+   70.8
+  ],
+  "word": "GROWING 1 FT",
+  "left_label": "START",
+  "right_label": "GIANT"
+ },
+ "doors": {
+  "A": {
+   "label": "Step across the ocean",
+   "title": "When You Walk Across Entire Oceans in Three Strides",
+   "lines": [
+    [
+     "You picked Door A: stepping straight off the continental shelf into the deep Pacific."
+    ],
+    [
+     "The Mariana Trench barely reaches your ankles as you stride toward a new continent."
+    ],
+    [
+     "Whales bump against your shins like friendly goldfish while cargo ships bounce off your toes."
+    ],
+    [
+     "Satellites now track your daily commute across the globe because you outgrew international airspace."
+    ],
+    [
+     "Air traffic control simply lists your knees as moving mountain ranges on every pilot radar."
+    ],
+    [
+     "You reach Tokyo in four steps and stop for breath above the clouds."
+    ],
+    [
+     "The horizon curves sharply beneath your chin as you look down at planet Earth."
+    ],
+    [
+     "And then the atmosphere thins out completely as your head breaks through the stratosphere."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Stay in the atmosphere",
+   "title": "When You Grow So Tall You Touch the Moon",
+   "lines": [
+    [
+     "You picked Door B: refusing to leave the atmosphere and planting your feet firmly on the crust."
+    ],
+    [
+     "At three hundred feet tall, you use the Golden Gate Bridge as a cozy hammock."
+    ],
+    [
+     "Commercial airliners treat your shoulders like a mandatory holding pattern."
+    ],
+    [
+     "Meteorologists ask you to report cloud formations directly from your own ear level."
+    ],
+    [
+     "You try to lie down in the Sahara Desert, but your legs stretch all the way into the Mediterranean."
+    ],
+    [
+     "Every city on earth becomes a tiny board game beneath your massive boots."
+    ],
+    [
+     "You sneeze and accidentally trigger hurricane warnings across three different time zones."
+    ],
+    [
+     "Then the moon drifts just close enough for you to reach up and grab a handful of dust."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By Day 100, you use the Golden Gate Bridge as a balance beam."
+    ],
+    [
+     "Rewind to Day 1."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "DAY 1",
+   "name": "Seven Feet Tall",
+   "short_hook": "BUMPING YOUR HEAD ON EVERY DOORWAY",
+   "fact": "Average human height increases by about half an inch overnight due to spinal decompression.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "You grew one foot taller today, waking up at a towering seven feet flat."
+    ],
+    [
+     "Your morning stretch sends your hand crashing straight through the plaster ceiling tile."
+    ],
+    [
+     "Walking out of your bedroom requires an awkward duck beneath every standard door frame."
+    ],
+    [
+     "Standard gravity handles your new mass fine, but your size twelve shoes snap instantly."
+    ],
+    [
+     "You head to the kitchen and realize your countertop now sits at chest height."
+    ],
+    [
+     "Reaching for the cereal box feels like scaling a miniature kitchen mountain."
+    ],
+    [
+     "By noon, your favorite hoodie fits like a tourniquet around your expanding shoulders."
+    ],
+    [
+     "You try to drive your sedan and wedge your knees permanently against the steering wheel."
+    ],
+    [
+     "The rearview mirror now reflects your forehead instead of the traffic behind you."
+    ],
+    [
+     "Every doorway in your house suddenly feels like a personal challenge."
+    ],
+    [
+     "You laugh it off as a bizarre medical miracle that will surely stop by tomorrow."
+    ],
+    [
+     "Then the bedroom floorboards groan under your newly doubled weight."
+    ],
+    [
+     "You check your watch and notice your skin is already starting to itch and stretch."
+    ],
+    [
+     "The biological clock inside your bones is ticking faster than human DNA permits."
+    ],
+    [
+     "And tomorrow morning, gravity is going to hit you with a much bigger problem."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 3",
+   "name": "Nine Feet Tall",
+   "short_hook": "DUCKING UNDER EVERY TRAFFIC LIGHT",
+   "fact": "The tallest recorded human in history reached eight feet eleven inches.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "You grew one foot taller again, standing at a staggering nine feet on Day 3."
+    ],
+    [
+     "Your bedroom ceiling is no longer an obstacle because your head pokes right through it."
+    ],
+    [
+     "You step outside into the suburban street and towers of houses look like dollhouses."
+    ],
+    [
+     "Walking down the sidewalk means ducking underneath suspended traffic lights with room to spare."
+    ],
+    [
+     "Local pedestrians stare in absolute terror as you tower over delivery trucks."
+    ],
+    [
+     "Your stride length goes from three feet to nearly eight feet in a single bound."
+    ],
+    [
+     "Jogging down the block shatters every paving stone beneath your heavy heels."
+    ],
+    [
+     "You try to buy groceries and have to reach through the skylight of the supermarket."
+    ],
+    [
+     "Cashiers hand you a sack of apples through a second-story office window."
+    ],
+    [
+     "Your appetite quadruples as your metabolism burns calories to fuel the rapid cellular expansion."
+    ],
+    [
+     "You eat six entire large pizzas and still feel like you are starving."
+    ],
+    [
+     "The square-cube law is starting to whisper warnings about your structural integrity."
+    ],
+    [
+     "Your thigh bones groan under the sudden pressure of supporting three hundred pounds."
+    ],
+    [
+     "You manage to squeeze your massive frame back into your tiny backyard."
+    ],
+    [
+     "But the fence barely reaches your knees as the sun dips below the horizon."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 7",
+   "name": "Thirteen Feet Tall",
+   "short_hook": "PEEKING INTO THIRD FLOOR WINDOWS",
+   "fact": "Bones must thicken exponentially to support increased body mass under constant gravity.",
+   "fact_at": 5,
+   "lines": [
+    [
+     "You grew one foot taller each day until hitting thirteen feet on Day 7."
+    ],
+    [
+     "Your old neighborhood is now a miniature village beneath your size twenty boots."
+    ],
+    [
+     "You stroll down Main Street casually peering straight into third-floor apartment windows."
+    ],
+    [
+     "Surprised office workers drop their coffee mugs when your face fills their glass pane."
+    ],
+    [
+     "Sirens wail in the distance as local police try to comprehend your new dimensions."
+    ],
+    [
+     "You decide to take a shortcut across the local high school football field."
+    ],
+    [
+     "Each footstep leaves deep craters in the turf like a falling meteor impact."
+    ],
+    [
+     "Your clothes long since shredded into useless threads of cotton and spandex."
+    ],
+    [
+     "You fashion a makeshift tunic out of an entire canvas billboard tarp."
+    ],
+    [
+     "The wind at this altitude blows noticeably colder against your towering shoulders."
+    ],
+    [
+     "Birds mistake your hair for a nesting ground and try to build twigs inside it."
+    ],
+    [
+     "Your heartbeat slows down to a heavy drum that you can hear echoing in your ears."
+    ],
+    [
+     "Engineers in nearby skyscrapers are already calculating your exact center of gravity."
+    ],
+    [
+     "You wave at a helicopter hovering nervously fifty feet away from your nose."
+    ],
+    [
+     "And then you realize standard doorways are gone forever from your life."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 15",
+   "name": "Twenty One Feet Tall",
+   "short_hook": "TOWERING OVER TREES AND BUILDINGS",
+   "fact": "Giraffes reach up to twenty feet tall, requiring specialized cardiovascular systems to pump blood.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "You grew one foot taller every twenty-four hours, reaching twenty-one feet on Day 15."
+    ],
+    [
+     "Standard oak trees barely brush against your waistline as you walk through the park."
+    ],
+    [
+     "You can easily look down at the roofs of two-story houses and suburban motels."
+    ],
+    [
+     "Your blood pressure has to work overtime to push oxygen all the way to your brain."
+    ],
+    [
+     "Every time you stand up too fast, the horizon spins in a dizzying blur."
+    ],
+    [
+     "You need an entire swimming pool just to soak your aching muscles after a long walk."
+    ],
+    [
+     "Municipal water trucks follow you around town to keep you hydrated in the sun."
+    ],
+    [
+     "You drink ten gallons of sports drink straight out of an industrial water tower."
+    ],
+    [
+     "Traffic jams form instantly behind you because your calves block entire highway lanes."
+    ],
+    [
+     "You use a cellular antenna tower as a back scratcher while waiting for rush hour."
+    ],
+    [
+     "The government sets up an exclusion zone around your daily walking route."
+    ],
+    [
+     "Scientists in hazmat suits collect your fallen hair samples with giant tweezers."
+    ],
+    [
+     "You feel invincible, like a walking skyscraper carved from bone and muscle."
+    ],
+    [
+     "But deep inside your knee joints, the cartilage is starting to compress."
+    ],
+    [
+     "Because tomorrow, your mass is going to cross a threshold that physics hates."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DAY 30",
+   "name": "Thirty Six Feet Tall",
+   "short_hook": "USING SWIMMING POOLS AS BATHTUBS",
+   "fact": "The square-cube law states that as an object grows taller, its weight increases much faster.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "You grew one foot taller each day, cresting thirty-six feet tall on Day 30."
+    ],
+    [
+     "Your body weight has multiplied past ten tons thanks to the brutal square-cube law."
+    ],
+    [
+     "Walking requires extreme concentration so your femur bones do not snap under stress."
+    ],
+    [
+     "You step right over billboards and highway overpasses without even breaking your stride."
+    ],
+    [
+     "Commercial jets fly underneath your outstretched arms like cautious mechanical dragonflies."
+    ],
+    [
+     "You use an Olympic swimming pool as a personal bathtub to wash off the city dust."
+    ],
+    [
+     "A single splash sends tidal waves crashing over neighborhood fences and parked cars."
+    ],
+    [
+     "Your voice now sounds like rolling thunder echoing across the entire river valley."
+    ],
+    [
+     "When you clear your throat, windows shatter in three surrounding postal codes."
+    ],
+    [
+     "You eat whole cattle trucks loaded with beef just to hit your daily caloric baseline."
+    ],
+    [
+     "Farmers drive semi-trucks straight into your open palm like delivery drop boxes."
+    ],
+    [
+     "The ground shakes with every step like a magnitude five earthquake on the Richter scale."
+    ],
+    [
+     "Geologists track your morning constitutional from seismograph stations miles away."
+    ],
+    [
+     "You lean your heavy elbow against a broadcasting tower and accidentally snap it in half."
+    ],
+    [
+     "And the craziest part is that your growth spurt is only halfway finished."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 60",
+   "name": "Sixty Six Feet Tall",
+   "short_hook": "THE SQUARE CUBE LAW CRISIS",
+   "fact": "Elephants use massive pillar-like legs to distribute their heavy multi-ton weight safely.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "You grew one foot taller every day until reaching sixty-six feet on Day 60."
+    ],
+    [
+     "You now tower over most downtown office buildings and downtown clock towers."
+    ],
+    [
+     "Your bones have miraculously adapted into dense titanium-alloy composites of calcium."
+    ],
+    [
+     "Without this biological miracle, your own weight would have crushed you into dust weeks ago."
+    ],
+    [
+     "You lie down for a nap across an empty football stadium and use the turf as a bed."
+    ],
+    [
+     "Clouds form directly underneath your chin while the midday sun beats down on your head."
+    ],
+    [
+     "Fighter jets escort you like buzzing houseflies whenever you step near a major coastline."
+    ],
+    [
+     "You communicate with naval submarines by tapping a Morse code rhythm on the seabed."
+    ],
+    [
+     "Your shadow covers entire city blocks like a sudden total solar eclipse."
+    ],
+    [
+     "Pedestrians below rush out with lawn chairs just to watch you stretch your arms."
+    ],
+    [
+     "You sneeze and knock down a row of wind turbines on the distant hills."
+    ],
+    [
+     "Engineers desperately build reinforced landing pads for your feet in downtown parks."
+    ],
+    [
+     "You are no longer just a person; you are a living geographical landmark."
+    ],
+    [
+     "Yet your growth rate shows zero signs of slowing down or leveling off."
+    ],
+    [
+     "And Day 100 is waiting on the horizon with a planetary surprise."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DAY 100",
+   "name": "One Hundred Feet Tall",
+   "beat": "door",
+   "short_hook": "STEPPING ACROSS CITIES IN THREE STRIDES",
+   "fact": "The tallest human-made structures exceed eight hundred feet, dwarfing even giant biology.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "You grew one foot taller every single day, hitting one hundred feet on Day 100."
+    ],
+    [
+     "You now use the Golden Gate Bridge as a simple balance beam for your morning workout."
+    ],
+    [
+     "Suspension cables twang like guitar strings under the massive pressure of your bare feet."
+    ],
+    [
+     "Cruise ships sail right between your legs as you stand astride the San Francisco Bay."
+    ],
+    [
+     "You can see the curvature of the earth from the vantage point of your forehead."
+    ],
+    [
+     "You take three casual strides and cross an entire metropolitan city in seconds."
+    ],
+    [
+     "Helicopters fly loops around your ears trying to broadcast your final transformation live."
+    ],
+    [
+     "The ground beneath you trembles as the world watches you decide your next move."
+    ],
+    [
+     "You have ten seconds to choose where your towering journey takes you next."
+    ],
+    [
+     "Do you step off the continental shelf into the deep Pacific, or stay in the atmosphere?"
+    ],
+    [
+     "Ten. Nine. Eight. Seven. Six. Five. Four. Three. Two. One."
+    ],
+    [
+     "Both endings are waiting right now in the Shorts on this channel, Door A and Door B."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 8,
+   "tag": "NEXT",
+   "name": "Next scenario",
+   "lines": [
+    [
+     "That is how far reality bends before your bones break."
+    ],
+    [
+     "Next up: Every Small Lie You Told Came True."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}

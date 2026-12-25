@@ -68,5 +68,15 @@
   "asset_id": 934766646,
   "size_mb": 133.6,
   "created_at": "2026-12-24T13:47:01Z"
+ },
+ {
+  "episode": 16,
+  "slug": "grow-1-foot-taller-every-day",
+  "title": "What If You Grew 1 Foot Taller Every Day for 100 Days",
+  "ep_dir": "episodes/ep16-grow-1-foot-taller-every-day",
+  "asset": "ep16-grow-1-foot-taller-every-day.tar.gz",
+  "asset_id": 940754959,
+  "size_mb": 140.2,
+  "created_at": "2026-12-25T13:25:00Z"
  }
 ]
