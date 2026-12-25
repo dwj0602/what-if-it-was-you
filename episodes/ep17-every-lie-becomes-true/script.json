@@ -1,0 +1,600 @@
+{
+ "episode": 17,
+ "slug": "every-lie-becomes-true",
+ "topic": "Every Small Lie You Told Came True",
+ "title": "What Happened When Every Small Lie You Told Became Reality",
+ "short_kicker": "EVERY LIE BECAME REALITY",
+ "next_topic": "You Woke Up With One Extra Clone Every Morning",
+ "shorts": [
+  "c1",
+  "c3",
+  "c5",
+  "c7"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "TRUTH",
+  "left_label": "HOUR 1",
+  "right_label": "DAY 30"
+ },
+ "auto_thumb_beats": [
+  {
+   "badge": "HOUR 4",
+   "headline": "ANTARCTICA BEDROOM",
+   "theme": "city",
+   "pose": "shiver",
+   "expression": "shocked",
+   "prop": "clock"
+  },
+  {
+   "badge": "DAY 5",
+   "headline": "HYPERBOLE IS LAW",
+   "theme": "gold",
+   "pose": "run",
+   "expression": "smug",
+   "prop": "money"
+  },
+  {
+   "badge": "DAY 14",
+   "headline": "ONE PERFECT SENTENCE",
+   "theme": "sunset",
+   "pose": "celebrate",
+   "expression": "hero",
+   "prop": "weight"
+  }
+ ],
+ "doors": {
+  "A": {
+   "label": "Speak Nothing",
+   "title": "What Happens When You Stop Speaking Forever",
+   "lines": [
+    [
+     "You picked Door A: absolute silence across the entire planet."
+    ],
+    [
+     "When every spoken word twists reality, the only survival strategy is to never speak again."
+    ],
+    [
+     "You tape your mouth shut and lock yourself inside a soundproof titanium bunker."
+    ],
+    [
+     "Outside, humanity communicates entirely through interpretive dance and frantic blinking."
+    ],
+    [
+     "No more lies. No more hyperbole. Just quiet, frozen stillness."
+    ],
+    [
+     "Except your stomach growls loudly."
+    ],
+    [
+     "And suddenly your stomach is a literal hungry grizzly bear."
+    ],
+    [
+     "Even silence counts as a statement when you are breathing too loudly."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Embrace The Chaos",
+   "title": "Why Talking To Yourself Breaks The Universe",
+   "lines": [
+    [
+     "You picked Door B: weaponizing total verbal chaos to rewrite existence."
+    ],
+    [
+     "If every lie comes true, you might as well turn traffic jams into chocolate rivers."
+    ],
+    [
+     "You walk down Main Street shouting wildly absurd impossibilities at the sky."
+    ],
+    [
+     "Pigeons turn into golden eagles. Raindrops become glowing diamonds."
+    ],
+    [
+     "The local Mayor tries to arrest you, but you tell him he is a duck."
+    ],
+    [
+     "He quacks loudly and waddles away into a fountain."
+    ],
+    [
+     "You think you have beaten the system and become a living god."
+    ],
+    [
+     "Then you absentmindedly mutter your very last stray thought."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By Day 30, you accidentally turn the moon into cheese with a figure of speech."
+    ],
+    [
+     "Rewind to Hour 1 when your casual lies started coming true."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "HOUR 1",
+   "name": "The Homework Excuse",
+   "short_hook": "DOG EATS YOUR MATH HOMEWORK",
+   "fact": "According to linguistic studies, humans lie up to two times a day on average.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Hour 1 begins when you casually tell your teacher that your dog ate your homework."
+    ],
+    [
+     "You expect the usual eye roll and a stern warning about responsibility."
+    ],
+    [
+     "Instead, your golden retriever bursts through the classroom door panting heavily."
+    ],
+    [
+     "He hacks up damp calculus equations covered in drool and pencil shavings."
+    ],
+    [
+     "You laugh it off as an insane coincidence and pack your backpack."
+    ],
+    [
+     "On the walk home, you tell your friend your legs weigh a million pounds."
+    ],
+    [
+     "Instantly, your sneakers fuse into the concrete sidewalk with crushing gravitational force."
+    ],
+    [
+     "You cannot lift your feet an inch off the ground."
+    ],
+    [
+     "Passersby stare in absolute confusion as you strain against invisible anchors."
+    ],
+    [
+     "You realize your tongue is now a reality-bending cheat code."
+    ],
+    [
+     "Every casual fabrication you utter instantly crystallizes into strict physical law."
+    ],
+    [
+     "You carefully whisper that your legs weigh nothing at all."
+    ],
+    [
+     "You float three feet into the air like a helium balloon."
+    ],
+    [
+     "Gravity vanishes entirely from your lower half."
+    ],
+    [
+     "Panic sets in as you drift helplessly toward power lines."
+    ],
+    [
+     "You have to figure out the rules before your mouth destroys the city."
+    ],
+    [
+     "But the weather forecast on your phone was about to get intensely literal."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "HOUR 4",
+   "name": "The Bedroom Antarctica",
+   "short_hook": "FREEZING BEDROOM BECOMES POLAR ICE",
+   "lines": [
+    [
+     "Hour 4 hits when you complain to yourself that you are literally freezing to death."
+    ],
+    [
+     "Your bedroom radiator explodes into shards of jagged blue glacial ice."
+    ],
+    [
+     "Thick frost coats your posters in seconds as temperatures plunge below zero."
+    ],
+    [
+     "Penguins waddle out from underneath your study desk looking for fish."
+    ],
+    [
+     "Your breath plumes in heavy white clouds inside your own closet."
+    ],
+    [
+     "You try to fix it by shouting that it is boiling hot tropical sunshine."
+    ],
+    [
+     "A mini volcano erupts from your laundry basket, spewing molten lava."
+    ],
+    [
+     "Your carpet sizzles and burns while steam chokes the hallway."
+    ],
+    [
+     "You stammer that everything is normal room temperature again."
+    ],
+    [
+     "The lava hardens instantly into obsidian glass and the ice evaporates."
+    ],
+    [
+     "You are sweating bullets and shivering at the exact same moment."
+    ],
+    [
+     "Your brain races to find a safe baseline vocabulary."
+    ],
+    [
+     "If metaphors and exaggerations carry the same weight as direct statements, you are in danger."
+    ],
+    [
+     "You vow to never use hyperbole ever again."
+    ],
+    [
+     "That vow lasts exactly until you check your bank account."
+    ],
+    [
+     "Because day two brings a whole new level of linguistic temptation."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 2",
+   "name": "The Money Pocket",
+   "short_hook": "A MILLION DOLLARS IN YOUR POCKET",
+   "fact": "Paper currency is actually made of cotton and linen blend fibers.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Day 2 tests your self-control when you joke that you have a million dollars in your pocket."
+    ],
+    [
+     "Your jacket instantly sags with the crushing weight of heavy canvas sacks."
+    ],
+    [
+     "You reach inside and pull out thick bricks of hundred-dollar bills."
+    ],
+    [
+     "Stacks overflow onto your kitchen floor until they reach your knees."
+    ],
+    [
+     "You grin like a villain who just hacked the simulation of life."
+    ],
+    [
+     "You decide to test the upper limits of your new superpower."
+    ],
+    [
+     "You tell the local barista that she makes the best coffee in the entire universe."
+    ],
+    [
+     "The espresso machine begins humming with cosmic stellar radiation."
+    ],
+    [
+     "Nebula clouds swirl inside her paper cup while stars ignite above the counter."
+    ],
+    [
+     "Customers scream and run out the front door in blind terror."
+    ],
+    [
+     "You grab your glowing cosmic latte and back away slowly."
+    ],
+    [
+     "Every careless figure of speech acts as a direct command to reality."
+    ],
+    [
+     "You cannot even say you are starving without summoning a swarm of locusts."
+    ],
+    [
+     "You lock yourself indoors and tape your mouth shut."
+    ],
+    [
+     "Silence is the only defense against your own runaway vocabulary."
+    ],
+    [
+     "Until a knock at the door forces you to open your lips."
+    ],
+    [
+     "And day five introduces the trap of sarcastic hyperbole."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 5",
+   "name": "Sarcasm Is Law",
+   "short_hook": "SARCASM BREAKS LOCAL REALITY",
+   "lines": [
+    [
+     "Day 5 proves that sarcasm and hyperbole count just as much as literal truth."
+    ],
+    [
+     "When your annoying neighbor plays loud music, you sigh and say yeah, I just love loud noise."
+    ],
+    [
+     "Thunderous heavy metal bass rattles the fillings in your teeth from empty space."
+    ],
+    [
+     "Concert speakers materialize on your fence playing death metal at max volume."
+    ],
+    [
+     "You scream that you hate loud noise with every fiber of your soul."
+    ],
+    [
+     "The speakers vanish into thin air, leaving deafening absolute silence."
+    ],
+    [
+     "You try to speak in deadpan monotone to avoid accidental metaphor."
+    ],
+    [
+     "When someone asks how your day is going, you reply that pigs might as well fly."
+    ],
+    [
+     "Outside your window, farm animals sprout feathered wings and squawk."
+    ],
+    [
+     "Pigs soar past your second-story window formation like clumsy pink bombers."
+    ],
+    [
+     "A stray trotter crashes right into your recycling bin."
+    ],
+    [
+     "You slap your hands over your mouth in sheer horror."
+    ],
+    [
+     "Even idioms and old proverbs are hardwired into the reality engine."
+    ],
+    [
+     "If it rains cats and dogs tomorrow, you are going to need a bigger umbrella."
+    ],
+    [
+     "You need a strict linguistic filter before talking to another living soul."
+    ],
+    [
+     "By day ten, conversational grammar becomes a high-stakes tactical mission."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DAY 10",
+   "name": "Ultra-Literal Sentences",
+   "short_hook": "SPEAKING ONLY ULTRA-LITERAL SENTENCES",
+   "fact": "The human brain processes literal meanings before catching sarcasm.",
+   "fact_at": 2,
+   "lines": [
+    [
+     "Day 10 forces you to speak only in strictly measured, ultra-literal sentences."
+    ],
+    [
+     "You carry a pocket dictionary and a legal notepad everywhere you walk."
+    ],
+    [
+     "Every single word is checked, cross-referenced, and scrubbed of flourish."
+    ],
+    [
+     "You want a glass of water, so you state the exact container and volume."
+    ],
+    [
+     "Glass mug, two hundred fifty milliliters, room temperature liquid H2O."
+    ],
+    [
+     "It appears instantly in your hand without any magical fireworks."
+    ],
+    [
+     "You feel like a master programmer writing clean code for the universe."
+    ],
+    [
+     "No more flying pigs. No more random glaciers in your bedroom."
+    ],
+    [
+     "You walk through the park enjoying the predictable boredom of literalism."
+    ],
+    [
+     "Then a stray child drops her ice cream cone on the concrete path."
+    ],
+    [
+     "She looks up at you with big watery eyes and starts crying."
+    ],
+    [
+     "You want to comfort her by telling her everything is going to be fine."
+    ],
+    [
+     "You open your mouth to offer a comforting white lie."
+    ],
+    [
+     "Your brain flashes warning signals about what happens when you bend truth."
+    ],
+    [
+     "If you say everything is fine, reality might force absolute perfection."
+    ],
+    [
+     "And perfection on day ten is much scarier than chaos."
+    ],
+    [
+     "Because day fourteen brings the ultimate test of word choice."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 14",
+   "name": "Fixing The World",
+   "short_hook": "ONE CAREFULLY WORDED SENTENCE",
+   "lines": [
+    [
+     "Day 14 arrives with global crises spiraling out of control from stray comments."
+    ],
+    [
+     "People worldwide have accidentally lied, exaggerated, and cursed their way into chaos."
+    ],
+    [
+     "Volcanoes erupt because people said they were boiling with rage."
+    ],
+    [
+     "Oceans rise because politicians claimed debt was drowning the economy."
+    ],
+    [
+     "You realize your power is the only remote control left for the planet."
+    ],
+    [
+     "You climb to the top of the highest radio transmission tower downtown."
+    ],
+    [
+     "You hook your microphone into the global emergency broadcast system."
+    ],
+    [
+     "Billions of people tune in, waiting for the wizard behind the curtain to speak."
+    ],
+    [
+     "You spend three hours drafting a single, perfectly balanced sentence."
+    ],
+    [
+     "Every adjective is weighed against the fundamental laws of physics."
+    ],
+    [
+     "Every verb is checked for unintended metaphorical side effects."
+    ],
+    [
+     "You take a deep breath and lean into the microphone studio."
+    ],
+    [
+     "You speak the carefully constructed sentence with absolute, calm precision."
+    ],
+    [
+     "You state that all matter returns to its stable, unexaggerated baseline state."
+    ],
+    [
+     "For one second, nothing happens at all across the entire globe."
+    ],
+    [
+     "Then the flying pigs turn back into regular farm animals falling safely."
+    ],
+    [
+     "Glaciers melt into gentle spring rain while the sky clears up."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DAY 21",
+   "name": "The Reset Fallout",
+   "short_hook": "THE AFTERMATH OF ABSOLUTE TRUTH",
+   "lines": [
+    [
+     "Day 21 settles in as humanity adjusts to a world where words matter."
+    ],
+    [
+     "Politicians have stopped making campaign promises because they instantly materialize."
+    ],
+    [
+     "Advertisements are banned globally to prevent accidental product creation."
+    ],
+    [
+     "You are hailed as the silent savior who saved existence from hyperbole."
+    ],
+    [
+     "People cross the street when they see you coming with your notepad."
+    ],
+    [
+     "You have not spoken an unverified sentence in seven full days."
+    ],
+    [
+     "Your throat feels dry from lack of casual gossip and small talk."
+    ],
+    [
+     "You sit on a park bench watching children play soccer peacefully."
+    ],
+    [
+     "A kid kicks the ball wide of the goal and groans in frustration."
+    ],
+    [
+     "He mutters under his breath that he is the worst player in the world."
+    ],
+    [
+     "You leap off the bench and dive across the grass to cover his mouth."
+    ],
+    [
+     "Too late. The soccer ball turns into a black hole the size of a marble."
+    ],
+    [
+     "Grass blades bend inward toward the tiny gravitational singularity."
+    ],
+    [
+     "You quickly whisper that he is an average player having a normal game."
+    ],
+    [
+     "The marble pops out of existence with a soft musical chime."
+    ],
+    [
+     "You wipe sweat from your forehead and stare at the kid."
+    ],
+    [
+     "The universe is safe for now, but your tongue is still dangerous."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "DAY 30",
+   "name": "The Final Word",
+   "short_hook": "CHOOSE YOUR DOOR OR LOSE YOUR VOICE",
+   "beat": "door",
+   "lines": [
+    [
+     "Day 30 leaves you standing at the ultimate crossroads of human speech."
+    ],
+    [
+     "Every word you utter carries the terrifying weight of universal creation."
+    ],
+    [
+     "You can choose Door A: Permanently tape your mouth shut and live in silence."
+    ],
+    [
+     "Or you can choose Door B: Keep talking and weaponize every stray thought."
+    ],
+    [
+     "You have 10 seconds to make your final choice before your next breath."
+    ],
+    [
+     "Ten. Nine. Eight. Seven. Six."
+    ],
+    [
+     "Five. Four. Three. Two. One."
+    ],
+    [
+     "Both endings await you in the Shorts on this channel, Door A and Door B."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Next scenario",
+   "lines": [
+    [
+     "That is how far reality bends before your words break it."
+    ],
+    [
+     "Next up: You Woke Up With One Extra Clone Every Morning."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}

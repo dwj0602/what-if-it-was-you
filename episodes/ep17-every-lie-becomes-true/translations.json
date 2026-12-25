@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Qué Pasó Cuando Cada Pequeña Mentira Que Dijiste Se Hizo Realidad",
+  "intro": "Para el Día 30, conviertes accidentalmente la luna en queso con una metáfora. Retrocede a la Hora 1.",
+  "chapters": [
+   "Hora 1",
+   "Hora 4",
+   "Día 2",
+   "Día 5",
+   "Día 10",
+   "Día 14",
+   "Día 21",
+   "Día 30",
+   "Siguiente",
+   "Outro"
+  ]
+ },
+ "pt": {
+  "title": "O Que Aconteceu Quando Cada Pequena Mentira Que Você Disse Se Tornou Realidade",
+  "intro": "No Dia 30, você acidentalmente transforma a lua em queijo com uma figura de linguagem. Volte para a Hora 1.",
+  "chapters": [
+   "Hora 1",
+   "Hora 4",
+   "Dia 2",
+   "Dia 5",
+   "Dia 10",
+   "Dia 14",
+   "Dia 21",
+   "Dia 30",
+   "Próximo",
+   "Outro"
+  ]
+ },
+ "hi": {
+  "title": "क्या हुआ जब आपका बोला हर छोटा झूठ सच बन गया",
+  "intro": "दिन 30 तक, आप अनजाने में चाँद को पनीर बना देते हैं। घंटे 1 पर वापस जाएं।",
+  "chapters": [
+   "घंटा 1",
+   "घंटा 4",
+   "दिन 2",
+   "दिन 5",
+   "दिन 10",
+   "दिन 14",
+   "दिन 21",
+   "दिन 30",
+   "अगला",
+   "Outro"
+  ]
+ },
+ "fr": {
+  "title": "Ce Qui S'est Passé Quand Chaque Petit Mensonge Est Devenu Réalité",
+  "intro": "Au Jour 30, vous transformez accidentellement la lune en fromage avec une métaphore. Retour à l'Heure 1.",
+  "chapters": [
+   "Heure 1",
+   "Heure 4",
+   "Jour 2",
+   "Jour 5",
+   "Jour 10",
+   "Jour 14",
+   "Jour 21",
+   "Jour 30",
+   "Suivant",
+   "Outro"
+  ]
+ },
+ "de": {
+  "title": "Was Passierte, Als Jede Kleine Lüge Zur Realität Wurde",
+  "intro": "Bis Tag 30 verwandelst du den Mond versehentlich in Käse. Zurück zu Stunde 1.",
+  "chapters": [
+   "Stunde 1",
+   "Stunde 4",
+   "Tag 2",
+   "Tag 5",
+   "Tag 10",
+   "Tag 14",
+   "Tag 21",
+   "Tag 30",
+   "Nächste",
+   "Outro"
+  ]
+ }
+}
