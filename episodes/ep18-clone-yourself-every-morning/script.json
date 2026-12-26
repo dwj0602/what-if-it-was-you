@@ -1,0 +1,557 @@
+{
+ "episode": 18,
+ "slug": "clone-yourself-every-morning",
+ "topic": "You Woke Up With One Extra Clone Every Morning",
+ "title": "What If You Woke Up With One Extra Clone Every Morning",
+ "short_kicker": "ONE NEW CLONE EVERY SINGLE DAY",
+ "next_topic": "You Never Needed Sleep Again",
+ "shorts": [
+  "c1",
+  "c3",
+  "c5",
+  "c6"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "CLONES",
+  "left_label": "DAY 1",
+  "right_label": "DAY 365"
+ },
+ "doors": {
+  "A": {
+   "label": "Elect Prime You",
+   "title": "The Totalitarian Dictatorship of Prime You",
+   "lines": [
+    [
+     "You picked Door A: You crown Prime You as the supreme ruler."
+    ],
+    [
+     "One hundred thousand copies of your face march in lockstep through the suburbs."
+    ],
+    [
+     "Democracy collapses into a terrifying hive-mind autocracy run by your worst habits."
+    ],
+    [
+     "Every single law is rewritten to mandate sweatpants and mandatory afternoon naps."
+    ],
+    [
+     "Dissent is impossible because every protestor is just arguing with their own twin."
+    ],
+    [
+     "You control the entire planet, but nobody can remember where they parked the car."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Disperse Globally",
+   "title": "How One Million Copies of You Conquered Earth",
+   "lines": [
+    [
+     "You picked Door B: You scatter all your clones across every continent."
+    ],
+    [
+     "Within months, every Fortune 500 company is exclusively staffed by different versions of you."
+    ],
+    [
+     "You become the largest single family, workforce, and voting bloc in human history."
+    ],
+    [
+     "Global stock markets crash because you own every single share of peanut butter."
+    ],
+    [
+     "Satellites struggle to track the millions of identical guys jogging in neon shorts."
+    ],
+    [
+     "You realize too late that you are now competing against yourself for oxygen."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "One hundred identical versions of you are screaming over who has to wash the breakfast dishes."
+    ],
+    [
+     "Rewind to Day 1 when it was just one extra guy."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "DAY 1",
+   "name": "The First Double",
+   "short_hook": "WAKING UP WITH YOUR EXACT TWIN",
+   "fact": "Mitosis and cellular replication split organisms into exact genetic copies.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day 1 of waking up with one extra clone every morning, you found a second you asleep on the rug."
+    ],
+    [
+     "He had your exact cowlick, your exact pajama pants, and your exact existential dread."
+    ],
+    [
+     "Instead of panicking, you split the morning chores right down the middle."
+    ],
+    [
+     "He took the trash out while you brushed your teeth in a synchronized dance of confusion."
+    ],
+    [
+     "You went to work together, pretending to be twins at a very confused coffee shop."
+    ],
+    [
+     "It felt like a cheat code for beating the daily grind and surviving Monday."
+    ],
+    [
+     "Your boss thought hiring identical twins as a package deal was a quirky marketing win."
+    ],
+    [
+     "You split the paycheck 50-50, feeling like criminal geniuses of the nine-to-five."
+    ],
+    [
+     "By midnight, you both high-fived over the sheer efficiency of double-teamed laundry."
+    ],
+    [
+     "You went to sleep wondering how tomorrow could possibly top this weird productivity hack."
+    ],
+    [
+     "You set your alarm for eight hours, completely unaware of the exponential math trap."
+    ],
+    [
+     "Because when the sun rose on Day 2, the math started getting out of hand."
+    ],
+    [
+     "And the apartment hallway was already getting far too crowded for comfort."
+    ],
+    [
+     "The front door handle started jiggling before your alarm clock even went off."
+    ],
+    [
+     "You rolled out of bed to find out what three of you looked like together."
+    ],
+    [
+     "But the third guy was already wearing your favorite jacket without asking."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 5",
+   "name": "The Pit Crew",
+   "short_hook": "FIVE COPIES RUNNING YOUR MORNING ROUTINE",
+   "fact": "Five people working in sync can reduce assembly time by eighty percent.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "On Day 5 of waking up with one extra clone every morning, your bedroom looked like a clown car."
+    ],
+    [
+     "Five identical bodies tumbled out of the queen-sized mattress in a tangled heap of limbs."
+    ],
+    [
+     "You didn't have time to process the chaos because the toast was already burning."
+    ],
+    [
+     "You organized yourselves into a high-speed Formula One pit crew for your daily routine."
+    ],
+    [
+     "Clone number two buttered the toast while clone three tied your left shoelace."
+    ],
+    [
+     "Clone four shaved your neck while clone five ironed the collar of your work shirt."
+    ],
+    [
+     "It was the most terrifyingly efficient display of self-care human history had ever seen."
+    ],
+    [
+     "You walked out the door in precisely twelve seconds instead of the usual forty-five minutes."
+    ],
+    [
+     "Pedestrians stared in absolute horror as a pack of five identical men jogged past."
+    ],
+    [
+     "At the office, you crammed into a single cubicle and finished an entire week of spreadsheets by lunch."
+    ],
+    [
+     "Your manager gave you a promotion while backing away slowly with wide, frightened eyes."
+    ],
+    [
+     "You thought you were winning capitalism by mastering the art of self-multiplication."
+    ],
+    [
+     "You ordered five separate burritos for lunch and ate them in terrifying synchronized silence."
+    ],
+    [
+     "But back at your apartment, the couch was already running out of cushions."
+    ],
+    [
+     "And the bathroom schedule was turning into a blood sport of biological necessity."
+    ],
+    [
+     "Because tomorrow wasn't going to add one more guy. It was going to add a crowd."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 15",
+   "name": "Logistical Collapse",
+   "short_hook": "FIFTEEN CLONES CAUSING TOTAL HOUSEHOLD CHAOS",
+   "fact": "The average human household consumes roughly twenty pounds of groceries every single day.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day 15 of waking up with one extra clone every morning, fifteen of you filled every square inch of floor."
+    ],
+    [
+     "You slept stacked like cordwood in the living room because the bed gave up days ago."
+    ],
+    [
+     "Toothbrushes ran out by week two, forcing a brutal rotation of communal blue bristles."
+    ],
+    [
+     "You went through three gallons of orange juice and four boxes of cereal before sunrise."
+    ],
+    [
+     "Grocery delivery drivers started refusing your address after seeing fifteen identical guys wave hello."
+    ],
+    [
+     "Arguments broke out over who left the toilet seat up, even though every single suspect was you."
+    ],
+    [
+     "You tried holding a house meeting, but fifteen people talking at once sounded like a beehive."
+    ],
+    [
+     "Personality fractures began to show as boredom set in among the mid-series clones."
+    ],
+    [
+     "Clone seven started wearing a makeshift pirate eye patch just to feel unique in the crowd."
+    ],
+    [
+     "Clone twelve refused to wear pants, citing bodily autonomy within the hive mind."
+    ],
+    [
+     "You realized your tiny two-bedroom apartment was rapidly turning into a maximum-security prison."
+    ],
+    [
+     "The electricity bill arrived and looked like the GDP of a small European nation."
+    ],
+    [
+     "You tried opening fifteen separate bank accounts, but the algorithms flagged you as a syndicate."
+    ],
+    [
+     "Local news crews parked outside your window with long-lens cameras catching you eating cereal."
+    ],
+    [
+     "You needed more space, more food, and a complete restructuring of human society."
+    ],
+    [
+     "And the calendar reminded you that tomorrow meant sixteen new mouths to feed."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 30",
+   "name": "The Mini-Town",
+   "short_hook": "THIRTY CLONES FORMING THEIR OWN INDEPENDENT TOWN",
+   "fact": "Dunbar's number suggests humans can comfortably maintain stable social relationships with about one hundred fifty individuals.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "On Day 30 of waking up with one extra clone every morning, thirty of you rented an abandoned warehouse."
+    ],
+    [
+     "You stopped trying to fit into normal society and built an autonomous commune of yourselves."
+    ],
+    [
+     "Every clone developed a wildly exaggerated personality trait to escape the crushing monotony."
+    ],
+    [
+     "Clone one became the stern mayor wearing a high-vis vest and a clipboard."
+    ],
+    [
+     "Clone fourteen became the resident philosopher, staring blankly at brick walls for hours."
+    ],
+    [
+     "Clone twenty-two started a heavy metal band using empty paint cans and metal pipes."
+    ],
+    [
+     "You instituted a complex barter economy where everyone traded chores for extra snacks."
+    ],
+    [
+     "Neighbors thought you were running an illegal cult, but it was just thirty variations of your anxiety."
+    ],
+    [
+     "Traffic outside your warehouse was jammed with curious onlookers filming TikToks of your daily jog."
+    ],
+    [
+     "You launched a neighborhood watch where every single participant was just you keeping an eye on you."
+    ],
+    [
+     "The noise level inside the warehouse at night sounded like a stock exchange floor built in a wind tunnel."
+    ],
+    [
+     "You tried sleeping in giant bunk bed towers that scraped the industrial ceiling beams."
+    ],
+    [
+     "Logistics became a nightmare of epic proportions requiring color-coded spreadsheet schedules."
+    ],
+    [
+     "You thought thirty was the absolute peak of human organizational capability."
+    ],
+    [
+     "Then the clock struck midnight, and the next wave started pounding on the loading dock doors."
+    ],
+    [
+     "Because sixty was coming fast, and they brought entirely new problems with them."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DAY 60",
+   "name": "Global Logistics",
+   "short_hook": "SIXTY CLONES RUNNING A GLOBAL SUPPLY CHAIN",
+   "fact": "Modern global supply chains rely on synchronized time zones and massive data processing networks.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day 60 of waking up with one extra clone every morning, sixty of you launched a global logistics firm."
+    ],
+    [
+     "You bought a fleet of used delivery vans and painted your own face on the side doors."
+    ],
+    [
+     "Clients loved working with your company because every single employee had the exact same skill set."
+    ],
+    [
+     "Communication was instantaneous because you all finished each other's sentences across radio frequencies."
+    ],
+    [
+     "You dominated local package delivery, shipping everything from furniture to fast food across the state."
+    ],
+    [
+     "Clones forty through sixty formed an international dispatch center operating twenty-four hours a day."
+    ],
+    [
+     "You never needed meetings because thirty of you already knew what the other thirty were thinking."
+    ],
+    [
+     "Revenue skyrocketed into the millions, funding a sprawling compound of modular container homes."
+    ],
+    [
+     "You hired regular human accountants just to translate your bizarre internal tax filings for the IRS."
+    ],
+    [
+     "Federal regulators tried auditing your company, but every single employee produced the exact same ID card."
+    ],
+    [
+     "The auditor fainted on the spot after realizing the entire corporation was just one guy multiplied."
+    ],
+    [
+     "You took over local real estate blocks, turning sleepy suburban streets into a clone-only gated community."
+    ],
+    [
+     "Local politicians tried passing emergency zoning laws to stop your relentless demographic expansion."
+    ],
+    [
+     "You responded by legally incorporating your compound as an independent municipal district."
+    ],
+    [
+     "You felt invincible, wealthy, and remarkably well-organized for a guy who hated washing dishes."
+    ],
+    [
+     "Then the milestone of Day 100 approached on the calendar with terrifying speed."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 100",
+   "name": "The Prime Election",
+   "short_hook": "ONE HUNDRED CLONES HOLDING A HILARIOUS ELECTION",
+   "fact": "Ranked-choice voting systems are often used to resolve complex political deadlocks among identical candidates.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "On Day 100 of waking up with one extra clone every morning, exactly one hundred of you ran for Prime You."
+    ],
+    [
+     "The campaign trail was the most narcissistic political spectacle in human history."
+    ],
+    [
+     "Every single candidate promised free coffee, looser sweatpants, and mandatory nap breaks."
+    ],
+    [
+     "Debates consisted of one hundred guys arguing about whether toilet paper rolls should hang over or under."
+    ],
+    [
+     "Campaign posters featured your face plastered across billboards in every direction for miles."
+    ],
+    [
+     "Voter fraud was impossible because every single ballot cast had the exact same signature."
+    ],
+    [
+     "Exit polls showed a landslide victory for candidate number forty-two, who promised extra weekend sleep."
+    ],
+    [
+     "The inauguration was held in a massive aircraft hangar filled with cheering copies of your exact face."
+    ],
+    [
+     "Prime You stood at the podium wearing a custom-tailored suit that fit none of you properly."
+    ],
+    [
+     "You decreed that all global commerce would henceforth be conducted in comfortable pajamas."
+    ],
+    [
+     "World leaders called your compound demanding diplomatic recognition for the United Republic of You."
+    ],
+    [
+     "United Nations ambassadors stared in total bewilderment at a general assembly filled entirely by your clones."
+    ],
+    [
+     "You controlled tech startups, shipping lanes, and suburban real estate markets across three continents."
+    ],
+    [
+     "It was the ultimate triumph of self-reliance, administrative efficiency, and absolute absurdity."
+    ],
+    [
+     "You thought you had reached the absolute peak of the cloning phenomenon."
+    ],
+    [
+     "Then you checked the date for tomorrow, and the bedroom door started shuddering again."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DAY 200",
+   "name": "The Planetary Threshold",
+   "short_hook": "TWO HUNDRED CLONES OVERLOADING EARTH'S INFRASTRUCTURE",
+   "fact": "If every human on Earth duplicated daily, the entire planetary population would surpass current totals in weeks.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day 200 of waking up with one extra clone every morning, two hundred of you required an entire zip code."
+    ],
+    [
+     "Your compound expanded into a sprawling metropolis powered by solar panels and sheer willpower."
+    ],
+    [
+     "Municipal water supplies dipped dangerously low every morning when two hundred of you brushed teeth simultaneously."
+    ],
+    [
+     "You controlled the stock market through sheer trading volume, buying up entire coffee corporations."
+    ],
+    [
+     "Satellites in low Earth orbit struggled to track the massive cluster of identical thermal signatures."
+    ],
+    [
+     "You formed specialized sub-factions: the financial clones, the logistical clones, and the sleeper clones."
+    ],
+    [
+     "Normal humans were officially outnumbered in your tri-county area by versions of your face."
+    ],
+    [
+     "Traffic lights were reprogrammed to handle endless lines of identical vans carrying identical drivers."
+    ],
+    [
+     "The internet slowed to a crawl because two hundred of you were streaming the exact same podcasts."
+    ],
+    [
+     "You tried negotiating with world governments to purchase an uninhabited island for your growing nation."
+    ],
+    [
+     "Governments declined your offer out of sheer existential terror of your reproductive trajectory."
+    ],
+    [
+     "You realized that exponential math was about to break the physical boundaries of the planet."
+    ],
+    [
+     "By next month, you would outnumber the population of small island nations just by waking up."
+    ],
+    [
+     "The bedroom where it all started on Day 1 was now a historic monument encased in glass."
+    ],
+    [
+     "You gathered all two hundred copies for a massive summit on the future of humanity."
+    ],
+    [
+     "And that was when the final door opened to your ultimate choice."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "DAY 365",
+   "name": "The Singularity",
+   "short_hook": "THREE HUNDRED SIXTY FIVE CLONES FACING THE FINAL CHOICE",
+   "beat": "door",
+   "fact": "Exponential growth curves always approach vertical asymptotes when left unchecked.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day 365 of waking up with one extra clone every morning, three hundred sixty-five of you stood at the edge."
+    ],
+    [
+     "Every single house on your street was now occupied by a different version of your personality."
+    ],
+    [
+     "The morning alarm sounded like a synchronized air raid siren across the entire metropolitan area."
+    ],
+    [
+     "You controlled global shipping, tech stocks, and the world supply of comfortable loungewear."
+    ],
+    [
+     "Scientists called your phenomenon the human singularity—a feedback loop of infinite self-replication."
+    ],
+    [
+     "You had ten seconds to decide how to manage the next three hundred sixty-five arrivals."
+    ],
+    [
+     "Ten. Nine. Eight. Seven. Six. Five. Four. Three. Two. One."
+    ],
+    [
+     "Both paths are ready in the Shorts on this channel. Choose your door."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Next scenario",
+   "lines": [
+    [
+     "That is how far reality bends when your mornings refuse to stay normal."
+    ],
+    [
+     "Next up: You Never Needed Sleep Again."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}

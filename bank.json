@@ -88,5 +88,15 @@
   "asset_id": 940832647,
   "size_mb": 138.8,
   "created_at": "2026-12-25T13:42:50Z"
+ },
+ {
+  "episode": 18,
+  "slug": "clone-yourself-every-morning",
+  "title": "What If You Woke Up With One Extra Clone Every Morning",
+  "ep_dir": "episodes/ep18-clone-yourself-every-morning",
+  "asset": "ep18-clone-yourself-every-morning.tar.gz",
+  "asset_id": 946432878,
+  "size_mb": 131.4,
+  "created_at": "2026-12-26T12:49:16Z"
  }
 ]
