@@ -98,5 +98,15 @@
   "asset_id": 946432878,
   "size_mb": 131.4,
   "created_at": "2026-12-26T12:49:16Z"
+ },
+ {
+  "episode": 19,
+  "slug": "never-need-sleep-again",
+  "title": "What If You Never Needed Sleep Again for 5 Years",
+  "ep_dir": "episodes/ep19-never-need-sleep-again",
+  "asset": "ep19-never-need-sleep-again.tar.gz",
+  "asset_id": 946554071,
+  "size_mb": 139.3,
+  "created_at": "2026-12-26T13:16:05Z"
  }
 ]

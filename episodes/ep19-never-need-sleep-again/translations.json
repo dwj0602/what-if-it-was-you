@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Qué Pasaría Si Nunca Volvieras a Dormir Durante 5 Años",
+  "intro": "Para el Año 3, dominas doce idiomas, seis instrumentos y construyes un laboratorio de robótica. Retrocede a la Noche 1 mirando el techo a las 3 AM con energía al 100%.",
+  "chapters": [
+   "Hook",
+   "La Primera Despertada",
+   "La Semana Extra",
+   "Las Horas Fantasmas",
+   "El Agotamiento por Aburrimiento",
+   "El Imperio Nocturno",
+   "El Pico del Renacimiento",
+   "Una Vida y Media",
+   "La Elección Final",
+   "Next scenario"
+  ]
+ },
+ "pt": {
+  "title": "E Se Você Nunca Mais Precisasse Dormir Por 5 Anos",
+  "intro": "No Ano 3, você domina doze idiomas, seis instrumentos e constrói um laboratório de robótica. Volte para a Noite 1 encarando o teto às 3h com 100% de energia.",
+  "chapters": [
+   "Hook",
+   "O Primeiro Despertar",
+   "A Semana Extra",
+   "As Horas Fantasmas",
+   "O Esgotamento por Tédio",
+   "O Império Noturno",
+   "O Auge do Renascimento",
+   "Uma Vida e Meia",
+   "A Escolha Final",
+   "Next scenario"
+  ]
+ },
+ "hi": {
+  "title": "क्या हो अगर आपको 5 साल तक कभी नींद की जरूरत ही न पड़े",
+  "intro": "वर्ष 3 तक, आप बारह भाषाएँ, छह वाद्य यंत्र और एक रोबोटिक्स लैब बना लेते हैं। रात 1 पर वापस जाएं जब आप रात के 3 बजे 100% ऊर्जा के साथ छत को घूर रहे थे।",
+  "chapters": [
+   "Hook",
+   "पहली जागृति",
+   "अतिरिक्त सप्ताह",
+   "प्रेत घंटे",
+   "बोरियत की थकान",
+   "रात का साम्राज्य",
+   "पुनर्जागरण शिखर",
+   "डेढ़ जीवन",
+   " अंतिम विकल्प",
+   "Next scenario"
+  ]
+ },
+ "fr": {
+  "title": "Et Si Tu N'avais Plus Jamais Besoin de Dormir Pendant 5 Ans",
+  "intro": "D'ici l'An 3, tu maîtrises douze langues, six instruments et construis un labo de robotique. Retourne à la Nuit 1 en fixant le plafond à 3h du mat avec 100% d'énergie.",
+  "chapters": [
+   "Hook",
+   "Le Premier Éveil",
+   "La Semaine Extra",
+   "Les Heures Fantômes",
+   "L'Épuisement par l'Ennui",
+   "L'Empire Nocturne",
+   "Le Pic de la Renaissance",
+   "Une Vie et Demie",
+   "Le Choix Final",
+   "Next scenario"
+  ]
+ },
+ "de": {
+  "title": "Was Wäre, Wenn Du 5 Jahre Lang Nie Wieder Schlafen Müsstest",
+  "intro": "Bis Jahr 3 beherrschst du zwölf Sprachen, sechs Instrumente und baust ein Robotiklabor. Spule zu Nacht 1 zurück, wo du um 3 Uhr morgens mit 100% Energie an die Decke starrst.",
+  "chapters": [
+   "Hook",
+   "Das Erste Erwachen",
+   "Die Extra-Woche",
+   "Die Geisterstunden",
+   "Die Langeweile-Erschöpfung",
+   "Das Nachtimperium",
+   "Der Renaissance-Gipfel",
+   "Anderthalb Leben",
+   "Die Letzte Wahl",
+   "Next scenario"
+  ]
+ }
+}
