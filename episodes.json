@@ -79,5 +79,14 @@
   "publish_at_local": "Sun Dec 27 2026 03:00 PM ET",
   "duration_s": 603.4,
   "created_at": "2026-12-26T15:51:06Z"
+ },
+ {
+  "episode": 10,
+  "slug": "one-dollar-doubles-every-hour",
+  "title": "What If You Started With $1 and Doubled It Every Hour",
+  "publish_at": "2026-12-29T20:00:00Z",
+  "publish_at_local": "Tue Dec 29 2026 03:00 PM ET",
+  "duration_s": 571.1,
+  "created_at": "2026-12-28T20:16:08Z"
  }
 ]
