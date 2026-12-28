@@ -108,5 +108,15 @@
   "asset_id": 959235588,
   "size_mb": 138.7,
   "created_at": "2026-12-28T15:23:05Z"
+ },
+ {
+  "episode": 21,
+  "slug": "objects-you-touch-double",
+  "title": "What If Everything You Touched With Your Right Hand Doubled",
+  "ep_dir": "episodes/ep21-objects-you-touch-double",
+  "asset": "ep21-objects-you-touch-double.tar.gz",
+  "asset_id": 959388263,
+  "size_mb": 134.5,
+  "created_at": "2026-12-28T15:54:13Z"
  }
 ]

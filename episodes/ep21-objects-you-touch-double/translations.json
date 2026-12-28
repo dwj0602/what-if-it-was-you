@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Qué Pasaría Si Todo Lo Que Tocaras Con Tu Mano Derecha Se Duplicara",
+  "intro": "Para el día 30, lanzas un autobús urbano en órbita con un solo toque. Retrocede hasta la hora 1.",
+  "chapters": [
+   "Introducción",
+   "Hora 1: El accidente de la pizza",
+   "Hora 3: La defensa del guante de horno",
+   "Día 2: El colapso del mercado de coleccionables",
+   "Día 5: El desastre de la sala de estar",
+   "Día 8: La plataforma de duplicación industrial",
+   "Día 10: El pánico por tocar el suelo",
+   "Día 14: El protocolo de superhéroe",
+   "Día 30: La elección final",
+   "Siguiente"
+  ]
+ },
+ "pt": {
+  "title": "E Se Tudo O Que Você Tocasse Com A Mão Direita Dobrasse",
+  "intro": "No dia 30, você arremessa um ônibus urbano para a órbita com um toque. Volte para a hora 1.",
+  "chapters": [
+   "Introdução",
+   "Hora 1: O acidente com pizza",
+   "Hora 3: A defesa da luva de forno",
+   "Dia 2: O colapso do mercado de colecionáveis",
+   "Dia 5: O desastre na sala de estar",
+   "Dia 8: A rig de duplicação industrial",
+   "Dia 10: O pânico ao tocar o chão",
+   "Dia 14: O protocolo de super-herói",
+   "Dia 30: A escolha final",
+   "Próximo"
+  ]
+ },
+ "hi": {
+  "title": "क्या हो अगर आपके दाहिने हाथ से छुई गई हर चीज़ दोगुनी हो जाए",
+  "intro": "30वें दिन तक, आप एक इशारे से शहर की बस को कक्षा में भेज देते हैं। पहले घंटे पर वापस जाएं।",
+  "chapters": [
+   "परिचय",
+   "घंटा 1: पिज़्ज़ा दुर्घटना",
+   "घंटा 3: ओवन मिट बचाव",
+   "दिन 2: कलेक्टिबल बाज़ार क्रैश",
+   "दिन 5: लिविंग रूम की आपदा",
+   "दिन 8: औद्योगिक डुप्लीकेशन रिग",
+   "दिन 10: ज़मीन छूने का आतंक",
+   "दिन 14: सुपरहीरो प्रोटोकॉल",
+   "दिन 30: अंतिम विकल्प",
+   "अगला"
+  ]
+ },
+ "fr": {
+  "title": "Et Si Tout Ce Que Vous Touchiez De La Main Droite Doublait",
+  "intro": "Au 30e jour, vous propulsez un bus urbain en orbite d'un simple geste. Retour à l'heure 1.",
+  "chapters": [
+   "Introduction",
+   "Heure 1 : L'accident de pizza",
+   "Heure 3 : La défense du gant de cuisine",
+   "Jour 2 : Le krach du marché des objets de collection",
+   "Jour 5 : Le désastre du salon",
+   "Jour 8 : La station de duplication industrielle",
+   "Jour 10 : La panique du sol",
+   "Jour 14 : Le protocole de super-héros",
+   "Jour 30 : Le choix final",
+   "Suivant"
+  ]
+ },
+ "de": {
+  "title": "Was Wäre Wenn Alles Was Du Mit Der Rechten Hand Berührst Sich Verdoppelt",
+  "intro": "Bis Tag 30 katapultierst du einen Stadtbus mit einer Berührung in den Orbit. Zurück zu Stunde 1.",
+  "chapters": [
+   "Einleitung",
+   "Stunde 1: Der Pizza-Unfall",
+   "Stunde 3: Die Ofenhandschuh-Verteidigung",
+   "Tag 2: Der Crash des Sammlermarktes",
+   "Tag 5: Das Wohnzimmer-Desaster",
+   "Tag 8: Die industrielle Duplizierungsanlage",
+   "Tag 10: Die Bodenkontakt-Panik",
+   "Tag 14: Das Superhelden-Protokoll",
+   "Tag 30: Die letzte Entscheidung",
+   "Nächstes"
+  ]
+ }
+}

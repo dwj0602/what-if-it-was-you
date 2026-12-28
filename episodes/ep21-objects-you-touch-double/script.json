@@ -1,0 +1,539 @@
+{
+ "episode": 21,
+ "slug": "objects-you-touch-double",
+ "topic": "Everything You Touched With Your Right Hand Doubled",
+ "title": "What If Everything You Touched With Your Right Hand Doubled",
+ "short_kicker": "EVERYTHING YOU TOUCH DOUBLES",
+ "next_topic": "Gravity Switched Direction Every Hour",
+ "shorts": [
+  "c1",
+  "c2",
+  "c3",
+  "c5"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c7",
+   6.0
+  ],
+  "word": "DOUBLED",
+  "left_label": "HOUR 1",
+  "right_label": "DAY 14"
+ },
+ "doors": {
+  "A": {
+   "label": "Seal the right hand in lead",
+   "title": "You Sealed Your Right Hand Forever",
+   "lines": [
+    [
+     "You picked Door A: sealing your right hand inside a titanium and lead containment cast."
+    ],
+    [
+     "The doubling stops immediately because physical skin contact is completely blocked by solid metal."
+    ],
+    [
+     "You live out your days eating with your left hand and shaking no one's hand ever again."
+    ],
+    [
+     "It is safe, peaceful, and entirely boring compared to what happens if you never wear the cast."
+    ],
+    [
+     "That is the price of keeping a quiet, stable planet while the universe moves on without you."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Embrace the infinite right hand",
+   "title": "You Touched The Sun With Your Right Hand",
+   "lines": [
+    [
+     "You picked Door B: removing all gloves and tapping the earth directly with your bare right index finger."
+    ],
+    [
+     "The planet splits instantly into twin identical worlds, each hurtling into the exact same orbit."
+    ],
+    [
+     "Tidal forces rip the atmosphere apart before gravity manages to stabilize two identical globes."
+    ],
+    [
+     "You stand floating in the cosmic void between twin earths, your right hand tingling for one more tap."
+    ],
+    [
+     "That is the ultimate exponential catastrophe of a single right hand that never stops duplicating."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By Day 30, you accidentally flick a city bus into orbit with one tap."
+    ],
+    [
+     "Rewind to Hour 1, when everything you touched with your right hand simply doubled."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "HOUR 1",
+   "name": "The Pizza Accident",
+   "short_hook": "ACCIDENTAL PEPPERONI FLOOD FROM A HIGH FIVE",
+   "fact": "Exponential growth surpasses human intuition within minutes.",
+   "fact_at": 5,
+   "lines": [
+    [
+     "Hour one of your new reality begins with a greasy high five to a slice of pepperoni pizza."
+    ],
+    [
+     "Suddenly, two identical slices sit on the cardboard box, steaming and dripping hot oil."
+    ],
+    [
+     "You blink, pick up a twenty dollar bill with your right thumb and forefinger, and drop it."
+    ],
+    [
+     "Now you are holding forty dollars in crisp federal reserve notes, perfectly valid and serial-numbered."
+    ],
+    [
+     "Exponential growth is sneaky like that, doubling numbers before your brain can even register the math."
+    ],
+    [
+     "You walk out onto the sidewalk, absentmindedly tapping a parked bicycle with your right knuckle."
+    ],
+    [
+     "Two identical bicycles crash into each other, blocking the narrow suburban driveway instantly."
+    ],
+    [
+     "Pedestrians stare in utter confusion as street signs duplicate themselves into a tangled metal forest."
+    ],
+    [
+     "You shove your right hand deep into your jacket pocket to stop touching anything else."
+    ],
+    [
+     "But the fabric of your jacket lining brushes your right palm inside the dark cotton pocket."
+    ],
+    [
+     "Your entire jacket duplicates right on your back, layering a second heavy wool coat over the first."
+    ],
+    [
+     "You stumble forward, gasping for air as twin layers of clothing trap your chest and arms."
+    ],
+    [
+     "Sweat beads on your forehead as you realize this power respects no personal boundaries or clothing."
+    ],
+    [
+     "You need a system, and you need it right now before your casual morning walk destroys your entire block."
+    ],
+    [
+     "But the street corner ahead was already filling up with duplicate fire hydrants and stray cats."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "HOUR 3",
+   "name": "The Oven Mitt Defense",
+   "short_hook": "WEARING OVEN MITTS TO SAVE THE WORLD",
+   "fact": "Thick insulation breaks the direct skin contact required.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Hour three brings your first line of defense: a thick quilted kitchen oven mitt on your right hand."
+    ],
+    [
+     "You tap a coffee mug through the cotton padding, holding your breath for the dreaded split."
+    ],
+    [
+     "Nothing happens. The fabric acts as a physical barrier, blocking the bizarre biological duplication curse."
+    ],
+    [
+     "You let out a massive sigh of relief while sipping your morning brew with your left hand."
+    ],
+    [
+     "For two glorious hours, life feels normal while you test various household barriers in your kitchen."
+    ],
+    [
+     "Leather gardening gloves work for a minute, but a sharp thorn punctures the leather and triggers a duplicate rosebush."
+    ],
+    [
+     "Thorns sprout wildly across your kitchen floor, tangling around your sneakers like thorny green snakes."
+    ],
+    [
+     "You yank your foot free, accidentally smacking the kitchen counter with your padded right thumb."
+    ],
+    [
+     "Two granite countertops now occupy the exact same kitchen space with a deafening screech of stone."
+    ],
+    [
+     "Cabinets splinter, ceramic plates shatter into dust, and your refrigerator gets squeezed against the drywall."
+    ],
+    [
+     "The thermal insulation of an oven mitt was never enough to stop the sheer force of exponential mass."
+    ],
+    [
+     "You rip the smoking oven mitt off your hand and stare at your bare skin in absolute panic."
+    ],
+    [
+     "Sirens wail in the distance as your neighbors wonder why a second kitchen window just burst outward."
+    ],
+    [
+     "You grab your car keys with your left hand, knowing your right hand is now a walking disaster zone."
+    ],
+    [
+     "But your right arm brushes the car door handle on your way out, spawning a twin sedan right behind it."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 2",
+   "name": "The Collector Market Crash",
+   "short_hook": "CRASHING THE GLOBAL COLLECTIBLE MARKET",
+   "fact": "Infinite supply destroys rare asset valuations instantly.",
+   "fact_at": 5,
+   "lines": [
+    [
+     "Day two transforms your terrifying curse into a bizarre underground economy fueled by rare trading cards."
+    ],
+    [
+     "You borrow a pristine vintage holographic monster card from your neighborhood comic book geek."
+    ],
+    [
+     "With a gentle tap of your right index finger, you hand him back two identical mint-condition cards."
+    ],
+    [
+     "He checks the serial numbers, the foil shine, and the cardboard texture under a magnifying glass."
+    ],
+    [
+     "Both cards are 100 percent authentic, pristine, and worth thousands of dollars on the open market."
+    ],
+    [
+     "You spend the afternoon duplicating rare vintage comic books, gold coins, and signed concert tickets."
+    ],
+    [
+     "By evening, you walk into a local collectible convention with a suitcase full of duplicated treasures."
+    ],
+    [
+     "You hand out rare items like candy, flooding the local secondary market with impossible perfection."
+    ],
+    [
+     "Card grading agencies shut down their websites within hours as identical population reports flood the registry."
+    ],
+    [
+     "Prices for vintage collectibles plummet from ten thousand dollars to zero in a single afternoon."
+    ],
+    [
+     "Angry nerds form an angry mob outside your apartment complex holding pitchforks and rare booster packs."
+    ],
+    [
+     "You try to sneak out the back fire escape, keeping your right hand tucked firmly under your belt."
+    ],
+    [
+     "A stray alley cat brushes against your right hip, and suddenly there are two identical stray cats."
+    ],
+    [
+     "The cats meow in stereo harmony as flashbulbs go off from the paparazzi hiding in the alleyway."
+    ],
+    [
+     "You realize wealth means nothing when your own body can crash global markets with a single itchy scratch."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 5",
+   "name": "The Living Room Disaster",
+   "short_hook": "TRIPPING AND DOUBLING YOUR ENTIRE LIVING ROOM",
+   "fact": "Kinetic momentum makes accidental surface contact inevitable.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Day five brings total indoor chaos when you trip over your own shoelaces in the living room."
+    ],
+    [
+     "Your right arm flails wildly outward to break your impending fall against the hardwood floor."
+    ],
+    [
+     "Your palm slams squarely into the center of your plush velvet living room couch."
+    ],
+    [
+     "A second couch materializes instantly inside the first, fusing cushions and wooden frames together."
+    ],
+    [
+     "The pressure builds like an expanding compressed spring, launching sofa pillows clear through the ceiling drywall."
+    ],
+    [
+     "You scramble backward on your knees, but your right hand catches the edge of the television stand."
+    ],
+    [
+     "Two sixty-inch flat screen televisions appear side by side, shorting out the electrical outlets in sparks."
+    ],
+    [
+     "Flames lick up the wallpaper as smoke detectors shriek a deafening alarm across the small apartment."
+    ],
+    [
+     "You grab a fire extinguisher with your left hand while keeping your right arm raised high like a statue."
+    ],
+    [
+     "Foam sprays everywhere, coating two overlapping couches, four television screens, and a double coffee table."
+    ],
+    [
+     "Firefighters kick your front door open, only to find two identical front doors swinging on broken hinges."
+    ],
+    [
+     "You stand in the smoke-filled ruins, realizing your apartment is now a geometric impossibility of stacked matter."
+    ],
+    [
+     "The landlord stares at the duplicate hallway outside your unit with a look of pure existential dread."
+    ],
+    [
+     "You pack your remaining belongings in a plastic garbage bag held strictly in your left hand."
+    ],
+    [
+     "But as you step outside into the night air, your right knuckle grazes the communal elevator button."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DAY 8",
+   "name": "The Industrial Duplication Rig",
+   "short_hook": "BUILDING AN INDUSTRIAL TIER DUPLICATION FACTORY",
+   "fact": "Mass production scales exponentially when automated safely.",
+   "fact_at": 5,
+   "lines": [
+    [
+     "Day eight turns you into a mastermind of industrial manufacturing using a custom robotic harness."
+    ],
+    [
+     "You build a mechanical gantry that holds your right arm steady inside a specialized gimbal."
+    ],
+    [
+     "Conveyor belts feed raw titanium bars beneath your hovering right palm at precisely timed intervals."
+    ],
+    [
+     "Every tap doubles the raw metal output, turning one hundred pounds of titanium into two hundred."
+    ],
+    [
+     "Cargo trucks line up outside your warehouse to haul away endless mountains of duplicated rare metals."
+    ],
+    [
+     "Global supply chains for aerospace materials stabilize overnight thanks to your tireless right hand."
+    ],
+    [
+     "Economists praise the mysterious benefactor supplying endless raw silicon and lithium to tech giants."
+    ],
+    [
+     "You sit in your control booth eating a sandwich with your left hand while monitoring the sensor feeds."
+    ],
+    [
+     "Suddenly, a power surge shuts down the conveyor belt motors and disables the robotic gimbal locks."
+    ],
+    [
+     "Your right arm drops free from the harness, swaying dangerously close to the main structural steel beam."
+    ],
+    [
+     "Workers scream and run for the emergency exits as your bare right fingers hover above the foundation."
+    ],
+    [
+     "You dive across the concrete floor just as your pinky tip grazes the warehouse steel column."
+    ],
+    [
+     "A second warehouse materializes instantly inside the first, crushing forklifts and computer terminals."
+    ],
+    [
+     "Steel girders twist like pretzels under the impossible weight of two overlapping industrial buildings."
+    ],
+    [
+     "You sprint out into the parking lot as the roof collapses into a mountain of doubled scrap metal."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 10",
+   "name": "The Ground Contact Panic",
+   "short_hook": "WHAT HAPPENS WHEN YOU TOUCH THE PLANET",
+   "fact": "Duplicating the Earth creates twin identical gravitational bodies.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Day ten introduces the ultimate planetary nightmare: what happens if you trip and touch the ground?"
+    ],
+    [
+     "You walk through a public park wearing heavy steel boots and thick winter gloves for maximum safety."
+    ],
+    [
+     "A gust of wind catches you off balance, sending you tumbling sideways onto the manicured lawn."
+    ],
+    [
+     "Your right glove tears open on a sharp jagged rock as you reach out to break your fall."
+    ],
+    [
+     "Your bare right palm makes direct, unobstructed contact with the blades of grass and the topsoil."
+    ],
+    [
+     "A low-frequency hum ripples through the crust of the earth, vibrating through the soles of your shoes."
+    ],
+    [
+     "Satellites in low Earth orbit detect an instantaneous doubling of planetary mass and magnetic field strength."
+    ],
+    [
+     "Tides surge along every coastline on the globe as two identical earths occupy the exact same orbit."
+    ],
+    [
+     "Gravity fluctuates wildly for thirty seconds while the twin planetary cores calibrate their mutual pull."
+    ],
+    [
+     "Birds freeze mid-air in utter confusion, unable to navigate a sky that now has two horizons."
+    ],
+    [
+     "You lie flat on your back in the grass, holding your bleeding right hand against your chest."
+    ],
+    [
+     "The sky splits into two identical sunsets, casting double shadows across every city on the planet."
+    ],
+    [
+     "Government defense networks go berserk, tracking millions of newly duplicated buildings, cars, and people."
+    ],
+    [
+     "You realize you cannot walk, run, or exist anywhere outdoors without risking a catastrophic planetary split."
+    ],
+    [
+     "You need a permanent orbital solution before your next accidental hand twitch tears the solar system apart."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DAY 14",
+   "name": "The Superhero Protocol",
+   "short_hook": "MASTERING THE OVEN-MITT SUPERHERO LIFE",
+   "fact": "Controlled exposure turns a biological curse into utility.",
+   "fact_at": 5,
+   "lines": [
+    [
+     "Day fourteen finds you floating in a specialized zero-gravity containment chamber aboard a cargo jet."
+    ],
+    [
+     "You wear a custom armored gauntlet lined with magnetic levitation fields and lead shielding."
+    ],
+    [
+     "NASA scientists monitor your vital signs from Houston while you practice precision tapping drills."
+    ],
+    [
+     "With a flick of your armored right finger, you duplicate medical supplies for disaster relief zones."
+    ],
+    [
+     "Food packets, water filters, and solar panels multiply instantly inside sterile distribution crates."
+    ],
+    [
+     "Refugee camps around the world receive endless supplies within minutes of your transport arriving."
+    ],
+    [
+     "You are no longer a cursed hazard; you are the world's most efficient logistical superpower."
+    ],
+    [
+     "International diplomats debate whether to worship you or lock you inside a titanium bunker forever."
+    ],
+    [
+     "You sip water through a straw with your left hand, smiling at the TV screens broadcasting your deeds."
+    ],
+    [
+     "Then a turbulence jolt rocks the cargo bay, shorting out the magnetic levitation seal on your gauntlet."
+    ],
+    [
+     "Your armored right glove slides off your skin, clattering across the metal floor of the aircraft."
+    ],
+    [
+     "Your bare right palm touches the bulkhead of the cargo plane at thirty thousand feet in the air."
+    ],
+    [
+     "Two identical cargo planes occupy the exact same patch of sky over the Atlantic Ocean."
+    ],
+    [
+     "Engines whine, metal screams, and oxygen masks drop from the ceiling as air pressure drops instantly."
+    ],
+    [
+     "You reach out with your left hand to grab the parachute cord while your right hand floats helplessly."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "DAY 30",
+   "name": "The Final Choice",
+   "short_hook": "DECIDING THE FATE OF THE DUPLICATED REALITY",
+   "beat": "door",
+   "fact": "Exponential doubling reaches cosmic scales within thirty days.",
+   "fact_at": 5,
+   "lines": [
+    [
+     "By Day 30, your right hand has doubled nearly everything on Earth into twin realities."
+    ],
+    [
+     "You float at the center of a two-planet solar system, your bare right hand glowing with energy."
+    ],
+    [
+     "Trillions of duplicated humans look up at a double sky, waiting to see what you touch next."
+    ],
+    [
+     "Every step you take threatens to duplicate the sun, the moon, and the entire galaxy."
+    ],
+    [
+     "The laws of physics are begging for mercy as your exponential multiplier reaches infinity."
+    ],
+    [
+     "You have ten seconds to make the final choice before your next heartbeat triggers another split."
+    ],
+    [
+     "Choose your path now."
+    ],
+    [
+     "Door A: Seal your right hand inside a permanent lead and titanium containment cast forever."
+    ],
+    [
+     "Door B: Remove all barriers and tap the fabric of the universe with your bare right index finger."
+    ],
+    [
+     "You have 10 seconds. 10, 9, 8, 7, 6, 5, 4, 3, 2, 1..."
+    ],
+    [
+     "Both endings are waiting for you in the Shorts on this channel. Choose your door."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Outro",
+   "lines": [
+    [
+     "That is how far reality bends before exponential math breaks the universe completely."
+    ],
+    [
+     "Next up: Gravity Switched Direction Every Hour."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}
