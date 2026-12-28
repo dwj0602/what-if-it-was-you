@@ -1,0 +1,542 @@
+{
+ "episode": 22,
+ "slug": "gravity-switches-direction-every-hour",
+ "topic": "Gravity Switched Direction Every Hour",
+ "title": "What Happens When Gravity Switches Direction Every Single Hour",
+ "short_kicker": "GRAVITY IS NO LONGER DOWN",
+ "next_topic": "You Unlocked Animal Translation Level 1 to Level 10",
+ "shorts": [
+  "c1",
+  "c3",
+  "c5",
+  "c6"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "FLIPPED",
+  "left_label": "HOUR 1",
+  "right_label": "HOUR 24"
+ },
+ "doors": {
+  "A": {
+   "label": "Climb to the rooftop",
+   "title": "Escaping Earth When Gravity Spins Out Of Control",
+   "lines": [
+    [
+     "You picked Door A: Climbing to the open roof while gravity points straight into empty clouds."
+    ],
+    [
+     "You time your steps precisely as the vector shifts ninety degrees into the stratosphere."
+    ],
+    [
+     "For a glorious thirty seconds, you are walking up the side of the open sky itself."
+    ],
+    [
+     "Then the hour resets, gravity snaps toward the ocean horizon, and you fall sideways forever."
+    ],
+    [
+     "Your ascent turns into a horizontal sprint across the atmosphere until the wind catches you."
+    ],
+    [
+     "You survive by anchoring your fingers into a passing weather balloon cable just in time."
+    ],
+    [
+     "And looking down, you realize the entire planet is rolling like a marble in a bowl."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Stay in the padded core",
+   "title": "Living Inside A Giant Rotating Gyroscope City",
+   "lines": [
+    [
+     "You picked Door B: Staying locked inside the subterranean gyro-chamber as the world spins."
+    ],
+    [
+     "Hydraulic dampening pads absorb the shock as thirty thousand tons of concrete pivot hourly."
+    ],
+    [
+     "You watch through reinforced periscopes as cars slide smoothly along the rotating corridors."
+    ],
+    [
+     "It feels safe, predictable, and remarkably cozy compared to the chaotic streets outside."
+    ],
+    [
+     "Until the hydraulic pressure gauge ticks past red line and the central dampener snaps."
+    ],
+    [
+     "The entire room flips sixty times a second into a non-stop centrifuge of pure confusion."
+    ],
+    [
+     "You spin faster than a washing machine until the floor vanishes beneath your feet."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "Your bowl of soup is taped to the ceiling while cars roll sideways down skyscraper glass."
+    ],
+    [
+     "Rewind to Hour 1 when gravity first tilted sideways."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "HOUR 1",
+   "name": "The Ninety-Degree Tilt",
+   "short_hook": "GRAVITY TILTED NINETY DEGREES LEFT",
+   "fact": "Earth's mass distribution changes during rapid tidal shifts.",
+   "fact_at": 5,
+   "lines": [
+    [
+     "Hour one of the planetary shift begins when gravity tilts ninety degrees to the left."
+    ],
+    [
+     "Your coffee cup instantly slides off the table and shatters against the living room wall."
+    ],
+    [
+     "You scramble to grab the doorframe as your entire apartment becomes a vertical vertical cliff."
+    ],
+    [
+     "Office chairs roll wildly across windows while coworkers cling desperately to cubicle divider tops."
+    ],
+    [
+     "Street lamps snap off their concrete bases and crash horizontally into second-story balconies."
+    ],
+    [
+     "Physics textbooks everywhere become completely useless weight distribution puzzles."
+    ],
+    [
+     "Pedestrians spill out of buildings onto the newly vertical asphalt like startled ants."
+    ],
+    [
+     "You try to stand upright, but your balance muscles are entirely tuned for downward pull."
+    ],
+    [
+     "Shoes grip wallpaper like climbing gear as everyone scrambles for higher horizontal ground."
+    ],
+    [
+     "Traffic lights swing violently against brick facades in a chorus of screeching metal."
+    ],
+    [
+     "Municipal emergency alerts flash on every phone screen with zero helpful instructions."
+    ],
+    [
+     "You wedge your sneakers into a windowsill to avoid sliding into the deep street canyon."
+    ],
+    [
+     "People figure out side-walking fast, using door handles as temporary handrails."
+    ],
+    [
+     "But the wall clock is ticking down to the next sixty-minute rotation mark."
+    ],
+    [
+     "And nobody knows which direction the invisible floor is about to yank them next."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "HOUR 2",
+   "name": "Parkour Walls",
+   "short_hook": "WALKING ON OFFICE WALLS",
+   "fact": "Parkour athletes use friction and momentum to defy perceived angles.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Hour two turns every city inhabitant into an accidental parkour ninja on vertical surfaces."
+    ],
+    [
+     "You leap across a narrow hallway, treating the drywall like a traditional hardwood floor."
+    ],
+    [
+     "Sneaker companies experience a trillion-dollar stock surge overnight due to extreme wall wear."
+    ],
+    [
+     "Elevators are entirely obsolete since cables now pull cabs horizontally through shafts."
+    ],
+    [
+     "People pack their backpacks with heavy books just to stay anchored against drift."
+    ],
+    [
+     "Your landlord sends an urgent text demanding tenant repairs for damaged hallway baseboards."
+    ],
+    [
+     "Couches slide across ceilings, turning family movie nights into ceiling-mounted acrobatics."
+    ],
+    [
+     "Cats are completely unfazed because they already treated walls like floors anyway."
+    ],
+    [
+     "Dogs howl in utter confusion as their favorite rugs slide up into the corners."
+    ],
+    [
+     "Roads are empty lanes of abandoned vehicles parked haphazardly against glass towers."
+    ],
+    [
+     "Delivery drivers strap suction cups to their boots to climb high-rise apartment blocks."
+    ],
+    [
+     "You carry a magnetic clamp everywhere to lock yourself securely to filing cabinets."
+    ],
+    [
+     "City planners start installing rope ladders on every single street corner."
+    ],
+    [
+     "The hourly countdown timer on the town square digital billboard reaches fifty minutes."
+    ],
+    [
+     "A sudden shudder ripples through the bedrock before the entire world flips upside down."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "HOUR 3",
+   "name": "Upside-Down Trees",
+   "short_hook": "TREES BECOME OVERHEAD MONKEY BARS",
+   "fact": "Root systems can withstand sudden tension loads up to three times normal weight.",
+   "fact_at": 5,
+   "lines": [
+    [
+     "Hour three plunges the world into complete inversion as gravity points straight up into clouds."
+    ],
+    [
+     "You drop from the office wall and land safely on your head against cushioned upholstery."
+    ],
+    [
+     "Park trees act like giant wooden monkey bars holding dozens of dangled commuters."
+    ],
+    [
+     "Potted plants empty their entire contents into the upper atmosphere in a muddy explosion."
+    ],
+    [
+     "Manhole covers launch into the stratosphere like metal Frisbees fired from cannons."
+    ],
+    [
+     "Birds are forced to flap downward just to hover above the newly inverted treetops."
+    ],
+    [
+     "Rain puddles detach from the concrete and hover overhead like floating gelatin blobs."
+    ],
+    [
+     "You grip a thick oak branch with both hands to avoid drifting into open air."
+    ],
+    [
+     "Loose trash bags float lazily past tenth-story windows like giant black jellyfish."
+    ],
+    [
+     "Engineers rush to install industrial ceiling nets across every major boulevard."
+    ],
+    [
+     "Firefighters use long poles to rescue stranded citizens dangling from roof overhangs."
+    ],
+    [
+     "Your phone slips from your pocket and falls upward toward the ozone layer."
+    ],
+    [
+     "People tie heavy ankle weights just to walk normally across flat ceilings."
+    ],
+    [
+     "The clock chimes the end of hour three, shifting the vector diagonally."
+    ],
+    [
+     "A low subsonic hum shakes the atmosphere as the planetary axis prepares to tilt again."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "HOUR 6",
+   "name": "The Padded Tube Cities",
+   "short_hook": "CITIES REDESIGNED INTO PADDED TUBES",
+   "fact": "Cylindrical architecture distributes lateral g-force loads evenly across structures.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Hour six forces urban designers to rebuild every city street into three-dimensional padded tubes."
+    ],
+    [
+     "You roll smoothly along the inside of a massive foam-lined downtown cylinder."
+    ],
+    [
+     "No matter which way gravity pulls, you simply land on a soft upholstered wall."
+    ],
+    [
+     "Hammers and nails are replaced by industrial Velcro straps holding down furniture."
+    ],
+    [
+     "Subway cars are now round gyro-spheres that tumble safely through reinforced tunnels."
+    ],
+    [
+     "Pedestrians wear padded sumo suits to survive unpredictable hourly directional snaps."
+    ],
+    [
+     "Coffee shops serve drinks in flexible squeeze pouches with screw-on caps."
+    ],
+    [
+     "Architecture firms rake in billions designing houses shaped like giant rubber dice."
+    ],
+    [
+     "You bounce down the hallway to grab the morning paper from the ceiling rack."
+    ],
+    [
+     "Traffic jams consist of rolling spheres crashing gently into padded intersection cushions."
+    ],
+    [
+     "Emergency responders slide through pneumatic transit tubes powered by pressure shifts."
+    ],
+    [
+     "Schools teach advanced physics-based acrobatics as a core graduation requirement."
+    ],
+    [
+     "People check their hourly gravity wristbands more often than their actual watches."
+    ],
+    [
+     "The stabilization algorithms are holding strong through half a day of chaos."
+    ],
+    [
+     "Then the oceanic tidal sensors start screaming red across every global monitor."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "HOUR 12",
+   "name": "Ocean Mega-Waves",
+   "short_hook": "OCEANS SLOSH INTO SKY-HIGH WAVES",
+   "fact": "Water displacement scales exponentially when directional G-forces shift rapidly.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Hour twelve turns the world's oceans into colossal mountain ranges of sloshing water."
+    ],
+    [
+     "You watch from a hill as the Atlantic Ocean pulls sideways toward Europe in seconds."
+    ],
+    [
+     "Mega-tsunamis roll across continents like liquid walls hundreds of feet high."
+    ],
+    [
+     "Cargo ships slide across dry desert basins as the oceanic basin completely drains."
+    ],
+    [
+     "Coastal cities transform into white-water rapids as sea levels shift hourly."
+    ],
+    [
+     "You anchor yourself to a reinforced concrete transmission tower with steel cables."
+    ],
+    [
+     "Marine life swims through downtown street signs as fish ride the high-altitude surges."
+    ],
+    [
+     "Desalination plants pump frantically to catch water before it slides back eastward."
+    ],
+    [
+     "Hydroelectric dams generate enough power to light entire continents in single surges."
+    ],
+    [
+     "You hold your breath as a wall of Pacific seawater crests over the skyline."
+    ],
+    [
+     "The water hits the padded tubes and drains instantly into underground retention vaults."
+    ],
+    [
+     "Engineers pump the excess water back upward using newly inverted turbines."
+    ],
+    [
+     "Sirens wail a rhythmic warning as the twelve-hour mark approaches its finale."
+    ],
+    [
+     "The entire planet vibrates like a struck tuning fork as the shift accelerates."
+    ],
+    [
+     "Gravity stops pointing toward Earth entirely and begins rotating in a full circle."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "HOUR 18",
+   "name": "The Spinning Vortex",
+   "short_hook": "GRAVITY SPINS IN A 360 CIRCLE",
+   "fact": "Centripetal acceleration mimics gravitational pull when objects rotate at constant speeds.",
+   "fact_at": 5,
+   "lines": [
+    [
+     "Hour eighteen traps humanity inside a relentless gravitational centrifuge spinning in circles."
+    ],
+    [
+     "You rotate around your apartment living room like clothes inside a heavy-duty dryer."
+    ],
+    [
+     "centrifugal force pins everyone firmly against the outer walls of every building."
+    ],
+    [
+     "Walking is impossible, so people crawl along magnetic tracks installed on baseboards."
+    ],
+    [
+     "Helicopters stay parked because the rotor lift vectors cancel out entirely in the spin."
+    ],
+    [
+     "You reach out to grab a floating sandwich that is orbiting the ceiling fan."
+    ],
+    [
+     "Global communication satellites wobble erratically as their orbital math gets distorted."
+    ],
+    [
+     "People synchronize their daily routines to the exact timing of the centrifugal lull."
+    ],
+    [
+     "Furniture manufacturers weld all household items directly to the structural studs."
+    ],
+    [
+     "You peer out the window to see cars orbiting entire city blocks in slow motion."
+    ],
+    [
+     "Window washers use magnetic cranes to stay pinned against skyscraper glass walls."
+    ],
+    [
+     "The air pressure drops as the atmospheric gases pool heavily along the equator."
+    ],
+    [
+     "You strap into a padded cockpit chair just to eat dinner without floating away."
+    ],
+    [
+     "The spinning slows down into a jagged, unpredictable series of sudden jerks."
+    ],
+    [
+     "Day one concludes with the final transition into permanent architectural mastery."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "HOUR 24",
+   "name": "Magnetic Boots",
+   "short_hook": "MASTERING FOUR-WALL ARCHITECTURE",
+   "fact": "Neodymium magnets can support up to one thousand times their own weight.",
+   "fact_at": 5,
+   "lines": [
+    [
+     "Hour twenty-four marks human mastery over four-wall architecture and magnetic boots."
+    ],
+    [
+     "You click your heels together, engaging the magnetic soles that lock to any surface."
+    ],
+    [
+     "Walking across ceilings, walls, and floors feels as natural as taking a Sunday stroll."
+    ],
+    [
+     "Cities feature four-sided transit systems where subways run on ceiling tracks."
+    ],
+    [
+     "Kitchens have cabinets mounted on all four walls with spring-loaded latches."
+    ],
+    [
+     "You sip coffee from a magnetic mug that snaps securely to your metal belt."
+    ],
+    [
+     "Global society has completely adapted to an hourly shifting gravitational cycle."
+    ],
+    [
+     "Schools teach zero-g parkour and multi-directional navigation as essential skills."
+    ],
+    [
+     "Skyscrapers are built like hollow geometric crystals with rooms on every face."
+    ],
+    [
+     "You wave to your neighbor who is walking casually upside down across your window."
+    ],
+    [
+     "The hourly gravity shift is no longer a crisis, but a minor schedule check."
+    ],
+    [
+     "Traffic controllers manage fluid vehicular movement across spherical intersections."
+    ],
+    [
+     "You step out onto your balcony, which is currently pointing straight at the clouds."
+    ],
+    [
+     "The planet spins on its erratic axis, humming with resilient human ingenuity."
+    ],
+    [
+     "And then the core of the Earth stops shifting and gives you one final choice."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "HOUR 24+",
+   "name": "The Final Choice",
+   "beat": "door",
+   "short_hook": "CHOOSE YOUR FINAL GRAVITY PATH",
+   "fact": "Earth's core rotation dictates the planetary magnetic and gravitational field.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Hour twenty-four brings the ultimate stability choice to every survivor on Earth."
+    ],
+    [
+     "The master control console in the city center hums with a final pulsing red light."
+    ],
+    [
+     "You stand before the terminal as the countdown clock reaches ten seconds."
+    ],
+    [
+     "Door A: Climb to the rooftop and risk the open sky as gravity reverses."
+    ],
+    [
+     "Door B: Stay locked inside the subterranean gyro-chamber as the world spins."
+    ],
+    [
+     "You have ten seconds to make your selection before the core locks permanently."
+    ],
+    [
+     "Ten. Nine. Eight. Seven. Six. Five. Four. Three. Two. One."
+    ],
+    [
+     "Both endings are waiting for you in the shorts on this channel."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Next scenario",
+   "lines": [
+    [
+     "That is how far reality bends before it breaks."
+    ],
+    [
+     "Next up: You Unlocked Animal Translation Level 1 to Level 10."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}

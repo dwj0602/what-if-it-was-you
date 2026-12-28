@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Qué pasa cuando la gravedad cambia de dirección cada hora",
+  "intro": "Tu sopa está pegada al techo mientras los autos ruedan de lado por los rascacielos. Regresemos a la Hora 1.",
+  "chapters": [
+   "Qué pasa cuando la gravedad cambia de dirección cada hora",
+   "La inclinación de noventa grados",
+   "Paredes de parkour",
+   "Árboles boca abajo",
+   "Ciudades en tubos acolchados",
+   "Mega olas oceánicas",
+   "El vórtice giratorio",
+   "Botas magnéticas",
+   "La elección final",
+   "Siguiente escenario"
+  ]
+ },
+ "pt": {
+  "title": "O que acontece quando a gravidade muda de direção a cada hora",
+  "intro": "Sua sopa está colada no teto enquanto carros rolam de lado pelos arranha-céus. Voltando para a Hora 1.",
+  "chapters": [
+   "O que acontece quando a gravidade muda de direção a cada hora",
+   "A inclinação de noventa graus",
+   "Paredes de parkour",
+   "Árvores de cabeça para baixo",
+   "Cidades em tubos acolchoados",
+   "Mega ondas oceánicas",
+   "O vórtice giratório",
+   "Botas magnéticas",
+   "A escolha final",
+   "Próximo cenário"
+  ]
+ },
+ "hi": {
+  "title": "जब गुरुत्वाकर्षण हर घंटे अपनी दिशा बदल दे तो क्या होगा",
+  "intro": "आपकी सूप की कटोरी छत पर चिपकी है और गाड़ियाँ गगनचुंबी इमारतों पर側ลुढ़क रही हैं। घंटे 1 पर वापस जाएं।",
+  "chapters": [
+   "जब गुरुत्वाकर्षण हर घंटे अपनी दिशा बदल दे तो क्या होगा",
+   "नब्बे डिग्री झुकाव",
+   "पार्कौर दीवारें",
+   "उलटे पेड़",
+   "गद्देदार ट्यूब शहर",
+   "महासागरीय मेगा-लहरें",
+   "घूर्णन भंवर",
+   "चुंबकीय बूट",
+   "अंतिम विकल्प",
+   "अगला दृश्य"
+  ]
+ },
+ "fr": {
+  "title": "Ce qui se passe quand la gravité change de direction chaque heure",
+  "intro": "Votre bol de soupe est collé au plafond tandis que les voitures roulent de côté. Retour à l'Heure 1.",
+  "chapters": [
+   "Ce qui se passe quand la gravité change de direction chaque heure",
+   "L'inclinaison à quatre-vingt-dix degrés",
+   "Murs de parkour",
+   "Arbres à l'envers",
+   "Villes en tubes capitonnés",
+   "Méga vagues océaniques",
+   "Le vortex tournant",
+   "Bottes magnétiques",
+   "Le choix final",
+   "Scénario suivant"
+  ]
+ },
+ "de": {
+  "title": "Was passiert, wenn die Schwerkraft jede Stunde die Richtung wechselt",
+  "intro": "Deine Suppenschüssel klebt an der Decke, während Autos seitlich an Wolkenkratzern rollen. Zurück zu Stunde 1.",
+  "chapters": [
+   "Was passiert, wenn die Schwerkraft jede Stunde die Richtung wechselt",
+   "Die Neunzig-Grad-Neigung",
+   "Parkour-Wände",
+   "Kopfstehende Bäume",
+   "Gepolsterte Röhrenstädte",
+   "Ozean-Megawellen",
+   "Der Wirbelsturm",
+   "Magnetstiefel",
+   "Die letzte Wahl",
+   "Nächstes Szenario"
+  ]
+ }
+}

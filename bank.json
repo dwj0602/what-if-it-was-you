@@ -118,5 +118,15 @@
   "asset_id": 959388263,
   "size_mb": 134.5,
   "created_at": "2026-12-28T15:54:13Z"
+ },
+ {
+  "episode": 22,
+  "slug": "gravity-switches-direction-every-hour",
+  "title": "What Happens When Gravity Switches Direction Every Single Hour",
+  "ep_dir": "episodes/ep22-gravity-switches-direction-every-hour",
+  "asset": "ep22-gravity-switches-direction-every-hour.tar.gz",
+  "asset_id": 959543022,
+  "size_mb": 135.6,
+  "created_at": "2026-12-28T16:22:57Z"
  }
 ]
