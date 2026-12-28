@@ -1,0 +1,587 @@
+{
+ "episode": 20,
+ "slug": "see-10-seconds-into-future",
+ "topic": "Your Future Vision Doubled Every Day (1s -> 10 Years)",
+ "title": "What If Your Future Vision Doubled Every Single Day",
+ "short_kicker": "SEE 10 SECONDS INTO THE FUTURE",
+ "next_topic": "Everything You Touched With Your Right Hand Doubled",
+ "shorts": [
+  "c1",
+  "c2",
+  "c3",
+  "c5"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "FUTURE",
+  "left_label": "DAY 1",
+  "right_label": "DAY 30"
+ },
+ "doors": {
+  "A": {
+   "label": "Freeze Time Permanently",
+   "title": "What Happens When You Lock Yourself Out of Time Forever",
+   "lines": [
+    [
+     "You picked Door A: Freeze Time Permanently."
+    ],
+    [
+     "You lock your vision ten years forward and step outside of causality entirely."
+    ],
+    [
+     "The universe freezes like a paused video while you walk among frozen statues of humanity."
+    ],
+    [
+     "You can read every book written in the next decade before a single leaf falls."
+    ],
+    [
+     "But without time moving forward, you cannot eat, speak, or touch another living soul."
+    ],
+    [
+     "You are the loneliest god in a world frozen at exactly three seconds past noon."
+    ],
+    [
+     "And then you notice a shadow moving on the wall behind you."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Let Time Consume You",
+   "title": "What Happens When You See Ten Years Ahead All at Once",
+   "lines": [
+    [
+     "You picked Door B: Let Time Consume You."
+    ],
+    [
+     "You open your mind to the full ten-year stream without filtering a single second."
+    ],
+    [
+     "Ten billion futures flood your visual cortex simultaneously like a billion dying stars."
+    ],
+    [
+     "You see every coffee spilled, every car crash, and every sunset across a decade."
+    ],
+    [
+     "Your human brain short-circuits under the sheer data density of tomorrow."
+    ],
+    [
+     "You forget your own name because you are already remembering next Tuesday's breakfast."
+    ],
+    [
+     "Time didn't stop for you. You just drowned in it."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By Day 30, you dodge fifty high-speed dodgeballs blindfolded without moving a single step."
+    ],
+    [
+     "Rewind to Day 1."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "DAY 1",
+   "name": "One Second Ahead",
+   "short_hook": "SEEING ONE SECOND INTO TOMORROW",
+   "fact": "Human reaction time averages about 250 milliseconds.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Day one of seeing into the future gives you exactly one second of preview time."
+    ],
+    [
+     "You wake up and stub your toe on the bedpost."
+    ],
+    [
+     "Except you see it one second before it happens and effortlessly step to the left."
+    ],
+    [
+     "Your morning coffee mug slips from your clumsy grip on the kitchen counter."
+    ],
+    [
+     "You catch it mid-air before gravity even realizes it started falling."
+    ],
+    [
+     "A one-second advantage turns you into a domestic superhero of petty inconveniences."
+    ],
+    [
+     "You never drop your toast butter-side down ever again."
+    ],
+    [
+     "Car keys tossed across the room are caught without looking away from your phone."
+    ],
+    [
+     "People ask if you have elite reflexes or secret martial arts training."
+    ],
+    [
+     "You just smile and nod while dodging a rogue paper airplane."
+    ],
+    [
+     "One second feels like a superpower until you try something fast."
+    ],
+    [
+     "Like a game of professional ping pong against a state champion."
+    ],
+    [
+     "One second of foresight is barely enough to swing your paddle in time."
+    ],
+    [
+     "You need more time, but the multiplier is about to double everything."
+    ],
+    [
+     "Because tomorrow, your vision jumps to two full seconds."
+    ],
+    [
+     "And the ping pong ball is about to become your absolute obsession."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 3",
+   "name": "Four Seconds Ahead",
+   "short_hook": "BEATING CHAMPIONS WITH FOUR SECONDS",
+   "fact": "Light travels about 1.2 million kilometers in four seconds.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Day three hits and your future vision doubles to four seconds ahead."
+    ],
+    [
+     "You walk into the local community center ping pong tournament with zero experience."
+    ],
+    [
+     "Your opponent serves a blazing fast smash toward the corner of the table."
+    ],
+    [
+     "You are already moving your paddle there before he even tosses the ball."
+    ],
+    [
+     "The crowd gasps as you return every impossible shot with bored precision."
+    ],
+    [
+     "You win the championship trophy while eating a sandwich with your other hand."
+    ],
+    [
+     "Four seconds lets you predict every traffic light change on your morning commute."
+    ],
+    [
+     "You coast through the city at exactly thirty miles per hour without touching a brake."
+    ],
+    [
+     "Pedestrians drop their phones and you catch them before they hit the concrete."
+    ],
+    [
+     "You feel like an untouchable god among mortals trapped in the present."
+    ],
+    [
+     "Until you decide to test your luck at the neighborhood trivia night."
+    ],
+    [
+     "The host asks a complex science question about quantum mechanics."
+    ],
+    [
+     "You shout the answer four seconds before he finishes reading the prompt."
+    ],
+    [
+     "Everyone stares at you like you cheated using an illegal wiretap."
+    ],
+    [
+     "Four seconds is fun, but thirty seconds is where things get truly weird."
+    ],
+    [
+     "And tomorrow, your vision jumps straight to half a minute."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 6",
+   "name": "Thirty Seconds Ahead",
+   "short_hook": "WINNING EVERY TRIVIA SHOW IN EXISTENCE",
+   "fact": "Thirty seconds is the average time it takes to brew espresso.",
+   "fact_at": 5,
+   "lines": [
+    [
+     "Day six doubles your horizon to thirty full seconds into the future."
+    ],
+    [
+     "You enter a televised game show with a massive cash prize on the line."
+    ],
+    [
+     "The host asks you to pick one of three mystery doors for the grand prize."
+    ],
+    [
+     "You stand there silently for thirty seconds while the studio audience holds its breath."
+    ],
+    [
+     "You are literally watching yourself open Door B and win a brand new sports car."
+    ],
+    [
+     "Then you casually walk over and pick Door B with absolute confidence."
+    ],
+    [
+     "The producers whisper backstage suspecting you hacked the game show mainframe."
+    ],
+    [
+     "You walk out of the television studio thirty thousand dollars richer."
+    ],
+    [
+     "Thirty seconds lets you predict stock market dips right before they happen."
+    ],
+    [
+     "You buy short-term options on your phone while waiting for your coffee."
+    ],
+    [
+     "Within ten minutes, your bank account balance looks like a phone number."
+    ],
+    [
+     "Financial regulators immediately freeze your accounts for insider trading."
+    ],
+    [
+     "You try to explain you just looked thirty seconds into next Tuesday."
+    ],
+    [
+     "The investigators are not amused by your supernatural defense strategy."
+    ],
+    [
+     "You need to escape before they lock you in a federal interrogation room."
+    ],
+    [
+     "Good thing tomorrow's multiplier gives you ten whole minutes of runway."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 10",
+   "name": "Ten Minutes Ahead",
+   "short_hook": "PREVENTING TRAFFIC JAMS TEN MINUTES EARLY",
+   "fact": "Ten minutes is enough time to walk half a mile at normal speed.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Day ten pushes your foresight to ten whole minutes into the future."
+    ],
+    [
+     "You are driving down the interstate when you see a ten-car pileup ahead."
+    ],
+    [
+     "Except the pileup won't happen for another nine minutes and forty seconds."
+    ],
+    [
+     "You pull your car sideways across all three lanes with emergency flashers on."
+    ],
+    [
+     "Enraged drivers honk their horns and scream obscenely out their windows."
+    ],
+    [
+     "Then, right on schedule, a massive truck loses its brakes and slams into empty space."
+    ],
+    [
+     "You just saved dozens of lives by acting like an absolute lunatic."
+    ],
+    [
+     "The grateful motorists cheer while the highway patrol scratches their heads."
+    ],
+    [
+     "Ten minutes of foresight turns life into a puzzle you solve before it starts."
+    ],
+    [
+     "You walk into coffee shops and order drinks right as the barista reaches for cups."
+    ],
+    [
+     "People start calling you the oracle of downtown Main Street."
+    ],
+    [
+     "Documentary crews follow your every move with high-definition cameras."
+    ],
+    [
+     "You try to warn them that bigger changes carry heavier consequences."
+    ],
+    [
+     "Because when you change the future, reality has to rewrite itself instantly."
+    ],
+    [
+     "And tomorrow your vision jumps from minutes to multiple hours."
+    ],
+    [
+     "Prepare for the butterfly effect to hit like a freight train."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DAY 15",
+   "name": "Five Hours Ahead",
+   "short_hook": "SEEING FIVE HOURS INTO YOUR DAY",
+   "fact": "Five hours is the average duration of a transatlantic commercial flight.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Day fifteen expands your vision to five hours into the future."
+    ],
+    [
+     "You wake up at seven in the morning and immediately experience noon."
+    ],
+    [
+     "You see yourself burning dinner while trying to impress a first date."
+    ],
+    [
+     "You immediately adjust your plans and order gourmet takeout instead."
+    ],
+    [
+     "Your date thinks you are a culinary genius who loves artisanal Italian."
+    ],
+    [
+     "Five hours lets you dodge sudden thunderstorms before clouds even form."
+    ],
+    [
+     "You pack an umbrella at breakfast while the sun is blindingly bright."
+    ],
+    [
+     "Coworkers mock your weather gear until a torrential downpour floods the office."
+    ],
+    [
+     "You sit dry and smug while everyone else ruins their designer suits."
+    ],
+    [
+     "But seeing five hours ahead creates terrifying paradoxes in your brain."
+    ],
+    [
+     "You see yourself answering a phone call that hasn't happened yet."
+    ],
+    [
+     "You try to change the conversation to alter the timeline's outcome."
+    ],
+    [
+     "The moment you change your words, the five-hour future shatters and rewrites."
+    ],
+    [
+     "Your head throbs with splitting migraine pain from overlapping timelines."
+    ],
+    [
+     "You are living two versions of every afternoon simultaneously."
+    ],
+    [
+     "And tomorrow, the multiplier doubles your vision to a full week."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 20",
+   "name": "One Week Ahead",
+   "short_hook": "LIVING SEVEN DAYS IN ADVANCE",
+   "fact": "A week contains exactly 10,080 minutes of linear time.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Day twenty pushes your future vision to a full week ahead."
+    ],
+    [
+     "You are eating breakfast on Monday while mentally experiencing next Monday."
+    ],
+    [
+     "You know who wins the lottery, which stocks crash, and who gets fired."
+    ],
+    [
+     "You try to prevent a minor workplace argument scheduled for Thursday."
+    ],
+    [
+     "You warn your coworker about a bad investment he is going to make."
+    ],
+    [
+     "He ignores your advice because he thinks you are losing your mind."
+    ],
+    [
+     "By trying to fix the future, you accidentally create a brand new plot twist."
+    ],
+    [
+     "Your warning makes him suspicious, so he invests double the money out of spite."
+    ],
+    [
+     "The timeline violently snaps into an entirely unpredictable alternate track."
+    ],
+    [
+     "Now you cannot see next week anymore because your interference broke the script."
+    ],
+    [
+     "Every action you take causes an instant butterfly effect earthquake."
+    ],
+    [
+     "You are flying blind through a storm of your own unintended consequences."
+    ],
+    [
+     "People ask you what happens next in the world."
+    ],
+    [
+     "You honestly tell them you have no idea because tomorrow doubles it again."
+    ],
+    [
+     "A full month of foresight is coming, and reality is about to snap."
+    ],
+    [
+     "Hold onto your sanity because time is officially breaking down."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DAY 25",
+   "name": "One Month Ahead",
+   "short_hook": "SEEING THIRTY DAYS INTO TOMORROW",
+   "fact": "The Earth travels about 75 million kilometers in orbit every month.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Day twenty-five grants you thirty full days of future vision."
+    ],
+    [
+     "You look at your hands and see them peeling sunburns from a beach trip next month."
+    ],
+    [
+     "You are mentally living in next month while your physical body eats cereal today."
+    ],
+    [
+     "Conversations become nearly impossible because you already know the punchlines."
+    ],
+    [
+     "You answer questions before people even finish forming the sentences."
+    ],
+    [
+     "Friends stop hanging out with you because you are basically a living spoiler."
+    ],
+    [
+     "You try to plan out a major business venture for the end of the month."
+    ],
+    [
+     "Every time you make a choice today, the thirty-day future mutates wildly."
+    ],
+    [
+     "It is like trying to sketch a portrait of a subject who won't stop sprinting."
+    ],
+    [
+     "You experience thirty different versions of next month crashing into each other."
+    ],
+    [
+     "Your mind feels like a browser with one million tabs open at the same time."
+    ],
+    [
+     "You can't tell if you are remembering a memory or predicting a possibility."
+    ],
+    [
+     "The present moment dissolves entirely into a blur of overlapping timelines."
+    ],
+    [
+     "You stumble outside and look up at the sky in sheer exhaustion."
+    ],
+    [
+     "Because tomorrow is Day thirty, and the final escalation arrives."
+    ],
+    [
+     "Ten years into the future is about to flood your conscious mind."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "DAY 30",
+   "name": "Ten Years Ahead",
+   "short_hook": "SEEING TEN YEARS INTO THE FUTURE",
+   "fact": "Ten years is approximately 315 million seconds of human existence.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Day thirty doubles your vision all the way to ten years into the future."
+    ],
+    [
+     "Your brain is flooded with a decade of memories you haven't lived yet."
+    ],
+    [
+     "You see yourself living in a house you haven't bought yet with a family you just met."
+    ],
+    [
+     "You know every career setback, every triumph, and your exact expiration date."
+    ],
+    [
+     "Free will feels like a cruel joke when the final chapter is already written."
+    ],
+    [
+     "You stand in the street dodging dodgeballs thrown by kids who will grow up in five years."
+    ],
+    [
+     "Every dodge is calculated across a decade of accumulated temporal math."
+    ],
+    [
+     "The crowd watches in stunned silence as you effortlessly evade every single projectile."
+    ],
+    [
+     "You hold the entire timeline of the universe in the palm of your hand."
+    ],
+    [
+     "But the burden of knowing everything makes the present moment feel entirely hollow."
+    ],
+    [
+     "There are no surprises left in the world for you to discover."
+    ],
+    [
+     "You can choose to lock your vision permanently or let the timeline consume you."
+    ],
+    [
+     "You have ten seconds to make your final choice."
+    ],
+    [
+     "Choose your path before time runs out."
+    ],
+    [
+     "Both endings are waiting for you right now."
+    ],
+    [
+     "Check the playlist on this channel to see where Door A and Door B lead."
+    ]
+   ],
+   "beat": "door"
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Next scenario",
+   "lines": [
+    [
+     "That is how far reality bends before causality breaks."
+    ],
+    [
+     "Next up: Everything You Touched With Your Right Hand Doubled."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}
