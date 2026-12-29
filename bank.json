@@ -118,5 +118,15 @@
   "asset_id": 959543022,
   "size_mb": 135.6,
   "created_at": "2026-12-28T16:22:57Z"
+ },
+ {
+  "episode": 23,
+  "slug": "hear-every-animal-talk",
+  "title": "You Mastered Animal Translation Levels 1 to 10 Until Earth Called",
+  "ep_dir": "episodes/ep23-hear-every-animal-talk",
+  "asset": "ep23-hear-every-animal-talk.tar.gz",
+  "asset_id": 965576124,
+  "size_mb": 135.5,
+  "created_at": "2026-12-29T14:31:21Z"
  }
 ]

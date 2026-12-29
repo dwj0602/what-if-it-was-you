@@ -1,0 +1,528 @@
+{
+ "episode": 23,
+ "slug": "hear-every-animal-talk",
+ "topic": "You Unlocked Animal Translation Level 1 to Level 10",
+ "title": "You Mastered Animal Translation Levels 1 to 10 Until Earth Called",
+ "short_kicker": "HEAR EVERY ANIMAL TALK",
+ "next_topic": "You Were Stuck in the Same Day For 1,000 Loops",
+ "shorts": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "thumb": {
+  "left": [
+   "c4",
+   6.4
+  ],
+  "right": [
+   "c2",
+   47.7
+  ],
+  "word": "EARTH CALLED",
+  "left_label": "LVL 1",
+  "right_label": "ATTACK"
+ },
+ "doors": {
+  "A": {
+   "label": "Negotiate Treaty",
+   "title": "You Signed a Peace Treaty With Every Squirrel on Earth",
+   "lines": [
+    [
+     "You picked Door A: You signed a formal peace treaty with four hundred million squirrels."
+    ],
+    [
+     "You stand on the steps of city hall holding tiny walnut ambassador badges for the delegates."
+    ],
+    [
+     "The lead gray squirrel adjusts its tiny diplomatic sash and squeaks a demand for more acorns."
+    ],
+    [
+     "Humanity officially cedes every public park oak tree to the newly formed rodent federation."
+    ],
+    [
+     "Traffic grinds to a halt as six million squirrels march down Main Street in perfect formation."
+    ],
+    [
+     "You realize you are no longer just an animal translator; you are the supreme planetary liaison."
+    ],
+    [
+     "But across the ocean, the blue whales just broadcast a very different kind of message."
+    ],
+    [
+     "And they are not asking for acorns."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Mute The Signal",
+   "title": "You Turned Off the Animal Translation App and Regretted It",
+   "lines": [
+    [
+     "You picked Door B: You smash the translation earpiece into tiny plastic dust on your kitchen floor."
+    ],
+    [
+     "Silence instantly rushes back into your apartment, heavy and completely deafening."
+    ],
+    [
+     "Your golden retriever sits by your feet, staring up with deep, worried silence."
+    ],
+    [
+     "You lean down to ask what is wrong, but only hear a muffled canine whimper."
+    ],
+    [
+     "Outside your window, four hundred neighborhood squirrels stop their chatter and stare directly at you."
+    ],
+    [
+     "They know you heard every single secret they plotted against your vegetable garden."
+    ],
+    [
+     "Now you are flying blind in a world where every creature speaks a language you locked away."
+    ],
+    [
+     "And the pigeons on your windowsill are whispering about payback."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By Day 30, you negotiate a global peace treaty between four hundred million neighborhood squirrels."
+    ],
+    [
+     "Rewind to Day 1."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "DAY 1",
+   "name": "Level 1 Dog Thoughts",
+   "short_hook": "YOUR DOG THINKS ABOUT SNACKS",
+   "fact": "Dogs understand up to 165 human words and vocabulary nuances.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Level one animal translation starts with your loyal golden retriever barking at the front door."
+    ],
+    [
+     "You slip the experimental neural earpiece into your left ear and instantly calibrate the frequency."
+    ],
+    [
+     "Your dog turns around, looks you dead in the eye, and lets out a profound statement."
+    ],
+    [
+     "Snacks. Cheese. More cheese. Did you drop cheese? Look at the floor for cheese."
+    ],
+    [
+     "You wait for a deep philosophical revelation about the meaning of canine existence and loyalty."
+    ],
+    [
+     "Instead, your dog delivers a frantic two-minute soliloquy about a rogue squirrel near the fence."
+    ],
+    [
+     "Ninety percent of his inner monologue is pure snack obsession and ten percent pure squirrel hatred."
+    ],
+    [
+     "You toss him a cube of cheddar just to shut down the constant stream of dairy demands."
+    ],
+    [
+     "He catches it mid-air with surgical precision while muttering about crumb allocation protocols."
+    ],
+    [
+     "You think you have mastered the domestic pet landscape with this simple audio upgrade."
+    ],
+    [
+     "Then you step outside your front door to walk him around the suburban neighborhood."
+    ],
+    [
+     "A pair of pigeons land on the lamppost above you and start commenting on your shoes."
+    ],
+    [
+     "Their critique is surprisingly harsh, deeply personal, and entirely unprompted."
+    ],
+    [
+     "You stare at the birds in utter disbelief as they rate your outfit one out of ten."
+    ],
+    [
+     "The animal kingdom is not just making noise; they are actively judging your life choices."
+    ],
+    [
+     "And level two is about to crack your entire reality wide open."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 3",
+   "name": "Level 3 Pigeon Roast",
+   "short_hook": "PIGEONS ROAST YOUR FASHION CHOICES",
+   "fact": "Pigeons recognize human faces and remember who treats them poorly.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Level three animal translation unlocks the chaotic avian chatter echoing across every city street."
+    ],
+    [
+     "You walk past a flock of pigeons gathered around a greasy paper bag on the pavement."
+    ],
+    [
+     "One fat pigeon adjusts its stance and declares your sneakers are an absolute crime against fashion."
+    ],
+    [
+     "Another pigeon chimes in, comparing your winter jacket to a moldy loaf of stale rye bread."
+    ],
+    [
+     "You try to ignore them, but urban birds possess the most sarcastic vocabulary on planet Earth."
+    ],
+    [
+     "They gossip about every pedestrian who walks past, ranking haircuts with brutal efficiency."
+    ],
+    [
+     "A seagull swoops down from a rooftop just to mock your posture in front of a cafe."
+    ],
+    [
+     "You realize city wildlife views humanity as giant, clumsy vending machines with bad hair."
+    ],
+    [
+     "You argue back with a pigeon, telling it to find a cleaner dumpster for lunch."
+    ],
+    [
+     "The entire flock goes dead silent, stares at you, and immediately starts plotting revenge."
+    ],
+    [
+     "Fifty pigeons coordinate a synchronized flyby that ruins your newly washed jacket in seconds."
+    ],
+    [
+     "You sprint down the block while dodging aerial bombardments and high-speed insults."
+    ],
+    [
+     "You duck into an alleyway to catch your breath away from the feathered fashion critics."
+    ],
+    [
+     "That is when you notice tiny vibrations humming straight through the concrete foundation."
+    ],
+    [
+     "Millions of tiny footsteps are marching in terrifyingly rigid, corporate harmony."
+    ],
+    [
+     "Level five has just opened its doors right under your unsuspecting kitchen floor."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 7",
+   "name": "Level 5 Kitchen Ants",
+   "short_hook": "ANTS RUN A STRICT EMPIRE",
+   "fact": "Ant colonies weigh roughly as much as all humans combined on Earth.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Level five animal translation drops you straight into the terrifying corporate empire of kitchen ants."
+    ],
+    [
+     "You crouch down by your baseboards and tune your earpiece to the high-frequency insect band."
+    ],
+    [
+     "A worker ant carrying a single sugar crystal barks orders down a chemical communication line."
+    ],
+    [
+     "Move that grain faster, Sector Four, or upper management will dock your pheromone rations."
+    ],
+    [
+     "You drop a crumb of toast near the trail to test their supposed collective intelligence."
+    ],
+    [
+     "A squad leader halts the entire column, reviews the crumb, and files an immediate tax form."
+    ],
+    [
+     "They complain about supply chain bottlenecks, union breaks, and crumb inflation rates."
+    ],
+    [
+     "You try speaking to the scout, offering him a drop of honey on your fingertip."
+    ],
+    [
+     "The scout looks at your giant skin mountain and calls for an immediate structural audit."
+    ],
+    [
+     "Thousands of ants swarm your shoe, demanding hazard pay for crossing human territory."
+    ],
+    [
+     "They treat your kitchen floor like a hostile corporate takeover target with zero margin for error."
+    ],
+    [
+     "You sweep them away with a napkin while apologizing to a microscopic middle manager."
+    ],
+    [
+     "As you stand up, your phone buzzes with a weather alert about local marine activity."
+    ],
+    [
+     "Out in the bay, deep subsurface echoes begin vibrating through your teeth and bones."
+    ],
+    [
+     "The ocean is waking up, and the gossip network of the deep blue is tuning in."
+    ],
+    [
+     "Level seven is about to broadcast secrets across entire oceanic trenches."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 14",
+   "name": "Level 7 Ocean Gossip",
+   "short_hook": "DOLPHINS GOSSIP ACROSS ENTIRE OCEANS",
+   "fact": "Dolphins use signature whistles to name themselves and communicate long-range.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Level seven animal translation plugs your brain directly into the vast acoustic ocean network."
+    ],
+    [
+     "You sit on a lonely coastal cliff with your earpiece turned up to maximum marine gain."
+    ],
+    [
+     "A pod of killer whales off the coast of Alaska is loudly debating local fishing rights."
+    ],
+    [
+     "Meanwhile, a group of bottlenose dolphins near Hawaii are gossiping about a clumsy tourist."
+    ],
+    [
+     "The signal bounces across ocean basins, carrying high-speed audio gossip across thousands of miles."
+    ],
+    [
+     "Did you hear what the humpback whale said about the deep-sea cable installation crew?"
+    ],
+    [
+     "They complain that human submarines ruin their acoustics during important migratory choir practice."
+    ],
+    [
+     "You try to transmit a friendly greeting out toward the crashing waves below the cliff."
+    ],
+    [
+     "A blue whale intercepts your tiny voice channel and laughs at your primitive radio setup."
+    ],
+    [
+     "The sheer scale of marine chatter threatens to fry your neural earpiece circuits into smoke."
+    ],
+    [
+     "You frantically dial down the volume knob as ancient leviathans debate human history."
+    ],
+    [
+     "They view us as noisy toddlers who accidentally figured out how to build iron boats."
+    ],
+    [
+     "You stumble back from the cliff edge, sweating from the sheer pressure of planetary noise."
+    ],
+    [
+     "Then you notice the garden flowers outside your window are trembling in a strange rhythm."
+    ],
+    [
+     "It is not the wind shaking the petals; it is an airborne geometry lesson in progress."
+    ],
+    [
+     "Level nine has unlocked the hidden internet of the insect world."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DAY 21",
+   "name": "Level 9 Bee GPS Internet",
+   "short_hook": "BEES HAVE A FULL GPS DANCE",
+   "fact": "Honeybees communicate floral locations using a complex figure-eight waggle dance.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Level nine animal translation lets you decode the complex GPS waggle dance of honeybees."
+    ],
+    [
+     "You watch a lone scout bee perform a frantic figure-eight wiggle on your back patio table."
+    ],
+    [
+     "Your earpiece translates her frantic movements into precise GPS coordinates and wind telemetry."
+    ],
+    [
+     "Turn thirty degrees past the oak tree, factor in a twenty-knot tailwind, and grab clover."
+    ],
+    [
+     "She is literally streaming high-definition satellite navigation data using her own body angles."
+    ],
+    [
+     "You follow her verbal directions across the yard to a patch of wild dandelions by the fence."
+    ],
+    [
+     "A dozen worker bees buzz around the blossoms, debating the best nectar collection strategy."
+    ],
+    [
+     "You try to suggest a better patch of flowers down the street in the community garden."
+    ],
+    [
+     "The hive queen intercepts your mental frequency and calls you an amateur floral scout."
+    ],
+    [
+     "They lecture you on pollen quality control, humidity thresholds, and seasonal sugar yields."
+    ],
+    [
+     "You stand corrected by insects who have run a more efficient agricultural empire than humanity."
+    ],
+    [
+     "You walk back inside your house, completely exhausted by the endless symphony of animal voices."
+    ],
+    [
+     "Every creature on Earth is talking, plotting, complaining, and navigating right beside us."
+    ],
+    [
+     "And then, the quiet rustle outside your window swells into a unified, synchronized roar."
+    ],
+    [
+     "Four hundred neighborhood squirrels have assembled on your lawn with a formal petition."
+    ],
+    [
+     "Level ten has arrived, and you are about to become Earth's accidental ambassador."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 30",
+   "name": "Level 10 Planetary Ambassador",
+   "short_hook": "YOU BECOME EARTH'S ACCIDENTAL AMBASSADOR",
+   "fact": "There are roughly twenty quintillion individual insects alive on Earth right now.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Level ten animal translation turns your entire suburban property into an international summit."
+    ],
+    [
+     "You step out onto your front porch to find four hundred neighborhood squirrels sitting in rows."
+    ],
+    [
+     "The lead gray squirrel steps forward on its hind legs and clears its tiny throat."
+    ],
+    [
+     "We represent the global mammalian federation, and we have drafted a binding territorial treaty."
+    ],
+    [
+     "Behind them, pigeons line the power lines while ants form a neat perimeter along the driveway."
+    ],
+    [
+     "Out in the distance, whale songs echo through the clouds from the nearby bay waters."
+    ],
+    [
+     "You are no longer just a guy with an earpiece; you are the voice of human civilization."
+    ],
+    [
+     "The squirrel ambassador hands you a tiny acorn-shell contract requiring your signature."
+    ],
+    [
+     "You read the terms: free access to bird feeders, guaranteed park oak trees, and no lawnmowers."
+    ],
+    [
+     "If you refuse, the pigeons threaten a daily aerial campaign against every car you ever own."
+    ],
+    [
+     "You hold the pen in your hand, weighing the future of human-animal diplomatic relations."
+    ],
+    [
+     "The entire planet watches in absolute silence, waiting to see what your verdict will be."
+    ],
+    [
+     "You realize that understanding every animal means you can never have a quiet moment again."
+    ],
+    [
+     "You have ten seconds to make your final choice before the summit breaks down completely."
+    ],
+    [
+     "Choose your path carefully, because the entire animal kingdom is waiting for your answer."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DOOR",
+   "name": "The Final Choice",
+   "short_hook": "CHOOSE YOUR DIPLOMATIC DESTINY",
+   "fact": "Animal communication involves complex vocal, chemical, and tactile signals.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "You stand at the ultimate crossroads of human history and planetary animal diplomacy."
+    ],
+    [
+     "Door A: You sign the squirrel treaty and become the official ambassador to the animal kingdom."
+    ],
+    [
+     "Door B: You smash the neural earpiece and return to blissful, silent human ignorance."
+    ],
+    [
+     "You have ten seconds to choose your path before the summit makes the decision for you."
+    ],
+    [
+     "Ten."
+    ],
+    [
+     "Nine."
+    ],
+    [
+     "Eight."
+    ],
+    [
+     "Seven."
+    ],
+    [
+     "Six."
+    ],
+    [
+     "Five."
+    ],
+    [
+     "Four."
+    ],
+    [
+     "Three."
+    ],
+    [
+     "Two."
+    ],
+    [
+     "One."
+    ],
+    [
+     "Both endings are waiting right now in the Shorts on this channel, Door A and Door B."
+    ]
+   ],
+   "beat": "door"
+  },
+  {
+   "id": "outro",
+   "level": 8,
+   "tag": "NEXT",
+   "name": "Next scenario",
+   "lines": [
+    [
+     "That is how far reality bends before it breaks under the weight of a billion voices."
+    ],
+    [
+     "Next up: You Were Stuck in the Same Day For 1,000 Loops."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}

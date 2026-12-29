@@ -115,7 +115,8 @@
   "slug": "hear-every-animal-talk",
   "topic": "You Unlocked Animal Translation Level 1 to Level 10",
   "angle": "Cold open negotiating a peace treaty between 400 neighborhood squirrels -> rewind to Level 1 understanding your dog (90% snacks, 10% squirrels) -> Level 3 hearing pigeons roast human fashion -> Level 5 ants running a strict corporate empire in your kitchen -> Level 7 dolphins gossiping across entire oceans -> Level 9 realizing bees have a full GPS dance internet -> Level 10 becoming Earth's accidental ambassador to every species.",
-  "status": "todo"
+  "status": "banked",
+  "episode": 23
  },
  {
   "slug": "stuck-in-24-hour-time-loop",
@@ -133,6 +134,66 @@
   "slug": "1-percent-better-every-day",
   "topic": "You Actually Got 1% Better at Everything Every Single Day",
   "angle": "Cold open on Day 365 being 37.8x better than everyone on Earth at literally every skill -> rewind to Day 1 where 1% is completely invisible -> Day 30 (1.35x) friends noticing you suddenly never miss a free throw -> Day 100 (2.7x) running a 2-minute mile -> Day 200 (7.3x) reading entire books in minutes -> Day 300 (19.8x) compound math going vertical -> Day 365 the mind-blowing power of exponential compounding.",
+  "status": "todo"
+ },
+ {
+  "slug": "speed-doubles-every-step",
+  "topic": "What If Your Speed Doubled With Every Single Step You Took",
+  "angle": "From walking to relativistic particle physics in 10 steps",
+  "status": "todo"
+ },
+ {
+  "slug": "touch-turns-objects-to-gold",
+  "topic": "What If Everything You Touched Turned Instantly to Solid Gold",
+  "angle": "The modern Midas curse scaling from your phone to Earth's core",
+  "status": "todo"
+ },
+ {
+  "slug": "body-temperature-rises-one-degree-hourly",
+  "topic": "What If Your Body Temperature Rose One Degree Every Single Hour",
+  "angle": "Surviving combustion as you heat up past the surface of the sun",
+  "status": "todo"
+ },
+ {
+  "slug": "shadow-acts-independently",
+  "topic": "What If Your Shadow Gained Free Will and Began Acting Out",
+  "angle": "Escalating psychological horror as your shadow starts taking over your life",
+  "status": "todo"
+ },
+ {
+  "slug": "calorie-burn-multiplies-tenfold-daily",
+  "topic": "What If Your Daily Calorie Burn Multiplied Tenfold Every 24 Hours",
+  "angle": "Eating a whole grocery store to survive your own resting metabolism",
+  "status": "todo"
+ },
+ {
+  "slug": "weight-drops-by-half-each-midnight",
+  "topic": "What If Your Body Weight Was Cut in Half Every Single Midnight",
+  "angle": "Floating away into the upper atmosphere as you approach zero mass",
+  "status": "todo"
+ },
+ {
+  "slug": "room-temperature-drops-ten-degrees-hourly",
+  "topic": "What If The Room You Were In Dropped Ten Degrees Every Hour",
+  "angle": "Absolute zero survival tactics in an escalating indoor freeze",
+  "status": "todo"
+ },
+ {
+  "slug": "hearing-range-expands-tenfold-daily",
+  "topic": "What If Your Hearing Range Expanded Tenfold Every Single Day",
+  "angle": "From hearing whispers to listening to tectonic plates shifting and atoms vibrating",
+  "status": "todo"
+ },
+ {
+  "slug": "age-reverses-one-year-daily",
+  "topic": "What If You Got One Year Younger Every Single Day",
+  "angle": "De-aging backwards through childhood, infancy, and biological erasure",
+  "status": "todo"
+ },
+ {
+  "slug": "pain-threshold-halves-every-hour",
+  "topic": "What If Your Sensitivity to Pain Doubled Every Single Hour",
+  "angle": "Enduring normal existence as a papercut feels like a lightning strike",
   "status": "todo"
  }
 ]
