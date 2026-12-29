@@ -1,0 +1,562 @@
+{
+ "episode": 24,
+ "slug": "stuck-in-24-hour-time-loop",
+ "topic": "You Were Stuck in the Same Day For 1,000 Loops",
+ "title": "What If You Lived The Exact Same Tuesday 1,000 Times",
+ "short_kicker": "ONE THOUSAND REPEATED DAYS",
+ "next_topic": "You Woke Up With a Real-Life Video Game Level System",
+ "shorts": [
+  "c1",
+  "c3",
+  "c5",
+  "c6"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "LOOP 1,000",
+  "left_label": "LOOP 1",
+  "right_label": "DOOR"
+ },
+ "auto_thumb_beats": [
+  {
+   "badge": "LOOP 10",
+   "headline": "EATING EVERY DESSERT",
+   "theme": "comic",
+   "pose": "celebrate",
+   "expression": "smug",
+   "prop": "money"
+  },
+  {
+   "badge": "LOOP 200",
+   "headline": "MASTERING EVERYTHING",
+   "theme": "gold",
+   "pose": "hero",
+   "expression": "determined",
+   "prop": "clock"
+  },
+  {
+   "badge": "LOOP 847",
+   "headline": "CATCHING MUGS BLIND",
+   "theme": "city",
+   "pose": "run",
+   "expression": "shocked",
+   "prop": "weight"
+  }
+ ],
+ "doors": {
+  "A": {
+   "label": "Step through the red door",
+   "title": "What Happened When You Stepped Out of Time Forever",
+   "lines": [
+    [
+     "You picked Door A: stepping straight into Wednesday morning without a backward glance."
+    ],
+    [
+     "The alarm clock rings at 7:00 AM, but the digital numbers don't reset to Tuesday."
+    ],
+    [
+     "Birds actually chirp outside your window, and the neighbor's dog barks a brand new bark."
+    ],
+    [
+     "You walk outside into crisp, unwritten air where nobody knows your name or your repetition."
+    ],
+    [
+     "Your coffee tastes different because nobody brewed it the exact same way before."
+    ],
+    [
+     "Freedom feels terrifying when every single choice carries permanent, irreversible consequences now."
+    ],
+    [
+     "You take your first breath of a genuinely new day, wondering what tomorrow will bring."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Break the pocket watch",
+   "title": "Why Smashing The Time Loop Clock Was A Mistake",
+   "lines": [
+    [
+     "You picked Door B: taking a heavy hammer and smashing the golden pocket watch to pieces."
+    ],
+    [
+     "The gears shatter against the floorboards, and the universe instantly stops breathing."
+    ],
+    [
+     "Colors drain from the sky as Tuesday freezes halfway through its routine coffee spill."
+    ],
+    [
+     "You are trapped forever in a single microsecond between the cup leaving the counter and hitting the ground."
+    ],
+    [
+     "No more loops, no more progress, just infinite silence frozen in mid-air."
+    ],
+    [
+     "Your voice refuses to vibrate through the stalled atoms of the dead atmosphere."
+    ],
+    [
+     "You wanted a brand new day, but you bought yourself an eternity of nothingness."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By Loop 847, you catch a falling coffee mug behind your back while playing piano blindfolded."
+    ],
+    [
+     "Rewind to Loop 1, wondering why Tuesday keeps restarting."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "LOOP 1",
+   "name": "The First Awakening",
+   "short_hook": "LIVING THE SAME TUESDAY TWICE",
+   "fact": "Deja vu is caused by delayed neural processing in the brain.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "When you wake up trapped in the exact same Tuesday, you think it is just severe deja vu."
+    ],
+    [
+     "Your alarm buzzes at 7:00 AM with the exact same radio DJ telling the exact same dad joke."
+    ],
+    [
+     "You burn your tongue on the coffee because the temperature physics never shift."
+    ],
+    [
+     "At 8:15 AM, the guy in front of you drops his briefcase on the subway stairs."
+    ],
+    [
+     "You catch it automatically, warning him about the broken clasp before it even snaps."
+    ],
+    [
+     "He stares at you like you are a psychic sent from another dimension."
+    ],
+    [
+     "You laugh it off and head to your cubicle for another dull day of spreadsheets."
+    ],
+    [
+     "At 5:00 PM, a delivery truck runs a red light and crashes into the corner bakery."
+    ],
+    [
+     "You blink, expecting sirens to fade into a peaceful evening."
+    ],
+    [
+     "Instead, the sky flashes white like a camera shutter in a darkroom."
+    ],
+    [
+     "You sit up sharply in your bed to the exact same 7:00 AM alarm."
+    ],
+    [
+     "The radio DJ starts his dad joke over again, word for word."
+    ],
+    [
+     "That is when you realize time is caught in a broken vinyl record."
+    ],
+    [
+     "And the needle is about to drop right back to the very beginning."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "LOOP 10",
+   "name": "The Dessert Connoisseur",
+   "short_hook": "EATING EVERY CAKE IN TOWN",
+   "fact": "The human stomach can stretch to hold roughly four liters of food.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "By Loop 10 of living the same Tuesday, panic transforms into pure culinary chaos."
+    ],
+    [
+     "You skip the office entirely and march straight into the local pastry shop."
+    ],
+    [
+     "You order every single chocolate croissant, glazed doughnut, and lemon tart in the display case."
+    ],
+    [
+     "The cashier looks confused, but money is infinite when tomorrow never bills your credit card."
+    ],
+    [
+     "You spend four glorious hours eating your weight in sugar without gaining a single permanent pound."
+    ],
+    [
+     "At noon, you walk into the upscale Italian restaurant and demand their most expensive wine."
+    ],
+    [
+     "You spill a glass all over the snobby manager just to see the exact expression he makes."
+    ],
+    [
+     "When he threatens to call security, you casually tell him his shoelaces are tied together."
+    ],
+    [
+     "They are, because you memorized his wardrobe habits nine loops ago."
+    ],
+    [
+     "You spend the afternoon crashing expensive sports cars into empty highway barriers."
+    ],
+    [
+     "It hurts, but waking up healed at 7:00 AM makes you feel invincible."
+    ],
+    [
+     "You fall asleep on a pile of stolen cash, laughing at the absurdity of consequence."
+    ],
+    [
+     "But as midnight approaches, the clock hands tick backward with a terrifying mechanical screech."
+    ],
+    [
+     "You are about to wake up with a sugar hangover that resets instantly."
+    ],
+    [
+     "Unless you figure out why the universe keeps hitting replay."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "LOOP 50",
+   "name": "The Human Oracle",
+   "short_hook": "MEMORIZING EVERY SINGLE CONVERSATION",
+   "fact": "Working memory holds about seven items of information at once.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "By Loop 50, you stop treating Tuesday like a playground and start treating it like a script."
+    ],
+    [
+     "You know every person's next sentence before their lips even form the words."
+    ],
+    [
+     "When your boss starts complaining about quarterly reports, you finish his exact paragraph."
+    ],
+    [
+     "He drops his pen in absolute horror, asking if you hacked his computer files."
+    ],
+    [
+     "You walk down the street calling out strangers by name, predicting their daily routines."
+    ],
+    [
+     "You tell the florist that her stray cat will climb an oak tree at 2:14 PM."
+    ],
+    [
+     "When it happens, she drops her shears and backs away slowly from the counter."
+    ],
+    [
+     "You become a ghost walking among statues who have no idea they are repeating themselves."
+    ],
+    [
+     "Every conversation feels like talking to pre-programmed video game NPCs."
+    ],
+    [
+     "You can manipulate any outcome by changing a single syllable in a greeting."
+    ],
+    [
+     "You win the local coffee shop trivia night using answers you memorized weeks ago."
+    ],
+    [
+     "The prize money feels hollow when you have already won it forty-nine times."
+    ],
+    [
+     "You stare into the mirror, wondering if your own soul is still original."
+    ],
+    [
+     "Or if you have become just another automated script in the simulation."
+    ],
+    [
+     "Then you notice a shadow moving behind you that doesn't match the loop."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "LOOP 200",
+   "name": "The Renaissance Master",
+   "short_hook": "LEARNING PIANO SKATEBOARDING AND PHYSICS",
+   "fact": "Mastering a complex motor skill requires roughly 10,000 hours of practice.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "By Loop 200, you use the repetition cheat code to conquer human limitations entirely."
+    ],
+    [
+     "You dedicate thirty consecutive loops entirely to mastering the concert grand piano."
+    ],
+    [
+     "Your fingers bleed at first, but muscle memory carries over fresh every single morning."
+    ],
+    [
+     "By your tenth attempt at the piano, you play Rachmaninoff with effortless perfection."
+    ],
+    [
+     "Next, you spend fifty loops learning quantum mechanics from university library textbooks."
+    ],
+    [
+     "You sit in lectures taking notes while the professor is still writing the syllabus."
+    ],
+    [
+     "You master five different languages just by following native speakers around town."
+    ],
+    [
+     "You learn parkour, skydiving simulations, and competitive chess all in parallel loops."
+    ],
+    [
+     "You are a polymath genius trapped inside a twenty-four-hour prison cell."
+    ],
+    [
+     "People in your town start whispering that you are a supernatural prodigy."
+    ],
+    [
+     "They ask you how you learned to solve differential equations in ten seconds."
+    ],
+    [
+     "You just smile and tell them you have had a lot of free time to study."
+    ],
+    [
+     "The local university offers you an honorary doctorate before lunch even starts."
+    ],
+    [
+     "You accept it with a polite nod, knowing it will vanish by tomorrow morning."
+    ],
+    [
+     "Unless you can use your newly acquired genius to crack the code of time itself."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "LOOP 500",
+   "name": "The Glitch Hunter",
+   "short_hook": "INVESTIGATING THE ANOMALY IN THE CODE",
+   "fact": "Cesium atomic clocks measure time with an error of one second every millions of years.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "By Loop 500, your education pays off as you begin investigating the glitch itself."
+    ],
+    [
+     "You build a makeshift oscilloscope in your apartment using scavenged radio parts."
+    ],
+    [
+     "At exactly 11:42 AM, you notice an electromagnetic pulse radiating from the city park."
+    ],
+    [
+     "You sprint across town, timing every traffic light with microsecond precision."
+    ],
+    [
+     "You find a metallic device half-buried beneath the roots of an ancient oak tree."
+    ],
+    [
+     "It looks like an antique pocket watch, but its gears spin in four dimensions at once."
+    ],
+    [
+     "When you touch the brass casing, the surrounding air ripples like water."
+    ],
+    [
+     "Holographic equations flicker in your field of vision, written in an alien math."
+    ],
+    [
+     "You realize the loop isn't a curse; it's a diagnostic sandbox running a simulation."
+    ],
+    [
+     "And you are the only test subject whose consciousness didn't get wiped at midnight."
+    ],
+    [
+     "You type override commands into the physical interface using your mastery of quantum code."
+    ],
+    [
+     "The clock starts ticking backward at triple speed, shaking the foundations of the park."
+    ],
+    [
+     "Birds freeze mid-flight, and pedestrians turn into frozen statues of colored light."
+    ],
+    [
+     "You have finally found the control panel for your entire reality."
+    ],
+    [
+     "Now you just have to decide what happens when the clock strikes zero."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "LOOP 847",
+   "name": "The Master of Chaos",
+   "short_hook": "BREAKING EVERY PHYSICAL LAW FOR FUN",
+   "fact": "The speed of light in a vacuum is roughly 299,792 kilometers per second.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "By Loop 847, you stop trying to fix the universe and start playing with its physics."
+    ],
+    [
+     "You set up elaborate domino chains that span three entire city blocks before noon."
+    ],
+    [
+     "You juggle burning torches while riding a unicycle through the town hall meeting."
+    ],
+    [
+     "You predict every word of the mayor's speech by shouting it ten seconds early."
+    ],
+    [
+     "The police try to arrest you, but you escape using advanced parkour angles."
+    ],
+    [
+     "You know every cop's patrol route, blind spot, and favorite doughnut brand."
+    ],
+    [
+     "You spend an entire loop walking backward through the city without touching the ground."
+    ],
+    [
+     "You hack the city's electronic billboards to display countdown clocks to midnight."
+    ],
+    [
+     "People think it is an elaborate art installation or a viral marketing stunt."
+    ],
+    [
+     "You sit on a rooftop eating popcorn, watching society run on autopilot."
+    ],
+    [
+     "It is the ultimate freedom, stripped of all earthly anxiety and future dread."
+    ],
+    [
+     "Nothing you do matters because the reset button wipes away every single mistake."
+    ],
+    [
+     "You can be a hero, a villain, or a ghost without leaving a scar."
+    ],
+    [
+     "You toss your coffee mug behind your back, catching it without even looking."
+    ],
+    [
+     "But as the sky turns purple, you notice the clock display isn't resetting this time."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "LOOP 1,000",
+   "name": "The Final Countdown",
+   "short_hook": "THE THOUSANDTH AND FINAL REPEAT",
+   "fact": "Entropy dictates that closed systems inevitably move toward maximum disorder.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "On Loop 1,000, the pocket watch device in the park begins to hum with blinding blue light."
+    ],
+    [
+     "Every alarm clock in the city rings simultaneously at 7:00 AM with a deafening screech."
+    ],
+    [
+     "The sky doesn't look like Tuesday anymore; it fractures into geometric glass shards."
+    ],
+    [
+     "People in the street stop moving, frozen like statues in a collapsing museum."
+    ],
+    [
+     "You walk to the center of the town square where the antique oak tree used to stand."
+    ],
+    [
+     "The ground opens up, revealing a staircase descending into a glowing obsidian vault."
+    ],
+    [
+     "You step down the stairs as the walls echo with a thousand voices of your past self."
+    ],
+    [
+     "All the loops you ever lived are whispering their memories into your ears at once."
+    ],
+    [
+     "You reach the bottom of the vault where a massive golden lever awaits your hand."
+    ],
+    [
+     "Pulling it will either shatter the loop forever or collapse the timeline into nothingness."
+    ],
+    [
+     "You grip the cold metal handle, remembering every cake, every crash, and every lesson."
+    ],
+    [
+     "You take one final breath of the unchanging Tuesday air, ready for whatever lies beyond."
+    ],
+    [
+     "You pull the lever with all your might as the world dissolves into blinding white light."
+    ],
+    [
+     "The gears stop spinning. The countdown hits zero. The silence is absolute."
+    ],
+    [
+     "Choose your path before the timeline locks forever."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "DOOR",
+   "name": "The Final Choice",
+   "short_hook": "CHOOSE YOUR PATH OUT OF TIME",
+   "fact": "Human decision-making activates both the prefrontal cortex and emotional amygdala.",
+   "fact_at": 2,
+   "lines": [
+    [
+     "You have reached the final threshold where time splits into two permanent realities."
+    ],
+    [
+     "Door A leads straight into Wednesday morning with all your memories intact."
+    ],
+    [
+     "Door B destroys the time clock forever, trapping you in a frozen second of peace."
+    ],
+    [
+     "You have 10 seconds to make your choice before the simulation seals itself."
+    ],
+    [
+     "Ten. Nine. Eight. Seven. Six. Five. Four. Three. Two. One."
+    ],
+    [
+     "Both endings are waiting for you right now in the Shorts on this channel."
+    ],
+    [
+     "Will you step into the unknown Wednesday, or will you freeze time forever?"
+    ]
+   ],
+   "beat": "door"
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Next scenario",
+   "lines": [
+    [
+     "That is how far reality bends before it finally breaks under the weight of time."
+    ],
+    [
+     "Next up: You Woke Up With a Real-Life Video Game Level System."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}

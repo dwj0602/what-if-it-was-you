@@ -128,5 +128,15 @@
   "asset_id": 965576124,
   "size_mb": 135.5,
   "created_at": "2026-12-29T14:31:21Z"
+ },
+ {
+  "episode": 24,
+  "slug": "stuck-in-24-hour-time-loop",
+  "title": "What If You Lived The Exact Same Tuesday 1,000 Times",
+  "ep_dir": "episodes/ep24-stuck-in-24-hour-time-loop",
+  "asset": "ep24-stuck-in-24-hour-time-loop.tar.gz",
+  "asset_id": 965835045,
+  "size_mb": 142.4,
+  "created_at": "2026-12-29T15:22:55Z"
  }
 ]

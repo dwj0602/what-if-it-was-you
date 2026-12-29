@@ -122,7 +122,8 @@
   "slug": "stuck-in-24-hour-time-loop",
   "topic": "You Were Stuck in the Same Day For 1,000 Loops",
   "angle": "Cold open on Loop 847 catching a falling coffee mug behind your back while playing piano -> rewind to Loop 1 confused why Tuesday restarted -> Loop 10 spending the day eating every dessert in town -> Loop 50 memorizing every traffic light and conversation -> Loop 200 learning piano, cooking, and skydiving -> Loop 500 investigating the weird glitch that started the loop -> Loop 1,000 finally breaking free into Wednesday.",
-  "status": "todo"
+  "status": "banked",
+  "episode": 24
  },
  {
   "slug": "stats-screen-in-real-life",

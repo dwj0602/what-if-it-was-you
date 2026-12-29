@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "¿Qué Pasaría Si Vivieras El Mismo Martes 1,000 Veces?",
+  "intro": "En el bucle 847, atrapas una taza de café que cae a tus espaldas mientras tocas el piano.",
+  "chapters": [
+   "Introducción",
+   "El Primer Despertar",
+   "El Cono de Postres",
+   "El Oráculo Humano",
+   "El Maestro Renacentista",
+   "El Cazador de Fallos",
+   "El Maestro del Caos",
+   "La Cuenta Regresiva",
+   "La Elección Final",
+   "Siguiente"
+  ]
+ },
+ "pt": {
+  "title": "E Se Você Vivesse a Mesma Terça-Feira 1.000 Vezes?",
+  "intro": "No loop 847, você pega uma xícara de café caindo atrás das costas enquanto toca piano.",
+  "chapters": [
+   "Introdução",
+   "O Primeiro Despertar",
+   "O Connoisseur de Doces",
+   "O Oráculo Humano",
+   "O Mestre Renascentista",
+   "O Caçador de Glitches",
+   "O Mestre do Caos",
+   "A Contagem Regressiva",
+   "A Escolha Final",
+   "Próximo"
+  ]
+ },
+ "hi": {
+  "title": "क्या हो अगर आप एक ही मंगलवार को 1,000 बार जिएं?",
+  "intro": "लूप 847 तक, आप पियानो बजाते हुए अपनी पीठ के पीछे गिरते हुए कॉफी मग को पकड़ लेते हैं।",
+  "chapters": [
+   "परिचय",
+   "पहली जागृति",
+   "मिठाई प्रेमी",
+   "मानव भविष्यवक्ता",
+   "पुनर्जागरण मास्टर",
+   "ग्लिच शिकारी",
+   "अराजकता के मास्टर",
+   "अंतिम उलटी गिनती",
+   "अंतिम विकल्प",
+   "अगला"
+  ]
+ },
+ "fr": {
+  "title": "Et Si Vous Viviez Le Même Mardi 1 000 Fois ?",
+  "intro": "À la boucle 847, vous rattrapez une tasse de café qui tombe dans votre dos en jouant du piano.",
+  "chapters": [
+   "Introduction",
+   "Le Premier Éveil",
+   "Le Connaisseur de Desserts",
+   "L'Oracle Humain",
+   "Le Maître de la Renaissance",
+   "Le Chasseur de Bugs",
+   "Le Maître du Chaos",
+   "Le Compte à Rebours",
+   "Le Choix Final",
+   "Suivant"
+  ]
+ },
+ "de": {
+  "title": "Was Wäre Wenn Du Denselben Dienstag 1.000 Mal Lebst?",
+  "intro": "In Schleife 847 fängst du eine fallende Kaffeetasse hinter deinem Rücken auf, während du Klavier spielst.",
+  "chapters": [
+   "Einleitung",
+   "Das Erste Erwachen",
+   "Der Dessert-Kenner",
+   "Das Menschliche Orakel",
+   "Der Renaissance-Meister",
+   "Der Glitch-Jäger",
+   "Der Meister des Chaos",
+   "Der Finale Countdown",
+   "Die Letzte Wahl",
+   "Nächste"
+  ]
+ }
+}
