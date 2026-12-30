@@ -148,5 +148,15 @@
   "asset_id": 971925248,
   "size_mb": 136.5,
   "created_at": "2026-12-30T13:42:23Z"
+ },
+ {
+  "episode": 26,
+  "slug": "1-percent-better-every-day",
+  "title": "What If You Got One Percent Better at Everything Every Day",
+  "ep_dir": "episodes/ep26-1-percent-better-every-day",
+  "asset": "ep26-1-percent-better-every-day.tar.gz",
+  "asset_id": 972133434,
+  "size_mb": 140.6,
+  "created_at": "2026-12-30T14:24:12Z"
  }
 ]

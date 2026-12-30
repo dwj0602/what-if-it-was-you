@@ -1,0 +1,510 @@
+{
+ "episode": 26,
+ "slug": "1-percent-better-every-day",
+ "topic": "You Actually Got 1% Better at Everything Every Single Day",
+ "title": "What If You Got One Percent Better at Everything Every Day",
+ "short_kicker": "ONE PERCENT BETTER EVERY DAY",
+ "next_topic": "What If Your Speed Doubled With Every Single Step You Took",
+ "shorts": [
+  "c1",
+  "c3",
+  "c5",
+  "c7"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "37.8X",
+  "left_label": "DAY 1",
+  "right_label": "DAY 365"
+ },
+ "doors": {
+  "A": {
+   "label": "Stop the compounding",
+   "title": "What Happens When You Freeze 38x Human Potential",
+   "lines": [
+    [
+     "You picked Door A: You instantly freeze your daily one percent growth permanently right now."
+    ],
+    [
+     "Your brain stops expanding at thirty-seven point eight times human capability in an instant."
+    ],
+    [
+     "You remain the smartest human alive, but you can never learn another skill ever again."
+    ],
+    [
+     "Global governments immediately lock you in a golden vault to preserve your peak knowledge."
+    ],
+    [
+     "You live out your days as a living monument to a ceiling you refused to break."
+    ],
+    [
+     "And yet, standing inside your quiet vault, you wonder if tomorrow's growth was worth losing."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Let the exponent break reality",
+   "title": "What Happens When Exponential Growth Breaks Physics",
+   "lines": [
+    [
+     "You picked Door B: You let the compound formula run past day three hundred sixty-five."
+    ],
+    [
+     "On day three hundred sixty-six, your skills multiply past one hundred times normal limits."
+    ],
+    [
+     "Your thoughts process faster than light, and your physical body begins vibrating out of phase."
+    ],
+    [
+     "You accidentally solve quantum gravity by blinking while staring at a blank whiteboard."
+    ],
+    [
+     "The universe itself starts lagging behind your exponential cognitive expansion speed."
+    ],
+    [
+     "Before you can calculate day three hundred sixty-seven, you simply become everywhere at once."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By Day 365, you are 37.8 times better at literally everything than everyone else on Earth."
+    ],
+    [
+     "Rewind to Day 1 where the change is completely invisible."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "DAY 1",
+   "name": "The Invisible Start",
+   "short_hook": "THE INVISIBLE START OF EXPONENTIAL GROWTH",
+   "fact": "Mathematical compounding makes 1.01 to the 365th power equal 37.8",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day 1 of getting one percent better at everything, you notice absolutely zero difference."
+    ],
+    [
+     "You tie your shoes the exact same clumsy way you have done for twenty years."
+    ],
+    [
+     "Your morning coffee still tastes mediocre, and you trip over your own welcome mat."
+    ],
+    [
+     "Mathematically, one point zero one raised to the power of one is just one point zero one."
+    ],
+    [
+     "It is so microscopically small that standard physics instruments cannot even measure the shift."
+    ],
+    [
+     "You try to juggle three oranges in your kitchen and immediately smash them all."
+    ],
+    [
+     "Your dog looks at you with profound disappointment as fruit pulp drips down the wall."
+    ],
+    [
+     "Not a single person on the entire planet thinks today is going to change history."
+    ],
+    [
+     "Even your smartphone fitness tracker registers your progress as a flat flatline."
+    ],
+    [
+     "You go to sleep feeling like an ordinary human being with ordinary human flaws."
+    ],
+    [
+     "Yet deep inside your neural pathways, the very first micro-dividend has been deposited."
+    ],
+    [
+     "The compound engine is spinning in absolute silence, waiting for the math to kick in."
+    ],
+    [
+     "And nobody warned you what happens when the curve stops hiding in the decimals."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 30",
+   "name": "The First Ripple",
+   "short_hook": "FRIENDS NOTICE ON DAY THIRTY",
+   "fact": "Compound growth reaches 1.35x after thirty days of one percent gains",
+   "fact_at": 4,
+   "lines": [
+    [
+     "By Day 30, your cumulative multiplier hits one point three five across all your skills."
+    ],
+    [
+     "You walk out to the local community basketball court for a casual afternoon game."
+    ],
+    [
+     "Without thinking, you launch a three-pointer from half court that swishes cleanly through."
+    ],
+    [
+     "Your friends stop dribbling and stare at you like you just grew a second head."
+    ],
+    [
+     "You never miss a free throw all afternoon, sinking fifty in a row with eyes closed."
+    ],
+    [
+     "When someone asks how you practiced, you realize you literally did not practice at all."
+    ],
+    [
+     "Your cooking improves so fast that your boring instant noodles taste like Michelin-starred ramen."
+    ],
+    [
+     "You pick up an acoustic guitar collecting dust and instantly play a complex jazz chord."
+    ],
+    [
+     "Your roommate asks if you hired a secret tutor while he was asleep."
+    ],
+    [
+     "You just smile because you know you are only thirty-five percent better than yesterday."
+    ],
+    [
+     "That feels manageable, almost like a lucky streak of pure beginner's fortune."
+    ],
+    [
+     "But the math in your head whispers that thirty days is just the warm-up."
+    ],
+    [
+     "Because the next milestone is going to rewrite how your body handles physical limits."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 100",
+   "name": "Breaking the Track",
+   "short_hook": "RUNNING A TWO MINUTE MILE",
+   "fact": "At Day 100, 1.01 to the 100th power reaches a 2.7x multiplier",
+   "fact_at": 3,
+   "lines": [
+    [
+     "By Day 100, your overall multiplier crosses two point seven times normal human capacity."
+    ],
+    [
+     "You lace up your running shoes and head down to the local high school running track."
+    ],
+    [
+     "You jog a casual lap to warm up, but your legs feel impossibly light and springy."
+    ],
+    [
+     "You cross the finish line of a full mile in exactly one minute and fifty-eight seconds."
+    ],
+    [
+     "You shatter the unbroken world record by more than half a minute without breaking a sweat."
+    ],
+    [
+     "The stadium stopwatch operator drops his clipboard in pure disbelief and stares."
+    ],
+    [
+     "You are not even breathing heavy as security guards rush over to check your shoes."
+    ],
+    [
+     "They look for illegal springs or mechanical jets hidden inside your socks."
+    ],
+    [
+     "They find nothing except biological tissue operating at two point seven times peak efficiency."
+    ],
+    [
+     "Back home, you type an entire doctoral thesis in twelve minutes while eating cereal."
+    ],
+    [
+     "Your brain processes complex quantum physics as easily as reading a children's picture book."
+    ],
+    [
+     "The exponential curve is starting to tilt sharply upward on the graph of your life."
+    ],
+    [
+     "Yet this is nothing compared to what happens when you hit the two-hundred-day mark."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 200",
+   "name": "Reading the Library",
+   "short_hook": "READING ENTIRE BOOKS IN SECONDS",
+   "fact": "Day 200 pushes the compound multiplier past seven times baseline",
+   "fact_at": 4,
+   "lines": [
+    [
+     "By Day 200, your multiplier explodes to seven point three times baseline human skill."
+    ],
+    [
+     "You walk into the city public library and stare at the towering aisles of history."
+    ],
+    [
+     "You grab a massive medical encyclopedia and flip through the pages at lightning speed."
+    ],
+    [
+     "Your eyes absorb fifty pages per second, engraving every single word into your memory."
+    ],
+    [
+     "In four minutes flat, you finish every medical textbook in the entire reference section."
+    ],
+    [
+     "You walk out into the street and successfully diagnose a passing stranger's rare condition."
+    ],
+    [
+     "You tell him his exact vitamin deficiency just by glancing at his fingernails."
+    ],
+    [
+     "He backs away in sheer terror while dialing emergency services on his phone."
+    ],
+    [
+     "You realize your social interactions are getting weird because you think seven times faster."
+    ],
+    [
+     "When friends talk to you, their sentences feel like slow-motion audio files dragging out."
+    ],
+    [
+     "You finish their sentences before they even process the second word of their thought."
+    ],
+    [
+     "They stop inviting you to parties because being around you feels deeply intimidating."
+    ],
+    [
+     "And the curve is about to go completely vertical as you approach the final stretch."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DAY 250",
+   "name": "The Brain Trick",
+   "short_hook": "TRY THIS BRAIN TRICK RIGHT NOW",
+   "fact": "The Stroop effect proves the human brain struggles when processing conflicting stimuli",
+   "fact_at": 3,
+   "lines": [
+    [
+     "By Day 250, your cognitive multiplier hits twelve point zero times normal human limits."
+    ],
+    [
+     "Let us test your current unboosted brain right now with a quick psychological experiment."
+    ],
+    [
+     "Try this. Three seconds."
+    ],
+    [
+     "Look at the word RED written in green ink and try to say the ink color instantly."
+    ],
+    [
+     "Notice how your normal brain hesitates because the text and color fight each other."
+    ],
+    [
+     "That delay is called the Stroop effect, proving how limited raw human processing is."
+    ],
+    [
+     "At Day 250, that hesitation vanishes entirely from your neural network."
+    ],
+    [
+     "You can process ten thousand conflicting visual streams simultaneously without a single hiccup."
+    ],
+    [
+     "You write a symphony with your left hand while designing a skyscraper with your right."
+    ],
+    [
+     "Television news anchors look like they are talking in slow motion backward."
+    ],
+    [
+     "You correct live broadcast errors on television before the anchors even realize they spoke."
+    ],
+    [
+     "Scientists surround your house with monitoring equipment to study your impossible cognition."
+    ],
+    [
+     "They have no idea that the real madness doesn't start until day three hundred."
+    ]
+   ],
+   "beat": "brain_trick"
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 300",
+   "name": "The Vertical Wall",
+   "short_hook": "COMPOUND MATH GOES VERTICAL",
+   "fact": "Exponential growth enters the steep vertical phase near the end of a year",
+   "fact_at": 3,
+   "lines": [
+    [
+     "By Day 300, your compound multiplier smashes through nineteen point eight times normal ability."
+    ],
+    [
+     "The graph of your daily improvement stops looking like a slope and becomes a wall."
+    ],
+    [
+     "Every twenty-four hours, your skills jump by amounts that defy biological reality."
+    ],
+    [
+     "You decide to build a clean energy generator in your garage using spare household parts."
+    ],
+    [
+     "You construct a working nuclear fusion reactor out of a toaster and old copper wire."
+    ],
+    [
+     "Government agents in black suits arrive at your driveway within four minutes."
+    ],
+    [
+     "They try to surround your property with tactical vehicles and armed specialists."
+    ],
+    [
+     "You effortlessly hack their secure satellite network using your smartphone's flashlight."
+    ],
+    [
+     "You project your face onto every television screen on Earth simultaneously."
+    ],
+    [
+     "World leaders panic in underground bunkers because they cannot comprehend your power."
+    ],
+    [
+     "You are not even trying to take over the world; you are just bored."
+    ],
+    [
+     "You solve world hunger during breakfast while learning ancient Sumerian dialects."
+    ],
+    [
+     "Yet the final sixty-five days are waiting, and the numbers are about to break reality."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DAY 360",
+   "name": "The Final Stretch",
+   "short_hook": "THIRTY SEVEN POINT EIGHT TIMES BETTER",
+   "fact": "Thirty-seven point eight is the exact value of 1.01 to the 365th power",
+   "fact_at": 2,
+   "lines": [
+    [
+     "By Day 360, your compounding skill multiplier reaches thirty-four point seven times baseline."
+    ],
+    [
+     "You stand on the balcony of your penthouse overlooking the glittering city skyline."
+    ],
+    [
+     "You can hear every whispered conversation on the street twelve floors below."
+    ],
+    [
+     "You can calculate the exact trajectory of every falling raindrop hitting the pavement."
+    ],
+    [
+     "Your physical body is so coordinated that you could catch a bullet fired from a rifle."
+    ],
+    [
+     "You are practically a deity walking among mortals who are still stuck at day one."
+    ],
+    [
+     "Global stock markets crash because you predicted every trade for the next decade."
+    ],
+    [
+     "Space agencies beg you to pilot their experimental crafts to distant planets."
+    ],
+    [
+     "You look at your reflection in the glass and barely recognize the human inside."
+    ],
+    [
+     "The daily one percent compounding has transformed you into a walking singularity."
+    ],
+    [
+     "Only five days remain until the full three hundred sixty-five day cycle concludes."
+    ],
+    [
+     "The air around your fingertips begins to crackle with spontaneous electrical energy."
+    ],
+    [
+     "And then the final dawn of Day 365 arrives to test what happens at the very end."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "DAY 365",
+   "name": "The 38x Peak",
+   "short_hook": "YOU ARE THIRTY EIGHT TIMES BETTER",
+   "fact": "One percent daily improvement compounds to 3778 percent of original capability",
+   "fact_at": 3,
+   "lines": [
+    [
+     "By Day 365, you officially reach thirty-seven point eight times better at everything."
+    ],
+    [
+     "You are thirty-seven hundred and eighty percent more capable than when you started."
+    ],
+    [
+     "The entire planet watches in stunned silence as you step outside into the sunlight."
+    ],
+    [
+     "You possess the combined wisdom of every genius who ever lived on Earth."
+    ],
+    [
+     "You could cure disease, build starships, or rewrite the laws of physics on a whim."
+    ],
+    [
+     "You stand at the absolute pinnacle of human potential with nowhere left to climb."
+    ],
+    [
+     "Except the compound math formula does not actually stop when the calendar year ends."
+    ],
+    [
+     "Tomorrow is Day 366, and the multiplier is set to compound past thirty-eight."
+    ],
+    [
+     "Your physical form starts glowing with blinding white light as reality strains to hold you."
+    ],
+    [
+     "You have ten seconds to decide whether to freeze your power right here or let it break."
+    ],
+    [
+     "Choose your path now before the exponent consumes the entire physical universe."
+    ],
+    [
+     "You have 10 seconds."
+    ],
+    [
+     "Both endings are waiting in the Shorts on this channel, Door A and Door B."
+    ]
+   ],
+   "beat": "door"
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Next scenario",
+   "lines": [
+    [
+     "That is how far reality bends before exponential math breaks it entirely."
+    ],
+    [
+     "Next up: What If Your Speed Doubled With Every Single Step You Took."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}
