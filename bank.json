@@ -138,5 +138,15 @@
   "asset_id": 965835045,
   "size_mb": 142.4,
   "created_at": "2026-12-29T15:22:55Z"
+ },
+ {
+  "episode": 25,
+  "slug": "stats-screen-in-real-life",
+  "title": "What Happens When Real Life Turns Into Level 99 Video Game Stats",
+  "ep_dir": "episodes/ep25-stats-screen-in-real-life",
+  "asset": "ep25-stats-screen-in-real-life.tar.gz",
+  "asset_id": 971925248,
+  "size_mb": 136.5,
+  "created_at": "2026-12-30T13:42:23Z"
  }
 ]
