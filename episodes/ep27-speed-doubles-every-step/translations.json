@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Qué Pasaría Si Tu Velocidad Se Duplicara Con Cada Paso Hasta Romper La Física",
+  "intro": "Para el paso treinta, un trote matutino arroja accidentalmente un autobús urbano a la órbita terrestre. Retrocede hasta el Paso 1.",
+  "chapters": [
+   "Paso 1",
+   "Paso 6",
+   "Paso 11",
+   "Paso 16",
+   "Paso 22",
+   "Paso 28",
+   "Paso 31",
+   "Puerta Final",
+   "Siguiente Escenario",
+   "Final Alternativo"
+  ]
+ },
+ "pt": {
+  "title": "E Se Sua Velocidade Dobrasse A Cada Passo Até Que A Física Quântica Quebrasse",
+  "intro": "No trigésimo passo, uma corrida matinal lança acidentalmente um ônibus para a órbita da Terra. Volte para o Passo 1.",
+  "chapters": [
+   "Passo 1",
+   "Passo 6",
+   "Passo 11",
+   "Passo 16",
+   "Passo 22",
+   "Passo 28",
+   "Passo 31",
+   "Porta Final",
+   "Próximo Cenário",
+   "Final Alternativo"
+  ]
+ },
+ "hi": {
+  "title": "क्या हो अगर आपका हर कदम आपकी गति को दोगुना कर दे जब तक भौतिकी टूट न जाए",
+  "intro": "तीसरे चरण तक, आपकी सुबह की दौड़ अनजाने में एक सिटी बस को अंतरिक्ष में भेज देती है। चरण 1 पर वापस जाएं।",
+  "chapters": [
+   "चरण 1",
+   "चरण 6",
+   "चरण 11",
+   "चरण 16",
+   "चरण 22",
+   "चरण 28",
+   "चरण 31",
+   "अंतिम द्वार",
+   "अगला परिदृश्य",
+   "वैकल्पिक अंत"
+  ]
+ },
+ "fr": {
+  "title": "Et Si Votre Vitesse Doublait À Chaque Pas Jusqu'à Briser La Physique",
+  "intro": "Au trentième pas, un jogging matinal propulse accidentellement un bus en orbite terrestre. Revenez au Pas 1.",
+  "chapters": [
+   "Pas 1",
+   "Pas 6",
+   "Pas 11",
+   "Pas 16",
+   "Pas 22",
+   "Pas 28",
+   "Pas 31",
+   "Porte Finale",
+   "Scénario Suivant",
+   "Fin Alternative"
+  ]
+ },
+ "de": {
+  "title": "Was Wäre Wenn Sich Deine Geschwindigkeit Bei Jedem Schritt Verdoppelt Bis Die Physik Bricht",
+  "intro": "Beim dreißigsten Schritt katapultiert ein Morgenlauf versehentlich einen Stadtbus in den Erdorbit. Zurück zu Schritt 1.",
+  "chapters": [
+   "Schritt 1",
+   "Schritt 6",
+   "Schritt 11",
+   "Schritt 16",
+   "Schritt 22",
+   "Schritt 28",
+   "Schritt 31",
+   "Letzte Tür",
+   "Nächstes Szenario",
+   "Alternatives Ende"
+  ]
+ }
+}

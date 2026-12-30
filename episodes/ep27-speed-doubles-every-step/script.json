@@ -1,0 +1,546 @@
+{
+ "episode": 27,
+ "slug": "speed-doubles-every-step",
+ "topic": "What If Your Speed Doubled With Every Single Step You Took",
+ "title": "What If Your Speed Doubled Every Step Until Relativistic Physics Broke Reality",
+ "short_kicker": "SPEED DOUBLES EVERY STEP",
+ "next_topic": "What If Everything You Touched Turned Instantly to Solid Gold",
+ "shorts": [
+  "c1",
+  "c3",
+  "c5",
+  "c6"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "RELATIVISTIC",
+  "left_label": "STEP 1",
+  "right_label": "DOOR"
+ },
+ "doors": {
+  "A": {
+   "label": "Step Into The Vacuum",
+   "title": "When Your Footsteps Reach The Speed Of Light",
+   "lines": [
+    [
+     "You picked Door A: stepping into the cosmic void to test absolute light speed."
+    ],
+    [
+     "Your first step accelerates you to two hundred thousand kilometers per second in a blink."
+    ],
+    [
+     "Starlight distorts into a glowing blue ring right in front of your face."
+    ],
+    [
+     "Cherenkov radiation begins pulsing a brilliant sapphire aura from your running sneakers."
+    ],
+    [
+     "You pass the moon in less than two seconds, laughing as time itself dilates."
+    ],
+    [
+     "Your next step crosses the absolute cosmic speed limit, rewriting physical law forever."
+    ],
+    [
+     "The universe vanishes behind a wall of infinite energy as you become pure light."
+    ],
+    [
+     "And the vacuum didn't even slow you down for a fraction of a nanosecond."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Stomp On The Ground",
+   "title": "When You Try To Stop Before Reality Breaks",
+   "lines": [
+    [
+     "You picked Door B: slamming both heels down to halt the compounding momentum."
+    ],
+    [
+     "Step twelve had already pushed your speed past Mach thirty through the living room."
+    ],
+    [
+     "When your sneakers hit the carpet, kinetic energy refuses to dissipate safely."
+    ],
+    [
+     "A massive shockwave atomizes the entire neighborhood into fine white dust instantly."
+    ],
+    [
+     "Air molecules fuse together under the sudden impact like a miniature thermonuclear bomb."
+    ],
+    [
+     "You survive the blast entirely unharmed, floating in the center of a glassy crater."
+    ],
+    [
+     "Looking down at your shoes, you realize your next step is already inevitable."
+    ],
+    [
+     "And the ground was never going to hold you back anyway."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By step thirty, your casual morning jog accidentally flings a city bus into low Earth orbit."
+    ],
+    [
+     "Rewind to Step 1."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "STEP 1",
+   "name": "The Morning Walk",
+   "short_hook": "FIRST STEP DOUBLES YOUR SPEED",
+   "fact": "Walking speed doubles from 3mph to 6mph on step two.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "What if your speed doubled with every single step you took right out of bed?"
+    ],
+    [
+     "Step one is a normal morning stroll across your bedroom rug at three miles per hour."
+    ],
+    [
+     "Your right foot hits the hardwood floor and instantly executes step two."
+    ],
+    [
+     "You are now walking at six miles per hour, outpacing a brisk jog instantly."
+    ],
+    [
+     "Your coffee mug stays on the nightstand, but your slippers nearly catch fire."
+    ],
+    [
+     "Step three arrives before your brain can process the acceleration."
+    ],
+    [
+     "Twelve miles per hour inside a hallway makes your coat rack look like a blur."
+    ],
+    [
+     "You try to slow down, but momentum is already taking complete control."
+    ],
+    [
+     "Twenty-four miles per hour on step four turns your kitchen into a race track."
+    ],
+    [
+     "You breeze past the toaster so fast that the bread toasts from friction alone."
+    ],
+    [
+     "Your cat stares at you with absolute existential confusion from the sofa."
+    ],
+    [
+     "Forty-eight miles per hour on step five shatters your pantry door off its hinges."
+    ],
+    [
+     "You are sprinting faster than highway traffic down your own carpeted corridor."
+    ],
+    [
+     "The front door is rushing toward your face with terrifying mathematical certainty."
+    ],
+    [
+     "And the front porch was waiting with a very nasty surprise."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "STEP 6",
+   "name": "Breaking The Neighborhood",
+   "short_hook": "SPRINTING FASTER THAN A CHEETAH",
+   "fact": "At step 8, your speed exceeds 384 mph.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Step six blasts you out the front door at ninety-six miles per hour."
+    ],
+    [
+     "Mailboxes streak past your eyes like vertical fence posts in a cartoon."
+    ],
+    [
+     "Step seven pushes you to one hundred ninety-two miles per hour down the lane."
+    ],
+    [
+     "A sonic boom rattles every single window on suburban Elm Street."
+    ],
+    [
+     "Your neighbor drops his garden gnome in absolute shock as you vaporize the air."
+    ],
+    [
+     "Step eight crosses three hundred eighty-four miles per hour effortlessly."
+    ],
+    [
+     "You are now moving faster than a Formula One car on a local cul-de-sac."
+    ],
+    [
+     "Birds frozen mid-air look like painted dots as you slice right past them."
+    ],
+    [
+     "Step nine launches you at seven hundred sixty-eight miles per hour into the sky."
+    ],
+    [
+     "You smash through the sound barrier with a thunderclap heard across counties."
+    ],
+    [
+     "Your sneakers are smoking, but the doubling rule does not care about footwear."
+    ],
+    [
+     "Step ten crosses fifteen hundred thirty-six miles per hour without slowing down."
+    ],
+    [
+     "Fighter jets scramble from a nearby base to intercept whatever is breaking radar."
+    ],
+    [
+     "Pilots stare in horror as a human in pajamas overtakes an F-16 jet."
+    ],
+    [
+     "And the stratosphere was about to get extremely crowded."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "STEP 11",
+   "name": "Stratospheric Zoom",
+   "short_hook": "GOING FASTER THAN JET FIGHTERS",
+   "fact": "Step 12 exceeds Mach 6.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Step eleven rockets your body at over three thousand miles per hour."
+    ],
+    [
+     "The atmosphere turns into a roaring wall of superheated plasma resistance."
+    ],
+    [
+     "Friction ignites your pajamas into a brief, glorious ball of orange fire."
+    ],
+    [
+     "Step twelve hits Mach six, blasting you high into the stratosphere."
+    ],
+    [
+     "Air molecules bounce off your running shoes like tiny cannonballs."
+    ],
+    [
+     "You leave a glowing white streak across the clouds that satellites capture instantly."
+    ],
+    [
+     "Step thirteen reaches over twelve thousand miles per hour in total silence."
+    ],
+    [
+     "The sky above turns from bright blue to the pitch black of deep space."
+    ],
+    [
+     "You look down and see entire state borders sliding past in seconds."
+    ],
+    [
+     "Step fourteen crosses twenty-four thousand miles per hour with ease."
+    ],
+    [
+     "You are now traveling faster than an intercontinental ballistic missile."
+    ],
+    [
+     "Norad technicians choke on their coffee watching your dot on the giant screen."
+    ],
+    [
+     "Step fifteen hits nearly fifty thousand miles per hour near the ozone layer."
+    ],
+    [
+     "Gravity loses its grip as your sheer velocity starts pulling you into orbit."
+    ],
+    [
+     "And the moon was looking awfully close all of a sudden."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "STEP 16",
+   "name": "Orbital Acrobatics",
+   "short_hook": "JUMPING INTO LOW EARTH ORBIT",
+   "fact": "Step 17 passes 100,000 mph.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Step sixteen launches you clear out of the atmosphere at ninety-eight thousand miles per hour."
+    ],
+    [
+     "You are officially in low Earth orbit, floating and running on empty vacuum."
+    ],
+    [
+     "Step seventeen doubles that to nearly two hundred thousand miles per hour."
+    ],
+    [
+     "International Space Station astronauts wave frantically as you sprint past their window."
+    ],
+    [
+     "You give them a casual thumbs up while orbiting the planet in minutes."
+    ],
+    [
+     "Step eighteen pushes you past four hundred thousand miles per hour instantly."
+    ],
+    [
+     "Earth shrinks into a glowing blue marble spinning beneath your floating sneakers."
+    ],
+    [
+     "Step nineteen crosses eight hundred thousand miles per hour through the void."
+    ],
+    [
+     "Comets look like lazy tourists compared to your compounding pace."
+    ],
+    [
+     "Step twenty breaks one point six million miles per hour without breaking a sweat."
+    ],
+    [
+     "Solar wind parts around your shoulders like water in a rushing river."
+    ],
+    [
+     "Step twenty-one touches over three million miles per hour past the moon."
+    ],
+    [
+     "You step on lunar dust and leave a crater the size of a football stadium."
+    ],
+    [
+     "The moon's gravity tries to pull you back, but your speed is too immense."
+    ],
+    [
+     "And deep space was preparing for an unprecedented visitor."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "STEP 22",
+   "name": "Interplanetary Sprinter",
+   "short_hook": "SPRINTING ACROSS THE SOLAR SYSTEM",
+   "fact": "At step 23, speed exceeds 1% the speed of light.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Step twenty-two fires you across the solar system at six point five million miles per hour."
+    ],
+    [
+     "Mars appears on your left horizon as a rusty red dot for half a second."
+    ],
+    [
+     "Step twenty-three crosses thirteen million miles per hour, hitting one percent of light speed."
+    ],
+    [
+     "Special relativity whispers its first warning into the fabric of spacetime."
+    ],
+    [
+     "Your watch starts ticking slower relative to everyone back on Earth."
+    ],
+    [
+     "Step twenty-four doubles it to twenty-six million miles per hour past Jupiter."
+    ],
+    [
+     "The gas giant's magnificent storms streak into a single amber smear."
+    ],
+    [
+     "Step twenty-five hits fifty-two million miles per hour near Saturn's rings."
+    ],
+    [
+     "Ice crystals shatter into glittering stardust in your wake."
+    ],
+    [
+     "Step twenty-six reaches over one hundred million miles per hour past Uranus."
+    ],
+    [
+     "Sunlight begins to shift color due to relativistic Doppler blue-shifting."
+    ],
+    [
+     "Step twenty-seven crosses two hundred million miles per hour toward the Kuiper Belt."
+    ],
+    [
+     "Pluto is behind you before your brain registers its icy mountains."
+    ],
+    [
+     "You are now a living particle accelerator hurtling through the outer dark."
+    ],
+    [
+     "And the edge of the solar system was looming right ahead."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "STEP 28",
+   "name": "Relativistic Horizon",
+   "short_hook": "APPROACHING THE SPEED OF LIGHT",
+   "fact": "At step 29, speed exceeds 80% of light speed.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Step twenty-eight launches you at four hundred twenty million miles per hour."
+    ],
+    [
+     "You are now cruising at over sixty percent of the speed of light."
+    ],
+    [
+     "The stars ahead turn from white pinpricks into a brilliant sapphire headlight."
+    ],
+    [
+     "Behind you, the sun fades into a dull, invisible infrared ember."
+    ],
+    [
+     "Step twenty-nine pushes past eight hundred forty million miles per hour."
+    ],
+    [
+     "You are moving at ninety percent of the absolute cosmic speed limit."
+    ],
+    [
+     "Time dilates so heavily that decades pass on Earth with every single stride."
+    ],
+    [
+     "Your mass begins to climb rapidly according to Einstein's equations."
+    ],
+    [
+     "Step thirty hits one point six billion miles per hour, surpassing light itself."
+    ],
+    [
+     "Causality breaks down as you arrive at your destination before your light does."
+    ],
+    [
+     "You can see your own back from yesterday shining faintly in the distance."
+    ],
+    [
+     "The vacuum of interstellar space glows with fierce Cherenkov radiation."
+    ],
+    [
+     "Every atom in your running shoes screams under infinite relativistic strain."
+    ],
+    [
+     "You take one final breath as the universe bends around your ankles."
+    ],
+    [
+     "And the ultimate physical boundary was about to give way."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "STEP 31",
+   "name": "Infinite Energy Paradox",
+   "short_hook": "MASS BECOMES INFINITE AT LIGHT SPEED",
+   "fact": "Accelerating mass to light speed requires infinite energy.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Step thirty-one demands infinite kinetic energy from a pair of worn-out sneakers."
+    ],
+    [
+     "The universe's physics engine starts throwing critical error codes everywhere."
+    ],
+    [
+     "Your relativistic mass approaches infinity, threatening to form a micro black hole."
+    ],
+    [
+     "Space-time warps into a deep gravitational well directly beneath your left heel."
+    ],
+    [
+     "Distant galaxies bend inward like funnels drawn by a mad cosmic artist."
+    ],
+    [
+     "Light cannot escape your footsteps anymore; you leave black holes in your tracks."
+    ],
+    [
+     "Step thirty-two pushes past the Planck limit where distance loses all meaning."
+    ],
+    [
+     "You exist everywhere along your trajectory simultaneously in a quantum superposition."
+    ],
+    [
+     "Atoms in your body refuse to decide whether they are running or standing still."
+    ],
+    [
+     "The fabric of reality stretches like taut rubber about to snap in half."
+    ],
+    [
+     "Superclusters of galaxies swirl around your ankles like dust in a breeze."
+    ],
+    [
+     "You are no longer just a person; you are a fundamental physical anomaly."
+    ],
+    [
+     "The laws of thermodynamics are crying in a corner of the multiverse."
+    ],
+    [
+     "And the final threshold was waiting right behind the next stride."
+    ],
+    [
+     "Choose your path to resolve the infinite paradox."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "DOOR",
+   "name": "The Final Choice",
+   "short_hook": "CHOOSE YOUR FINAL REALITY DOOR",
+   "beat": "door",
+   "lines": [
+    [
+     "You have reached the absolute edge of physics where every doubling breaks reality."
+    ],
+    [
+     "Door A: Step into the cosmic vacuum and exceed the speed of light."
+    ],
+    [
+     "Door B: Stomp your feet on the ground and trigger a planetary shockwave."
+    ],
+    [
+     "You have ten seconds to make your definitive choice before the simulation resets."
+    ],
+    [
+     "Ten, nine, eight, seven, six, five, four, three, two, one."
+    ],
+    [
+     "Both endings are waiting for you right now in the Shorts on this channel."
+    ],
+    [
+     "Will you choose Door A or Door B to see how your story ends?"
+    ],
+    [
+     "Go click the Short and find out what happens when speed breaks the cosmos."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Next Scenario",
+   "lines": [
+    [
+     "That is how fast reality bends before infinite math shatters everything."
+    ],
+    [
+     "Next up: What If Everything You Touched Turned Instantly to Solid Gold."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}

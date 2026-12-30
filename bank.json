@@ -158,5 +158,15 @@
   "asset_id": 972133434,
   "size_mb": 140.6,
   "created_at": "2026-12-30T14:24:12Z"
+ },
+ {
+  "episode": 27,
+  "slug": "speed-doubles-every-step",
+  "title": "What If Your Speed Doubled Every Step Until Relativistic Physics Broke Reality",
+  "ep_dir": "episodes/ep27-speed-doubles-every-step",
+  "asset": "ep27-speed-doubles-every-step.tar.gz",
+  "asset_id": 972262852,
+  "size_mb": 136.0,
+  "created_at": "2026-12-30T14:50:41Z"
  }
 ]
