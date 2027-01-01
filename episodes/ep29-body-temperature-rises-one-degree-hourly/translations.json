@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Qué Pasa Cuando Tu Temperatura Corporal Sube un Grado Cada Hora",
+  "intro": "Para la hora 30, brillas más que la superficie del sol. Retrocede a la hora 1.",
+  "chapters": [
+   "Intro",
+   "La Primera Hora",
+   "El Punto de Sudor",
+   "El Punto de Ebullición",
+   "El Fundidor de Metales",
+   "El Aura de Plasma",
+   "El Horno Estelar",
+   "La Superficie Solar",
+   "El Umbral Final",
+   "Outro"
+  ]
+ },
+ "pt": {
+  "title": "O Que Acontece Quando Sua Temperatura Corporal Sobe um Grau por Hora",
+  "intro": "Na hora 30, você brilha mais que a superfície do sol. Volte para a hora 1.",
+  "chapters": [
+   "Intro",
+   "A Primeira Hora",
+   "O Ponto de Suor",
+   "O Ponto de Ebulição",
+   "O Fundidor de Metais",
+   "A Aura de Plasma",
+   "O Forno Estelar",
+   "A Superfície Solar",
+   "O Limite Final",
+   "Outro"
+  ]
+ },
+ "hi": {
+  "title": "Jab Aapke Sharir ka Tapman Har Ghante Ek Degree Badhe",
+  "intro": "30vein ghante tak, aap suraj ki satah se bhi jyada chamak rahe hain. Pehle ghante par wapas chalein.",
+  "chapters": [
+   "Intro",
+   "Pehla Ghanta",
+   "Paseene Ka Bindu",
+   "Ubalne Ka Bindu",
+   "Dhatu Pighalane Wala",
+   "Plasma Aura",
+   "Stellar Bhatti",
+   "Suraj Ki Satah",
+   "Antim Seema",
+   "Outro"
+  ]
+ },
+ "fr": {
+  "title": "Ce Qui Se Passe Quand Votre Température Corporelle Augmente d'un Degré par Heure",
+  "intro": "À l'heure 30, vous brillez plus que la surface du soleil. Retour à l'heure 1.",
+  "chapters": [
+   "Intro",
+   "La Première Heure",
+   "Le Point de Sueur",
+   "Le Point d'Ébullition",
+   "Le Fondeur de Métal",
+   "L'Aura de Plasma",
+   "Le Four Stellaire",
+   "La Surface Solaire",
+   "Le Seuil Final",
+   "Outro"
+  ]
+ },
+ "de": {
+  "title": "Was Passiert, Wenn Deine Körpertemperatur Jede Stunde Um Ein Grad Steigt",
+  "intro": "In Stunde 30 leuchtest du heller als die Sonnenoberfläche. Zurück zu Stunde 1.",
+  "chapters": [
+   "Intro",
+   "Die Erste Stunde",
+   "Der Schwitzpunkt",
+   "Der Siedepunkt",
+   "Der Metallschmelzer",
+   "Die Plasma-Aura",
+   "Der Sternenofen",
+   "Die Sonnenoberfläche",
+   "Die Endgültige Schwelle",
+   "Outro"
+  ]
+ }
+}

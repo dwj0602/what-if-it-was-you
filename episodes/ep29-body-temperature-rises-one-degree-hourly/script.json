@@ -1,0 +1,527 @@
+{
+ "episode": 29,
+ "slug": "body-temperature-rises-one-degree-hourly",
+ "topic": "What If Your Body Temperature Rose One Degree Every Single Hour",
+ "title": "What Happens When Your Body Temperature Rises One Degree Every Hour",
+ "short_kicker": "MELTING PAST THE SUN",
+ "next_topic": "What If Your Shadow Gained Free Will and Began Acting Out",
+ "shorts": [
+  "c1",
+  "c3",
+  "c5",
+  "c6"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "MELTING",
+  "left_label": "HOUR 1",
+  "right_label": "HOUR 30"
+ },
+ "doors": {
+  "A": {
+   "label": "Jump into liquid nitrogen",
+   "title": "How I Survived Absolute Zero Body Heat",
+   "lines": [
+    [
+     "You picked Door A: jumping headfirst into a pool of liquid nitrogen at minus three hundred twenty degrees."
+    ],
+    [
+     "The thermal shock instantly flash-freezes your external skin layers while your internal core is still hotter than a blowtorch."
+    ],
+    [
+     "Ice crystals needle through every cellular membrane, causing your limbs to shatter like fragile glass ornaments on impact."
+    ],
+    [
+     "Yet the core heat vaporizes the nitrogen around you into a protective, tumbling cushion of insulating gas."
+    ],
+    [
+     "You bounce across the tank floor like a sizzling drop of water on a scorching hot iron skillet."
+    ],
+    [
+     "Miraculously, the freezing equilibrium cancels the fever, leaving you shivering in a block of ice."
+    ],
+    [
+     "But as the ice melts, you realize your pulse has stopped ticking entirely."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Step inside a vacuum chamber",
+   "title": "Why a Vacuum Chamber Couldn't Cool My Fever",
+   "lines": [
+    [
+     "You picked Door B: sealing yourself inside a heavy industrial vacuum chamber to cut off all ambient air."
+    ],
+    [
+     "With zero air molecules around you, conduction and convection vanish instantly from your blistering frame."
+    ],
+    [
+     "Your sweat flashes into instant steam before it can even form a droplet on your glowing forearm."
+    ],
+    [
+     "Without air to carry heat away, thermal radiation is your only exit route as you glow bright cherry red."
+    ],
+    [
+     "The chamber walls begin to buckle and warp as your body radiates the raw energy of a miniature star."
+    ],
+    [
+     "You are now emitting fifty thousand watts of pure infrared light, illuminating the laboratory from the inside."
+    ],
+    [
+     "Then the steel viewport melts clean through, and the outside air rushes back with catastrophic fury."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By Hour 30, you are glowing brighter than the surface of the sun."
+    ],
+    [
+     "Rewind to Hour 1."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "HOUR 1",
+   "name": "The First Degree",
+   "short_hook": "YOUR FIRST FEVER DEGREE",
+   "fact": "Normal human core body temperature is 37 degrees Celsius.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Hour one of your temperature rising one degree every single hour starts right now at thirty-eight degrees."
+    ],
+    [
+     "You feel a mild tickle in your throat, like you just drank a slightly too warm cup of tea."
+    ],
+    [
+     "Your fitness tracker sends a polite notification suggesting you take a breather from your desk chair."
+    ],
+    [
+     "Normal human core temperature is thirty-seven degrees Celsius, but you are already charting new ground."
+    ],
+    [
+     "You strip off your heavy woolen sweater because the office suddenly feels stuffy and airless."
+    ],
+    [
+     "Co-workers glance over as you adjust the thermostat down to a freezing sixteen degrees."
+    ],
+    [
+     "Sweat begins to bead gently across your forehead as your internal engine ticks upward."
+    ],
+    [
+     "Biology textbooks say a one-degree bump is just a mild immune response to an invisible invader."
+    ],
+    [
+     "Except there is no virus in your blood, only an unyielding and relentless thermal escalation."
+    ],
+    [
+     "Your heart rate speeds up by ten beats per minute to pump blood faster through your expanding veins."
+    ],
+    [
+     "You grab an ice-cold can of soda from the office vending machine and press it against your neck."
+    ],
+    [
+     "The aluminum can hisses softly and the liquid inside instantly boils into a mini geyser of gas."
+    ],
+    [
+     "You stare at the sticky soda explosion on your desk with sudden, mounting dread."
+    ],
+    [
+     "Because the clock on the wall clicks over to sixty minutes, and the temperature ticks up again."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "HOUR 5",
+   "name": "The Sweating Point",
+   "short_hook": "FIVE DEGREES HOTTER",
+   "fact": "Human sweat glands can produce up to 14 liters of fluid per day.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Hour five brings your body temperature to forty-two degrees, matching the threshold of severe heatstroke."
+    ],
+    [
+     "Your shirt is completely drenched, clinging to your chest like a second skin made of wet paper."
+    ],
+    [
+     "Human sweat glands can produce up to fourteen liters of fluid daily when pushed to the absolute limit."
+    ],
+    [
+     "You are currently testing that biological limit all by yourself in the middle of a Tuesday afternoon."
+    ],
+    [
+     "Every breath you exhale feels like standing directly in front of an open bakery oven door."
+    ],
+    [
+     "People around you are backing away slowly, noticing the literal heatwaves shimmering off your shoulders."
+    ],
+    [
+     "You sprint toward the breakroom refrigerator and shove your entire head into the freezer compartment."
+    ],
+    [
+     "The frost inside flash-melts into a thick cloud of dense fog the second your hair brushes the shelves."
+    ],
+    [
+     "Frozen fish sticks in the back begin to thaw, sizzle, and fry in their own cardboard packaging."
+    ],
+    [
+     "Your skin is hot enough to bake raw cookie dough placed gently on your forearm in three minutes."
+    ],
+    [
+     "You panic and pull your head out, leaving a smoking silhouette burned into the freezer frost."
+    ],
+    [
+     "Your internal thermostat refuses to listen to reason, marching steadily toward the next inevitable milestone."
+    ],
+    [
+     "The kitchen smoke detector lets out a sharp, ear-piercing shriek right above your scorched head."
+    ],
+    [
+     "And then the building's emergency sprinkler system activates directly over your sizzling frame."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "HOUR 10",
+   "name": "The Boiling Point",
+   "short_hook": "BOILING WATER INSIDE YOU",
+   "fact": "Water boils at 100 degrees Celsius at standard atmospheric pressure.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Hour ten pushes your core temperature to forty-seven degrees, well past the limits of human survival."
+    ],
+    [
+     "Water normally boils at one hundred degrees Celsius, but your blood pressure is keeping things stable for now."
+    ],
+    [
+     "Your cells are experiencing hyperthermic shock, vibrating so violently that chemical bonds begin to groan."
+    ],
+    [
+     "You leap into the outdoor municipal fountain to escape your own unbearable internal radiator."
+    ],
+    [
+     "The moment your ankles touch the water, a violent ring of boiling bubbles erupts around your sneakers."
+    ],
+    [
+     "Within five seconds, the entire fountain is rolling at a violent, roaring boil from your ankles down."
+    ],
+    [
+     "Startled koi fish leap desperately out of the scalding water and flop onto the surrounding concrete grass."
+    ],
+    [
+     "You stumble out of the bubbling basin, leaving a trail of smoking footprints on the dry pavement."
+    ],
+    [
+     "Your shoes have melted completely, fusing your socks directly to the soles of your blistered feet."
+    ],
+    [
+     "Passersby drop their shopping bags and stare in absolute terror at the steam venting from your ears."
+    ],
+    [
+     "You try to scream for help, but your vocal cords are so dry they crack like brittle dry twigs."
+    ],
+    [
+     "Emergency services dispatch a hazardous materials team because your thermal signature looks like a wildfire."
+    ],
+    [
+     "Firefighters pull up with hoses, but you know water won't even scratch this level of heat."
+    ],
+    [
+     "Because the clock strikes eleven, and your internal furnace demands another terrifying degree."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "HOUR 15",
+   "name": "The Metal Melter",
+   "short_hook": "MELTING METAL WITH BARE HANDS",
+   "fact": "Aluminum melts at 660 degrees Celsius under standard conditions.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Hour fifteen brings your body temperature to fifty-two degrees, turning your touch into a dangerous weapon."
+    ],
+    [
+     "Aluminum melts at six hundred sixty degrees Celsius, and you are getting dangerously close to that territory."
+    ],
+    [
+     "You grab the metal door handle of an ambulance, and it instantly turns into a puddle of grey slush."
+    ],
+    [
+     "Paramedics drop their medical kits as the steel latches slump downward like hot wax on a candle."
+    ],
+    [
+     "Try it right now. Rub your hands together fast. Feel that tiny bit of friction heat? Multiply that by a million."
+    ],
+    [
+     "Pause. Three seconds. That is the microscopic scale of what your cellular mitochondria are doing right now."
+    ],
+    [
+     "Your body is no longer a biological organism; it is a walking industrial foundry operating without permits."
+    ],
+    [
+     "Air molecules touching your skin instantly ionize, surrounding you in a faint, crackling blue corona."
+    ],
+    [
+     "GPS satellites above are picking up an anomalous thermal hotspot sitting right on Fifth Avenue."
+    ],
+    [
+     "Pigeons flying too close to your head drop out of the sky like roasted marshmallows."
+    ],
+    [
+     "You try to sit on a park bench, but the wooden slats burst into spontaneous yellow flames beneath you."
+    ],
+    [
+     "The police form a wide perimeter, unsure whether to treat you as a medical patient or a meteor."
+    ],
+    [
+     "Your watch melts off your wrist, dripping glowing liquid gold onto the smoking asphalt below."
+    ],
+    [
+     "You take another staggering step forward as the hour hand clicks to sixteen, and the air ignites."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "HOUR 20",
+   "name": "The Plasma Aura",
+   "short_hook": "GLOWING IN PLASMA FIRE",
+   "fact": "The human body is 60 percent water, which instantly vaporizes at this stage.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Hour twenty hits fifty-seven degrees of core fever, transforming your silhouette into a blazing torch."
+    ],
+    [
+     "The human body is sixty percent water, but that liquid is now superheated steam under immense pressure."
+    ],
+    [
+     "Your skin doesn't bleed when you graze it; it vents high-pressure jets of invisible thermal vapor."
+    ],
+    [
+     "The asphalt beneath your bare feet turns into molten lava glass with every single heavy step."
+    ],
+    [
+     "Streetlights within twenty feet flicker, pop, and shatter as your electromagnetic radiation overloads them."
+    ],
+    [
+     "Helicopters from local news stations hover overhead, broadcasting your fiery march live across the nation."
+    ],
+    [
+     "Scientists at physics labs are frantically recalculating the laws of thermodynamics on live television."
+    ],
+    [
+     "You are radiating three thousand watts of infrared energy, like a commercial kitchen broiler on maximum."
+    ],
+    [
+     "Trees lining the sidewalk curl their leaves inward and burst into dry, spontaneous combustion."
+    ],
+    [
+     "You leave behind glowing, foot-deep craters in the road where the very rocks have vaporized away."
+    ],
+    [
+     "Your clothes vanished hours ago, replaced entirely by a swirling sheath of ionized plasma gas."
+    ],
+    [
+     "People watching from high-rise office windows pull their blinds shut against the blinding glare."
+    ],
+    [
+     "You feel surprisingly light, as if gravity is losing its grip on your superheated, buoyant form."
+    ],
+    [
+     "The digital clock tower ahead reads hour twenty-one, and your fever crosses into the impossible."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "HOUR 25",
+   "name": "The Stellar Furnace",
+   "short_hook": "HOTTER THAN A KILN",
+   "fact": "A blacksmith's forging kiln reaches around 1,300 degrees Celsius.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Hour twenty-five brings your temperature to sixty-two degrees, matching the core of an industrial kiln."
+    ],
+    [
+     "A blacksmith's forging kiln reaches thirteen hundred degrees, and you have officially surpassed that heat."
+    ],
+    [
+     "Iron beams in nearby bridge structures soften, bend, and groan under the weight of your presence."
+    ],
+    [
+     "You are no longer walking on the ground; you are hovering on a cushion of your own repelling plasma."
+    ],
+    [
+     "Cars parked along the curb have their windshields bubble, craze, and melt into flat puddles of glass."
+    ],
+    [
+     "Radio communications for miles around are completely jammed by the fierce electromagnetic static you emit."
+    ],
+    [
+     "You look down at your hands and see through them, your bones glowing like white-hot tungsten filaments."
+    ],
+    [
+     "The air molecules around you are splitting apart, creating the distinct sharp smell of ozone and lightning."
+    ],
+    [
+     "A flock of geese flying overhead vanishes in a sudden puff of feathery smoke as they clip your aura."
+    ],
+    [
+     "Geologists report localized tremors as the bedrock beneath your feet begins to melt into liquid magma."
+    ],
+    [
+     "You try to close your eyes, but your eyelids are translucent curtains of blinding white light."
+    ],
+    [
+     "Every living thing within a city block has retreated indoors to escape the oppressive, baking radiation."
+    ],
+    [
+     "You are a walking star dropped straight into the middle of a quiet metropolitan downtown area."
+    ],
+    [
+     "And the clock rolls over to hour twenty-six, pushing your temperature toward the surface of the sun."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "HOUR 28",
+   "name": "The Solar Surface",
+   "short_hook": "SURFACE OF THE SUN HEAT",
+   "fact": "The sun's photosphere reaches a scorching 5,500 degrees Celsius.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Hour twenty-eight catapults your core temperature to sixty-five degrees, matching the sun's outer layer."
+    ],
+    [
+     "The sun's photosphere reaches a scorching fifty-five hundred degrees Celsius, and you match it degree for degree."
+    ],
+    [
+     "Concrete sidewalks for three blocks in every direction flash-boil into glowing, bubbling green obsidian."
+    ],
+    [
+     "Skyscrapers tower above you, their glass exterior panels shattering inward from the extreme thermal gradient."
+    ],
+    [
+     "You are emitting enough raw energy to power a small European nation for an entire calendar year."
+    ],
+    [
+     "Fighter jets scramble from a nearby military base, only to melt their nose cones from miles away."
+    ],
+    [
+     "You rise three feet off the pavement, lifted entirely by the ferocious thermal updraft of your own body."
+    ],
+    [
+     "Gravity seems like a distant memory as your mass converts into pure, radiant thermal pressure."
+    ],
+    [
+     "The atmosphere itself is bending light around you like a colossal gravitational lens in deep space."
+    ],
+    [
+     "Traffic lights, mailboxes, and fire hydrants evaporate into glowing clouds of ionized metal vapor."
+    ],
+    [
+     "You are no longer a person trapped in a fever; you are an astronomical anomaly burning through reality."
+    ],
+    [
+     "Satellites in low Earth orbit ping NORAD with emergency alerts about an unregistered nuclear event."
+    ],
+    [
+     "The air turns into a blinding wall of white plasma fire that strips paint off buildings instantly."
+    ],
+    [
+     "Only two hours remain until the ultimate threshold, and your temperature ticks up once again."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "HOUR 30",
+   "name": "The Final Threshold",
+   "short_hook": "FINAL CHOICE AT SUN HEAT",
+   "beat": "door",
+   "fact": "Absolute hot is the upper limit of temperature at 1.41 times 10 to the 32nd power Kelvin.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Hour thirty reaches sixty-seven degrees of core fever, pushing you past the boundary of atomic matter."
+    ],
+    [
+     "Absolute hot is the upper limit of temperature at fourteen nonillion Kelvin, where physics breaks down."
+    ],
+    [
+     "Your physical body has completely transitioned into a self-sustaining sphere of pure, blinding plasma energy."
+    ],
+    [
+     "You hover ten stories above the melted crater of downtown, casting shadows across entire neighborhoods."
+    ],
+    [
+     "Every thermometer on the planet has pegged its needle against the maximum stop and snapped off."
+    ],
+    [
+     "You have ten seconds before your thermal expansion triggers a localized vacuum collapse in the sky."
+    ],
+    [
+     "You must choose your final containment strategy before the universe reboots your coordinates entirely."
+    ],
+    [
+     "You have 10 seconds. Choose your path now."
+    ],
+    [
+     "Choose Door A to jump into liquid nitrogen, or Door B to seal yourself inside a vacuum chamber."
+    ],
+    [
+     "Both endings are waiting for you right now in the Shorts on this channel, Door A and Door B."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Outro",
+   "lines": [
+    [
+     "That is how far reality bends before the fever consumes the math."
+    ],
+    [
+     "Next up: What If Your Shadow Gained Free Will and Began Acting Out."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}
