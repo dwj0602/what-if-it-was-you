@@ -1,0 +1,577 @@
+{
+ "episode": 28,
+ "slug": "touch-turns-objects-to-gold",
+ "topic": "What If Everything You Touched Turned Instantly to Solid Gold",
+ "title": "What If Your Touch Turned Everything to Gold Until Earth Crumbled",
+ "short_kicker": "THE MODERN MIDAS CURSE",
+ "next_topic": "What If Your Body Temperature Rose One Degree Every Single Hour",
+ "shorts": [
+  "c1",
+  "c3",
+  "c5",
+  "c7"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "GOLD",
+  "left_label": "DAY 1",
+  "right_label": "DAY 30"
+ },
+ "auto_thumb_beats": [
+  {
+   "badge": "DAY 3",
+   "headline": "SMARTPHONE TO BULLION",
+   "theme": "gold",
+   "pose": "shocked",
+   "expression": "shocked",
+   "prop": "phone"
+  },
+  {
+   "badge": "DAY 14",
+   "headline": "CARS INTO STATUES",
+   "theme": "city",
+   "pose": "run",
+   "expression": "determined",
+   "prop": "car"
+  },
+  {
+   "badge": "DAY 30",
+   "headline": "EARTH CORE COLLAPSE",
+   "theme": "lab",
+   "pose": "flex",
+   "expression": "hero",
+   "prop": "clock"
+  }
+ ],
+ "doors": {
+  "A": {
+   "label": "Anchor to the seafloor",
+   "title": "Why Touching the Ocean Floor Turned the Pacific into Bullion",
+   "lines": [
+    [
+     "You picked Door A: anchor yourself directly to the deep ocean floor."
+    ],
+    [
+     "Your bare fingers meet the abyssal sediment and basalt crust."
+    ],
+    [
+     "In a fraction of a second, thousands of square miles of ocean bed crystallize into 19.3-gram-per-cubic-centimeter solid gold."
+    ],
+    [
+     "The displacement sends a towering megatsunami racing toward every coastal continent on Earth."
+    ],
+    [
+     "Sea levels surge three hundred feet in hours as displacement physics rewrite coastlines."
+    ],
+    [
+     "Ships drop out of the sky as water turns into a rigid, glittering metallic plain."
+    ],
+    [
+     "You stand alone on a continent-sized golden shelf, completely unable to swim home."
+    ],
+    [
+     "And the tide of metal was only beginning its crawl up the continental shelf."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Launch into orbit",
+   "title": "What Happens When You Touch a Rocket Ship in Outer Space",
+   "lines": [
+    [
+     "You picked Door B: strap into a spacesuit and launch yourself into low Earth orbit."
+    ],
+    [
+     "You float outside the airlock and tap the hull of the International Space Station with a gloved finger."
+    ],
+    [
+     "Except your glove has a microscopic tear right at the index fingertip."
+    ],
+    [
+     "The aluminum alloy structure flashes instantly into dead-weight 24-karat gold."
+    ],
+    [
+     "The station's orbital mass multiplies by nearly seven times in a single heartbeat."
+    ],
+    [
+     "Orbital mechanics fail instantly as gravity drags the hyper-dense golden mass down into the atmosphere."
+    ],
+    [
+     "A brilliant streak of golden fire lights up the night sky across the entire planet."
+    ],
+    [
+     "And your golden spacesuit is currently leading the fiery descent back home."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By Day 30, you accidentally flick a city bus into planetary orbit."
+    ],
+    [
+     "Rewind to Day 1."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "DAY 1",
+   "name": "Morning Coffee",
+   "short_hook": "YOUR COFFEE CUP BECOMES BULLION",
+   "fact": "Gold has a density of 19.32 grams per cubic centimeter.",
+   "fact_at": 5,
+   "lines": [
+    [
+     "When everything you touch turns to solid gold on Day 1, morning starts expensive."
+    ],
+    [
+     "You roll out of bed and your bare heel brushes your cotton bedsheet."
+    ],
+    [
+     "The fabric instantly hardens into gleaming, heavy 24-karat metallic folds."
+    ],
+    [
+     "You stumble toward the kitchen and grab your ceramic coffee mug."
+    ],
+    [
+     "It shatters into a solid lump of heavy bullion that weighs nearly two pounds."
+    ],
+    [
+     "Gold is nineteen times denser than water, and your grip is suddenly terrifying."
+    ],
+    [
+     "You try to wash your face, but the porcelain sink crystallizes on contact."
+    ],
+    [
+     "Water stops flowing as the pipes inside the wall turn into rigid gold bars."
+    ],
+    [
+     "Your phone screen registers your thumbprint and fuses into an unbreakable gold brick."
+    ],
+    [
+     "Notification lights flash behind a solid golden pane of precious metal."
+    ],
+    [
+     "You step outside in socks, and the welcome mat turns into a heavy gold tile."
+    ],
+    [
+     "Neighbors stare as you walk down the sidewalk leaving golden footprints behind."
+    ],
+    [
+     "Every step requires lifting an extra forty pounds of unexpected metallic weight."
+    ],
+    [
+     "You reach for the nearest park bench to steady your shaking legs."
+    ],
+    [
+     "And the wooden slats vanish beneath a shimmering cascade of liquid gold hardening fast."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 3",
+   "name": "Subway Chaos",
+   "short_hook": "TURNING A SUBWAY CAR INTO GOLD",
+   "fact": "Pure gold is extremely soft and can be beaten into thin sheets.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "By Day 3, navigating public transit with a golden touch becomes an extreme sport."
+    ],
+    [
+     "You swipe your transit card, but the entire turnstile snaps into solid gold."
+    ],
+    [
+     "Commuters gasp as you step backward and brush against a metal handrail."
+    ],
+    [
+     "The railing transmutes instantly, sending a golden wave down the platform stairs."
+    ],
+    [
+     "A subway train screeches to a halt right in front of your panicked eyes."
+    ],
+    [
+     "You scramble through the sliding doors and grab the overhead strap for balance."
+    ],
+    [
+     "The rubberized strap turns rigid, anchoring your hand to the ceiling beam."
+    ],
+    [
+     "Panic sets in as the entire passenger car begins a heavy, metallic transformation."
+    ],
+    [
+     "Seats, windows, and luggage racks ripple outward in a wave of yellow sheen."
+    ],
+    [
+     "The brakes scream as the train's weight triples due to the dense new metal."
+    ],
+    [
+     "Sparks fly from the rails as the wheels struggle to grip the golden tracks."
+    ],
+    [
+     "You wrench your hand free, tearing your sleeve off to stop the spread."
+    ],
+    [
+     "Passengers scramble toward the back door as the carriage floors turn to bullion."
+    ],
+    [
+     "You jump out at the next station just as the entire train locks solid."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 7",
+   "name": "Financial Markets",
+   "short_hook": "CRASHING THE GLOBAL ECONOMY INSTANTLY",
+   "fact": "All the gold ever mined fits into an Olympic swimming pool.",
+   "fact_at": 6,
+   "lines": [
+    [
+     "By Day 7, your accidental golden touch begins crashing global commodities markets."
+    ],
+    [
+     "You walk into a local bank to explain your bizarre new physical condition."
+    ],
+    [
+     "The glass teller window turns into solid gold the moment you tap it."
+    ],
+    [
+     "Security guards rush forward, but their batons turn into heavy golden rods."
+    ],
+    [
+     "Every coin, vault door, and ATM in the building crystallizes on contact."
+    ],
+    [
+     "Financial news networks broadcast live footage of your chaotic walk downtown."
+    ],
+    [
+     "Global gold prices plummet from two thousand dollars an ounce to pennies."
+    ],
+    [
+     "Traders panic as you accidentally brush against a stock exchange ticker pole."
+    ],
+    [
+     "The entire building's structural beams start turning into soft, useless bullion."
+    ],
+    [
+     "Engineers realize pure gold lacks the tensile strength to hold up skyscrapers."
+    ],
+    [
+     "Buildings around you begin sagging under their own newly multiplied weight."
+    ],
+    [
+     "You try to hail a taxi, but your fingertips graze the passenger door handle."
+    ],
+    [
+     "The cab freezes into a gleaming art piece parked squarely in traffic."
+    ],
+    [
+     "Sirens wail in the distance as authorities realize you are walking bullion."
+    ],
+    [
+     "And the sidewalk beneath your sneakers is about to give you a very bumpy ride."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 14",
+   "name": "Ecosystem Collapse",
+   "short_hook": "TURNING FORESTS INTO GOLDEN STATUES",
+   "fact": "Gold does not rust or corrode because it is a noble metal.",
+   "fact_at": 5,
+   "lines": [
+    [
+     "By Day 14, escaping civilization into the wilderness only accelerates the planetary crisis."
+    ],
+    [
+     "You hike out to a remote national park to avoid touching human infrastructure."
+    ],
+    [
+     "You brush past a towering oak tree to clear a narrow forest trail."
+    ],
+    [
+     "The bark, leaves, and deep root system flash instantly into solid gold."
+    ],
+    [
+     "Forest wildlife scatters as a golden grove replaces the living canopy."
+    ],
+    [
+     "A curious deer trots up and nuzzles your extended, bare leather glove."
+    ],
+    [
+     "The magnificent animal freezes mid-stride into a priceless metallic monument."
+    ],
+    [
+     "You sprint away in terror, your running shoes transforming the dirt path."
+    ],
+    [
+     "Soil minerals and moisture crystallize into a continuous golden crust."
+    ],
+    [
+     "Rivers stop flowing as the water molecules snap into a rigid lattice."
+    ],
+    [
+     "Fish trapped in mid-stream turn into glittering prehistoric jewelry."
+    ],
+    [
+     "Birds flying overhead drop like stones when your stray shadow clips a feather."
+    ],
+    [
+     "The entire biosphere is being paved over with inert precious metal."
+    ],
+    [
+     "You climb a rocky cliffside to get away from the spreading metallic tide."
+    ],
+    [
+     "And the mountain stone beneath your fingertips is beginning to warm up."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DAY 18",
+   "name": "Atmospheric Friction",
+   "short_hook": "THE AIR AROUND YOU TURNS TO DUST",
+   "fact": "Gold is so malleable that one gram can be drawn into a wire two kilometers long.",
+   "fact_at": 7,
+   "lines": [
+    [
+     "By Day 18, the air molecules themselves begin interacting with your curse."
+    ],
+    [
+     "Every breath you exhale turns moisture droplets into floating gold dust."
+    ],
+    [
+     "A glittering cloud of micro-particles follows you everywhere you walk."
+    ],
+    [
+     "Passing clouds turn into heavy golden hail that crashes into the ground."
+    ],
+    [
+     "Aircraft flying overhead lose engine power as intake air turns to metal."
+    ],
+    [
+     "Commercial jets drop out of the sky like weighted ceramic ducks."
+    ],
+    [
+     "You wear thick hazmat suits, but the rubber seals turn brittle on contact."
+    ],
+    [
+     "Oxygen tanks crystallize in your hands before you can even breathe."
+    ],
+    [
+     "You are forced to run constantly so you never stay in one air pocket too long."
+    ],
+    [
+     "The ground beneath your feet transforms faster than you can sprint away."
+    ],
+    [
+     "Entire neighborhoods sink into dense, heavy golden foundations."
+    ],
+    [
+     "Geologists watch seismographs spike as local gravity warps around you."
+    ],
+    [
+     "The planetary crust is groaning under the unprecedented density shift."
+    ],
+    [
+     "You reach out toward a hovering news helicopter to beg for rescue."
+    ],
+    [
+     "And the rotor blades slice through your golden aura with terrifying results."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 21",
+   "name": "Planetary Weight",
+   "short_hook": "EARTH IS LOSING ITS ORBITAL BALANCE",
+   "fact": "Earth weighs approximately 5.97 sextillion metric tons.",
+   "fact_at": 6,
+   "lines": [
+    [
+     "By Day 21, your continuous transmutation starts shifting Earth's mass distribution."
+    ],
+    [
+     "A continent's worth of crust has now been converted into heavy gold."
+    ],
+    [
+     "Tidal forces shift wildly as the oceans develop dense metallic patches."
+    ],
+    [
+     "Satellites in orbit detect a distinct gravitational wobble in Earth's spin."
+    ],
+    [
+     "The planet is becoming dangerously heavy on one specific hemisphere."
+    ],
+    [
+     "Volcanoes erupt as displaced magma chambers hit newly formed metal veins."
+    ],
+    [
+     "Cities sink hundreds of feet into the earth as their foundations turn to bullion."
+    ],
+    [
+     "You cannot touch anything without causing local tectonic disasters."
+    ],
+    [
+     "Military jets track your coordinates across the Pacific coastline."
+    ],
+    [
+     "An aircraft carrier approaches to evacuate you from a sinking island."
+    ],
+    [
+     "You leap onto the steel deck, and the entire warship freezes in place."
+    ],
+    [
+     "Four thousand sailors watch in awe as their floating fortress turns to gold."
+    ],
+    [
+     "The ship instantly loses buoyancy and plunges straight to the ocean floor."
+    ],
+    [
+     "You swim upward through the freezing water, turning every wave into bullion."
+    ],
+    [
+     "And the ocean floor below is rising up to meet your sinking boots."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DAY 25",
+   "name": "Continental Shift",
+   "short_hook": "PACIFIC OCEAN BECOMES A GOLD SHEET",
+   "fact": "Gold melts at 1,064 degrees Celsius.",
+   "fact_at": 5,
+   "lines": [
+    [
+     "By Day 25, entire oceans are crystallizing into solid golden plains."
+    ],
+    [
+     "You tread water in the middle of the Pacific, but the sea turns hard."
+    ],
+    [
+     "Billions of gallons of saltwater solidify into a glittering yellow desert."
+    ],
+    [
+     "Tectonic plates fracture beneath the sudden weight of millions of tons of metal."
+    ],
+    [
+     "Earthquakes ripple across the Pacific Rim with unprecedented fury."
+    ],
+    [
+     "Skyscrapers in Tokyo and Los Angeles sway and snap like dry twigs."
+    ],
+    [
+     "You run across the newly minted golden ocean toward the horizon."
+    ],
+    [
+     "Every footprint sinks inches into the heavy, malleable metal crust."
+    ],
+    [
+     "Weather patterns break down as evaporation stops across the frozen seas."
+    ],
+    [
+     "Hurricanes dissipate into dry winds blowing over endless bullion."
+    ],
+    [
+     "Humanity watches from space stations as the blue planet turns yellow."
+    ],
+    [
+     "You are the center of a massive global extinction event made of wealth."
+    ],
+    [
+     "Governments launch remote probes to neutralize your radioactive-like curse."
+    ],
+    [
+     "A robotic drone fires a tether toward your shoulder to hoist you up."
+    ],
+    [
+     "The tether touches your glove, and the entire drone becomes a golden dart."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "DAY 30",
+   "name": "Core Collapse",
+   "short_hook": "THE EARTH'S CORE TURNS TO GOLD",
+   "beat": "door",
+   "fact": "Earth's core is mostly molten iron and nickel under extreme pressure.",
+   "fact_at": 6,
+   "lines": [
+    [
+     "By Day 30, your golden touch reaches all the way down to Earth's core."
+    ],
+    [
+     "The deep subterranean pressure channels your transmutation through fault lines."
+    ],
+    [
+     "Molten iron at the center of the planet flashes into molten gold."
+    ],
+    [
+     "Earth's magnetic field collapses as the liquid dynamo freezes solid."
+    ],
+    [
+     "Solar radiation strips away the atmosphere across the sunlit hemisphere."
+    ],
+    [
+     "You stand on a continent-sized golden platform staring up at the stars."
+    ],
+    [
+     "The entire planet is now a lopsided, golden ornament drifting in space."
+    ],
+    [
+     "You have ten seconds to make your final choice before gravity snaps."
+    ],
+    [
+     "Ten. Nine. Eight. Seven. Six. Five. Four. Three. Two. One."
+    ],
+    [
+     "Choose your path in the native Shorts on this channel: Door A or Door B."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Outro",
+   "lines": [
+    [
+     "That is how far reality bends before solid gold breaks the universe."
+    ],
+    [
+     "Next up: What If Your Body Temperature Rose One Degree Every Single Hour."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}

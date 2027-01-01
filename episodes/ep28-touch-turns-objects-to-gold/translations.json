@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "¿Qué pasaría si todo lo que tocaras se convirtiera en oro?",
+  "intro": "Para el día 30, lanzas un autobús urbano a órbita planetaria. Retrocede al Día 1.",
+  "chapters": [
+   "INTRO",
+   "Día 1: Tu taza de café se convierte en lingote",
+   "Día 3: Convertir un vagón de metro en oro",
+   "Día 7: Colapsando la economía global al instante",
+   "Día 14: Transformando bosques en estatuas doradas",
+   "Día 18: El aire a tu alrededor se convierte en polvo",
+   "Día 21: La Tierra pierde su equilibrio orbital",
+   "Día 25: El Océano Pacífico se convierte en una hoja de oro",
+   "Día 30: El núcleo de la Tierra se convierte en oro",
+   "SIGUIENTE"
+  ]
+ },
+ "pt": {
+  "title": "E Se Tudo Que Você Tocasse Virasse Ouro Instantaneamente",
+  "intro": "No Dia 30, você arremessa um ônibus urbano em órbita. Volte para o Dia 1.",
+  "chapters": [
+   "INTRO",
+   "Dia 1: Sua xícara de café vira lingote",
+   "Dia 3: Transformando um vagão de metrô em ouro",
+   "Dia 7: Colapsando a economia global instantaneamente",
+   "Dia 14: Transformando florestas em estatuas de ouro",
+   "Dia 18: O ar ao seu redor vira poeira",
+   "Dia 21: A Terra perde seu equilíbrio orbital",
+   "Dia 25: O Oceano Pacífico vira uma folha de ouro",
+   "Dia 30: O núcleo da Terra vira ouro",
+   "PRÓXIMO"
+  ]
+ },
+ "hi": {
+  "title": "What If Everything You Touched Turned Instantly to Solid Gold",
+  "intro": "दिन 30 तक, आप एक सिटी बस को कक्षा में फेंक देते हैं। दिन 1 पर वापस जाएं।",
+  "chapters": [
+   "INTRO",
+   "दिन 1: आपकी कॉफी का कप बुलियन बन जाता है",
+   "दिन 3: सबवे कार को सोने में बदलना",
+   "दिन 7: वैश्विक अर्थव्यवस्था को तुरंत क्रash करना",
+   "दिन 14: जंगलों को सोने की मूर्तियों में बदलना",
+   "दिन 18: आपके आस-पास की हवा धूल बन जाती है",
+   "दिन 21: पृथ्वी अपना कक्षीय संतुलन खो रही है",
+   "दिन 25: प्रशांत महासागर सोने की चादर बन जाता है",
+   "दिन 30: पृथ्वी का कोर सोने में बदल जाता है",
+   "NEXT"
+  ]
+ },
+ "fr": {
+  "title": "Et Si Tout Ce Que Tu Touches Se Transformait En Or Massif",
+  "intro": "Au 30e jour, tu propulses un bus en orbite. Retour au 1er jour.",
+  "chapters": [
+   "INTRO",
+   "Jour 1 : Ta tasse de café devient un lingot",
+   "Jour 3 : Transformer une rame de métro en or",
+   "Jour 7 : Effondrer l'économie mondiale instantanément",
+   "Jour 14 : Transformer des forêts en statues dorées",
+   "Jour 18 : L'air autour de toi devient de la poussière",
+   "Jour 21 : La Terre perd son équilibre orbital",
+   "Jour 25 : L'océan Pacifique devient une feuille d'or",
+   "Jour 30 : Le noyau de la Terre se transforme en or",
+   "SUIVANT"
+  ]
+ },
+ "de": {
+  "title": "Was Wäre Wenn Alles Was Du Berührst Zu Gold Wird",
+  "intro": "An Tag 30 katapultierst du einen Stadtbus in den Orbit. Zurück zu Tag 1.",
+  "chapters": [
+   "INTRO",
+   "Tag 1: Deine Kaffeetasse wird zu Barrengold",
+   "Tag 3: Einen U-Bahn-Wagen in Gold verwandeln",
+   "Tag 7: Die Weltwirtschaft sofort zum Kollabieren bringen",
+   "Tag 14: Wälder in goldene Statuen verwandeln",
+   "Tag 18: Die Luft um dich herum wird zu Staub",
+   "Tag 21: Die Erde verliert ihr orbitales Gleichgewicht",
+   "Tag 25: Der Pazifische Ozean wird zu Goldblech",
+   "Tag 30: Der Erdkern verwandelt sich in Gold",
+   "NÄCHSTES"
+  ]
+ }
+}
