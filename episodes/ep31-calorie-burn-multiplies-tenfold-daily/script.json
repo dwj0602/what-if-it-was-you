@@ -1,0 +1,595 @@
+{
+ "episode": 31,
+ "slug": "calorie-burn-multiplies-tenfold-daily",
+ "topic": "What If Your Daily Calorie Burn Multiplied Tenfold Every 24 Hours",
+ "title": "What If Your Calorie Burn Multiplied Tenfold Every Day",
+ "short_kicker": "EATING A WHOLE GROCERY STORE",
+ "next_topic": "What If Your Body Weight Was Cut in Half Every Single Midnight",
+ "shorts": [
+  "c1",
+  "c2",
+  "c4",
+  "c6"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "CALORIES",
+  "left_label": "DAY 1",
+  "right_label": "DAY 8"
+ },
+ "auto_thumb_beats": [
+  {
+   "badge": "DAY 3",
+   "headline": "1,000X CALORIES",
+   "theme": "gold",
+   "pose": "eat",
+   "expression": "shocked",
+   "prop": "grocery"
+  },
+  {
+   "badge": "DAY 5",
+   "headline": "100,000X METABOLISM",
+   "theme": "city",
+   "pose": "run",
+   "expression": "determined",
+   "prop": "clock"
+  },
+  {
+   "badge": "DAY 7",
+   "headline": "MELTING THE PLANET",
+   "theme": "sunset",
+   "pose": "fly",
+   "expression": "hero",
+   "prop": "weight"
+  }
+ ],
+ "doors": {
+  "A": {
+   "label": "Eat the industrial reactor",
+   "title": "What Happens When You Consume Pure Nuclear Energy",
+   "lines": [
+    [
+     "You picked Door A: swallowing a functioning power plant core."
+    ],
+    [
+     "Your ten-billion-calorie daily burn needs instant chemical validation right now."
+    ],
+    [
+     "You bite through lead shielding like a stale sugar wafer."
+    ],
+    [
+     "Cherenkov radiation blue glows inside your throat as pure uranium melts."
+    ],
+    [
+     "Your core temperature hits the surface heat of the actual sun."
+    ],
+    [
+     "You do not get radiation poisoning because your cells burn atoms faster."
+    ],
+    [
+     "Instead, your entire digestive tract achieves sustainable nuclear fusion."
+    ],
+    [
+     "And then your left elbow turns into a miniature star for a second."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Absorb the ocean current",
+   "title": "What Happens When You Drink An Entire Sea",
+   "lines": [
+    [
+     "You picked Door B: opening your mouth wide across the Atlantic coastline."
+    ],
+    [
+     "Groceries were never going to cut it once you hit the trillion mark."
+    ],
+    [
+     "You swallow three million cubic miles of marine life and salt water."
+    ],
+    [
+     "Whales, coral reefs, and container ships slide down your gullet like soup."
+    ],
+    [
+     "Your stomach expands into a planetary-scale biome of churning digestion."
+    ],
+    [
+     "The Atlantic sea level drops twenty feet in four seconds flat."
+    ],
+    [
+     "But the ocean salt triggers an osmotic crisis inside your veins."
+    ],
+    [
+     "And then the whales start fighting back from deep inside your ribs."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By Day 7, you are radiating enough raw heat to melt an armored tank."
+    ],
+    [
+     "Rewind to Day 1 when you just had a fast metabolism."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "DAY 1",
+   "name": "The Marathoner's Curse",
+   "short_hook": "TEN THOUSAND CALORIES ON DAY ONE",
+   "fact": "Average human basal metabolic rate is roughly 2,000 calories daily.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Day one of your ten times calorie multiplier starts with a strange appetite."
+    ],
+    [
+     "Your resting metabolism jumps from two thousand to twenty thousand daily calories."
+    ],
+    [
+     "You eat four family-sized pizzas for breakfast and feel completely empty inside."
+    ],
+    [
+     "Your body temperature rises like a smartphone running a heavy video game."
+    ],
+    [
+     "By noon, you have devoured the office snack room and three vending machines."
+    ],
+    [
+     "Your coworkers watch in absolute horror as you unwrap raw frozen turkeys."
+    ],
+    [
+     "You consume twenty thousand calories before the sun even hits high noon."
+    ],
+    [
+     "Your jaw aches from chewing non-stop through forty-eight consecutive hours."
+    ],
+    [
+     "You raid the corner store freezer aisle just to stop the stomach cramps."
+    ],
+    [
+     "Ice cream tubs vanish down your throat like drops of morning dew."
+    ],
+    [
+     "You realize your internal furnace is just getting warmed up for real."
+    ],
+    [
+     "Tomorrow the multiplier hits one hundred times your normal resting rate."
+    ],
+    [
+     "And the local supermarket delivery truck is already parking outside your door."
+    ],
+    [
+     "But the cashier had no idea what was coming next."
+    ],
+    [
+     "Because the grocery store shelves were about to empty forever."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 2",
+   "name": "The Grocery Clearance",
+   "short_hook": "TWO HUNDRED THOUSAND CALORIES BURNED",
+   "fact": "A blue whale consumes about 450,000 calories daily to stay alive.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Day two multiplies your daily burn to two hundred thousand total calories."
+    ],
+    [
+     "You wake up feeling like a walking blast furnace fueled by pure grease."
+    ],
+    [
+     "Your kitchen stove melts because you are radiating thirty degrees of fever."
+    ],
+    [
+     "You jog down to the supermarket and buy out the entire frozen section."
+    ],
+    [
+     "Pallets of frozen lasagna disappear into your mouth without even thawing."
+    ],
+    [
+     "Shoppers flee down the aisles as you tear open sacks of livestock feed."
+    ],
+    [
+     "You crunch through raw bags of cattle grain like dry breakfast cereal."
+    ],
+    [
+     "The store manager threatens to call the police until he sees your ribs."
+    ],
+    [
+     "Your skin is burning hot enough to instantly boil a splash of water."
+    ],
+    [
+     "You finish the dairy aisle and start eating the wooden display crates too."
+    ],
+    [
+     "Cellulose fiber gives you extra roughage while your teeth grind titanium."
+    ],
+    [
+     "Two hundred thousand calories burned means your heart is beating like a drum."
+    ],
+    [
+     "You need a semi-truck full of high-fructose corn syrup just for lunch."
+    ],
+    [
+     "The delivery driver drops his clipboard and runs away screaming in fear."
+    ],
+    [
+     "And the distribution center downtown was about to become your buffet."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 3",
+   "name": "Industrial Feeding Frenzy",
+   "short_hook": "TWO MILLION CALORIES EVERY SINGLE DAY",
+   "fact": "The highest recorded human caloric intake in sports science is around 12,000.",
+   "fact_at": 2,
+   "lines": [
+    [
+     "Day three slams your daily energy expenditure up to two million calories."
+    ],
+    [
+     "Your internal core temperature hits one hundred and eight degrees flat."
+    ],
+    [
+     "You stand outside an industrial grain elevator with a fire hose funnel."
+    ],
+    [
+     "Millions of bushels of wheat pour directly down your gaping gullet."
+    ],
+    [
+     "Silos empty in minutes as your digestive tract acts like a black hole."
+    ],
+    [
+     "You generate enough ambient body heat to bake the bread inside you."
+    ],
+    [
+     "Steam pours out of your ears every time you take a deep breath."
+    ],
+    [
+     "The local power grid dims because your metabolism is stealing ambient watts."
+    ],
+    [
+     "You sprint across three state lines just to burn off breakfast carbs."
+    ],
+    [
+     "Your running shoes disintegrate from friction heat against the pavement."
+    ],
+    [
+     "You leave melted footprints in fresh asphalt wherever your feet land."
+    ],
+    [
+     "Two million calories demand a complete cattle ranch for dinner time."
+    ],
+    [
+     "You swallow twenty entire steers whole without chewing the horns."
+    ],
+    [
+     "The rancher tries to lasso your ankle and gets third-degree burns."
+    ],
+    [
+     "But the national beef reserve was about to run completely dry."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 4",
+   "name": "Swallowing the Stockpile",
+   "short_hook": "TWENTY MILLION CALORIES MELTING PAVEMENT",
+   "fact": "A nuclear warhead releases energy measured in millions of dietary calories.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Day four catapults your daily burn to twenty million active calories."
+    ],
+    [
+     "Midway through your week, the physics of your biology completely shatter."
+    ],
+    [
+     "You are no longer just hungry; you are a thermodynamic singularity."
+    ],
+    [
+     "You march directly into a federal grain reserve warehouse in Kansas."
+    ],
+    [
+     "Mounting piles of yellow corn vanish into your stomach like dust."
+    ],
+    [
+     "You inhale entire freight trains loaded with soybeans and sugar cane."
+    ],
+    [
+     "The shockwave of your chewing shatters windows three blocks away."
+    ],
+    [
+     "Your body glows a dull cherry red in the dark from thermal radiation."
+    ],
+    [
+     "Fire trucks arrive and you drink their entire water supply in one gulp."
+    ],
+    [
+     "The firefighters watch in stunned silence as their hoses turn to steam."
+    ],
+    [
+     "Twenty million calories means your cells are splitting atoms for fuel."
+    ],
+    [
+     "You radiate enough electromagnetic interference to scramble local TV signals."
+    ],
+    [
+     "Birds flying too close to your head drop out of the sky roasted."
+    ],
+    [
+     "You leave a blackened trench of scorched earth behind your footsteps."
+    ],
+    [
+     "And the Pacific Ocean was looking like a refreshing sports drink."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DAY 5",
+   "name": "The Thermodynamic Singularity",
+   "short_hook": "TWO HUNDRED MILLION CALORIES PER DAY",
+   "fact": "The sun radiates energy equivalent to trillions of calories every microsecond.",
+   "fact_at": 2,
+   "lines": [
+    [
+     "Day five brings two hundred million calories of daily destruction."
+    ],
+    [
+     "Your hair singes off completely and your sweat turns into plasma arcs."
+    ],
+    [
+     "You stand on the shoreline of Lake Michigan with a terrifying thirst."
+    ],
+    [
+     "You inhale three entire bays of fresh water to cool your throat."
+    ],
+    [
+     "Millions of fish slide down your esophagus alongside tons of kelp."
+    ],
+    [
+     "The lake level visibly drops two inches every time you swallow."
+    ],
+    [
+     "Geologists fifty miles away record minor seismic tremors from your jaw."
+    ],
+    [
+     "Two hundred million calories require an entire forest of timber mulch."
+    ],
+    [
+     "You uproot pine trees by the acre and chew them like toothpicks."
+    ],
+    [
+     "Termites have nothing on your cellulose-destroying stomach acid enzymes."
+    ],
+    [
+     "You radiate gamma radiation every time your pancreas processes sugar."
+    ],
+    [
+     "Fighter jets scramble from a nearby base to investigate your heat signature."
+    ],
+    [
+     "They lock onto your thermal beacon thinking you are a falling meteor."
+    ],
+    [
+     "You jump three thousand feet into the air just to grab a cloud."
+    ],
+    [
+     "And the Earth's crust beneath your boots was about to crack open."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 6",
+   "name": "Planetary-Scale Appetite",
+   "short_hook": "TWO BILLION CALORIES EVERY TWENTY FOUR HOURS",
+   "fact": "Earth's total biomass contains finite energy limits known to science.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Day six multiplies your daily burn to two billion raging calories."
+    ],
+    [
+     "Your physical mass has not changed, but your energy output is galactic."
+    ],
+    [
+     "You wander through agricultural belts eating entire farming provinces."
+    ],
+    [
+     "Combines, tractors, barns, and silos disappear into your bottomless maw."
+    ],
+    [
+     "Two billion calories means your internal temperature matches the corona."
+    ],
+    [
+     "You leave a glowing trail of molten glass wherever your heels touch."
+    ],
+    [
+     "Satellites in low Earth orbit pan their cameras down to track your glare."
+    ],
+    [
+     "Meteorologists think a new volcano has erupted in the American Midwest."
+    ],
+    [
+     "You consume three hundred freight cars of refined sugar in ten seconds."
+    ],
+    [
+     "Your bloodstream pumps liquid fire instead of normal red blood cells."
+    ],
+    [
+     "Every breath you exhale creates a localized hurricane wind storm."
+    ],
+    [
+     "You chew through limestone bedrock just to get trace mineral salts."
+    ],
+    [
+     "The tectonic plates beneath your feet groan under your thermal weight."
+    ],
+    [
+     "Cities fifty miles away experience rolling blackouts from your draw."
+    ],
+    [
+     "And the moon overhead was looking surprisingly bite-sized tonight."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DAY 7",
+   "name": "The Solar Core",
+   "short_hook": "TWENTY BILLION CALORIES AND RISING FAST",
+   "fact": "Black holes evaporate through Hawking radiation at incredible energy scales.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Day seven hits twenty billion daily calories with terrifying velocity."
+    ],
+    [
+     "You are now glowing brighter than an industrial magnesium welding torch."
+    ],
+    [
+     "Gravity bends slightly around your waistline due to pure thermal mass."
+    ],
+    [
+     "You stride across the continent at Mach speeds to find more food."
+    ],
+    [
+     "Oceans boil instantly into massive steam plumes within fifty miles."
+    ],
+    [
+     "Twenty billion calories requires consuming entire mountain ranges daily."
+    ],
+    [
+     "You grind granite peaks between your molars like crystallized peppermint."
+    ],
+    [
+     "Magma chambers beneath the crust empty upward into your open mouth."
+    ],
+    [
+     "Your heartbeat sounds like a bass drum played inside a nuclear reactor."
+    ],
+    [
+     "Air molecules fuse together inside your lungs from sheer compression heat."
+    ],
+    [
+     "You are walking fusion reactor powered by an infinite hunger loop."
+    ],
+    [
+     "Governments launch emergency evacuation protocols across three hemispheres."
+    ],
+    [
+     "They try to drop a cryogenic payload on your head to cool you down."
+    ],
+    [
+     "You catch the cryogenic bomb in your teeth and swallow it cold."
+    ],
+    [
+     "And the final choice stood right before you at the edge of space."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "DAY 8",
+   "name": "The Final Bifurcation",
+   "short_hook": "CHOOSE YOUR DOOR BEFORE MELTDOWN",
+   "fact": "Energy cannot be created or destroyed, only transformed into chaos.",
+   "fact_at": 2,
+   "lines": [
+    [
+     "Day eight arrives with two hundred billion calories burning your soul."
+    ],
+    [
+     "You have ten seconds before your metabolism achieves total ignition."
+    ],
+    [
+     "Door A: Eat an industrial nuclear reactor core to satisfy the craving."
+    ],
+    [
+     "Door B: Drink the Atlantic ocean current to quench your plasma thirst."
+    ],
+    [
+     "You have ten seconds. Make your choice right now before zero hour."
+    ],
+    [
+     "Ten. Your ribs are glowing white-hot through your shredded shirt."
+    ],
+    [
+     "Nine. The atmosphere is igniting around your shoulders like a flare."
+    ],
+    [
+     "Eight. Sirens wail across every continent as the sky turns neon green."
+    ],
+    [
+     "Seven. Your shoes vaporize into pure carbon ash against the ground."
+    ],
+    [
+     "Six. The ground beneath your feet melts into a bubbling lava pit."
+    ],
+    [
+     "Five. Every grocery store on Earth has been completely emptied out."
+    ],
+    [
+     "Four. You are glowing like a second sun in the middle of noon."
+    ],
+    [
+     "Three. The countdown timer on your survival is ticking past zero."
+    ],
+    [
+     "Two. Both paths will change the laws of physics forever today."
+    ],
+    [
+     "One. Both endings are waiting for you in the Shorts on this channel."
+    ]
+   ],
+   "beat": "door"
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Next scenario",
+   "lines": [
+    [
+     "That is how far reality bends when your biology forgets to stop."
+    ],
+    [
+     "Next up: What If Your Body Weight Was Cut in Half Every Single Midnight."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}
