@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Qué Pasaría Si Tu Sombra Ganara Libre Albedrío",
+  "intro": "Para el Día 30, tu sombra se niega a seguirte y te deja fuera de casa.",
+  "chapters": [
+   "Intro",
+   "El Primer Movimiento",
+   "El Imitador Nocturno",
+   "El Incidente Público",
+   "Arresto Domiciliario",
+   "La Separación",
+   "La Inversión",
+   "El Eclipse de la Ciudad",
+   "La Elección Final",
+   "Siguiente"
+  ]
+ },
+ "pt": {
+  "title": "E Se Sua Sombra Ganhasse Livre Arbítrio",
+  "intro": "No Dia 30, sua sombra recusa-se a segui-lo e tranca você do lado de fora.",
+  "chapters": [
+   "Intro",
+   "O Primeiro Movimento",
+   "O Imitador Noturno",
+   "O Incidente Público",
+   "Prisão Domiciliar",
+   "A Separação",
+   "A Inversão",
+   "O Eclipse da Cidade",
+   "A Escolha Final",
+   "Próximo"
+  ]
+ },
+ "hi": {
+  "title": "Kya Ho Agar Aapki Parchhai Ko Swatantrata Mil Jaye",
+  "intro": "Din 30 tak, aapki parchhai aapka kehna nahi maanti aur aapko ghar se bahar kar deti hai.",
+  "chapters": [
+   "Intro",
+   "Pehla Andolan",
+   "Raat Ka Nakalchi",
+   "Sarvajanik Ghatna",
+   "Ghar ki Qaid",
+   "Alagav",
+   "Ulta Badlav",
+   "Shehar Ka Grahan",
+   "Antim Vikalp",
+   "Agla"
+  ]
+ },
+ "fr": {
+  "title": "Et Si Votre Ombre Gagnait Son Libre Arbitre",
+  "intro": "Au 30e jour, votre ombre refuse de vous suivre et vous enferme dehors.",
+  "chapters": [
+   "Intro",
+   "Le Premier Mouvement",
+   "Le Copieur Nocturne",
+   "L'Incident Public",
+   "Assignation à Résidence",
+   "La Séparation",
+   "L'Inversion",
+   "L'Éclipse de la Ville",
+   "Le Choix Final",
+   "Suivant"
+  ]
+ },
+ "de": {
+  "title": "Was Wäre Wenn Dein Schatten Einen Freien Willen Hätte",
+  "intro": "An Tag 30 weigert sich dein Schatten, dir zu folgen, und sperrt dich aus.",
+  "chapters": [
+   "Intro",
+   "Die Erste Bewegung",
+   "Der Nächtliche Nachahmer",
+   "Der Öffentliche Vorfall",
+   "Hausarrest",
+   "Die Trennung",
+   "Die Umkehrung",
+   "Die Stadteklipse",
+   "Die Letzte Wahl",
+   "Nächste"
+  ]
+ }
+}

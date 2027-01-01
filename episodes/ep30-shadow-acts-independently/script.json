@@ -1,0 +1,566 @@
+{
+ "episode": 30,
+ "slug": "shadow-acts-independently",
+ "topic": "What If Your Shadow Gained Free Will and Began Acting Out",
+ "title": "What If Your Shadow Gained Free Will and Started Mimicking Your Demise",
+ "short_kicker": "YOUR SHADOW HAS A MIND OF ITS OWN",
+ "next_topic": "What If Your Daily Calorie Burn Multiplied Tenfold Every 24 Hours",
+ "shorts": [
+  "c1",
+  "c2",
+  "c4",
+  "c6"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c8",
+   6.0
+  ],
+  "word": "SHADOW",
+  "left_label": "DAY 1",
+  "right_label": "CHOICE"
+ },
+ "doors": {
+  "A": {
+   "label": "Chase your shadow",
+   "title": "What Happened When I Sprinted Into Complete Darkness",
+   "lines": [
+    [
+     "You picked Door A: you sprint straight into the pitch-black alleyway to confront your silhouette."
+    ],
+    [
+     "The moment you cross the threshold, the streetlights snap off in unison overhead."
+    ],
+    [
+     "Your feet leave the concrete as gravity inverts entirely toward the alley floor."
+    ],
+    [
+     "You realize too late that the wall behind you is now your ceiling."
+    ],
+    [
+     "Your shadow stands tall on the brick wall, casually dusting its hands off."
+    ],
+    [
+     "You are now pinned flat against the vertical pavement, trapped in a two-dimensional world."
+    ],
+    [
+     "And pedestrians walking past on the street above are about to step right on your face."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Turn off all lights",
+   "title": "What Happened When I Plunged My Entire House Into Darkness",
+   "lines": [
+    [
+     "You picked Door B: you flick every breaker in your fuse box to plunge the house into total blackness."
+    ],
+    [
+     "Without light to cast a silhouette, you think you have finally won the game."
+    ],
+    [
+     "Then the darkness around you starts to breathe, heavy and rhythmic against your neck."
+    ],
+    [
+     "A pair of glowing, inverted eyes opens in the pitch black just inches from your nose."
+    ],
+    [
+     "Your shadow didn't disappear in the dark; it stepped out of the floorboards to find you."
+    ],
+    [
+     "It reaches out a cold, solid hand and wraps its long fingers around your wrist."
+    ],
+    [
+     "And as it pulls you down into the floor, you realize you are the shadow now."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By Day 30, your shadow refuses to follow you and locks you outside your own front door."
+    ],
+    [
+     "Rewind to Day 1."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "DAY 1",
+   "name": "The First Twitch",
+   "short_hook": "YOUR SHADOW MOVES BEFORE YOU DO",
+   "fact": "Human reaction time to visual stimuli averages about 250 milliseconds.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "On Day 1 of your shadow gaining free will, you notice a strange delay in the kitchen."
+    ],
+    [
+     "You set your coffee mug down on the counter, but your dark silhouette lingers upright."
+    ],
+    [
+     "It takes half a second longer to follow your movements than normal physics allows."
+    ],
+    [
+     "You blink hard under the fluorescent bulb, assuming your tired eyes are playing tricks."
+    ],
+    [
+     "Try it right now. Wave your hand fast under a desk lamp and watch the edge."
+    ],
+    [
+     "Three seconds. Notice how the trailing edge matches your hand instantly without lag."
+    ],
+    [
+     "Your brain expects perfection from light and geometry every single waking second."
+    ],
+    [
+     "So when your shadow slowly crosses its arms while your actual hands stay flat..."
+    ],
+    [
+     "A cold drop of sweat rolls down the back of your neck in the quiet room."
+    ],
+    [
+     "You take a hesitant step backward toward the living room rug for safety."
+    ],
+    [
+     "The shadow stays right where it is, staring blankly at the toaster."
+    ],
+    [
+     "You reach for the light switch on the wall with a trembling index finger."
+    ],
+    [
+     "But before your finger touches the plastic toggle, the kitchen overhead bulb shatters."
+    ],
+    [
+     "Glass rains down across the linoleum floor in the sudden, absolute darkness."
+    ],
+    [
+     "And a quiet pair of footsteps begins echoing from the dark hallway behind you."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 3",
+   "name": "The Midnight Copycat",
+   "short_hook": "IT WAKES UP WHEN YOU SLEEP",
+   "fact": "The Doppelganger psychological phenomenon involves seeing an autonomous double.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "By Day 3, your shadow stops copying you entirely when the bedroom lights go out."
+    ],
+    [
+     "You wake up at three in the morning to the distinct sound of shuffling feet."
+    ],
+    [
+     "The moonlight streams through your window, casting a sharp silhouette across the footboard."
+    ],
+    [
+     "Your silhouette is sitting straight up in bed, even though you are lying flat."
+    ],
+    [
+     "You freeze under the cotton duvet, holding your breath so tightly your chest aches."
+    ],
+    [
+     "The dark shape on the wall turns its head ninety degrees toward your direction."
+    ],
+    [
+     "It reaches out a long, distorted arm and taps against the bedroom wallpaper."
+    ],
+    [
+     "Tap. Tap. Tap. The sound vibrates directly inside your own skull."
+    ],
+    [
+     "You slowly slide your hand across the mattress toward your bedside table lamp."
+    ],
+    [
+     "If you turn the light on, maybe the optical illusion will finally break."
+    ],
+    [
+     "Your fingers brush the brass base of the lamp just as a cloud passes outside."
+    ],
+    [
+     "The room plunges into total shadow as the moon hides behind heavy gray clouds."
+    ],
+    [
+     "And something heavy crawls off the wall and onto the edge of your mattress."
+    ],
+    [
+     "A freezing weight settles across your ankles, pinning you firmly to the bed."
+    ],
+    [
+     "Then a whisper echoes from the empty dark space right beside your ear."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 7",
+   "name": "The Public Incident",
+   "short_hook": "EVERYONE SEES IT ACTING OUT",
+   "fact": "Human depth perception relies on shadow casting and ambient occlusion cues.",
+   "fact_at": 5,
+   "lines": [
+    [
+     "By Day 7, your shadow causes a scene in the middle of a crowded grocery store."
+    ],
+    [
+     "You stand in aisle four trying to pick out a box of cereal."
+    ],
+    [
+     "Your silhouette on the linoleum floor suddenly grabs an imaginary baseball bat."
+    ],
+    [
+     "It winds up with furious intensity and swings right at the store display."
+    ],
+    [
+     "A dozen cereal boxes tumble off the top shelf onto the floor in real life."
+    ],
+    [
+     "An elderly shopper gasps and drops her basket of fresh oranges nearby."
+    ],
+    [
+     "You throw your hands up in panic, shouting that it was not your fault."
+    ],
+    [
+     "The shadow mimics a theatrical shrug, sliding across the floor toward the dairy aisle."
+    ],
+    [
+     "You chase after it through the cereal boxes while security guards turn around."
+    ],
+    [
+     "Every light overhead flickers wildly as your dark double dances between displays."
+    ],
+    [
+     "Shooters pull out their smartphones to record the impossible geometric anomaly."
+    ],
+    [
+     "You dive behind a cooler full of yogurt to hide from the staring crowd."
+    ],
+    [
+     "Your shadow stretches up the glass door, grinning with jagged, flat teeth."
+    ],
+    [
+     "The store intercom crackles to life with an urgent call for management."
+    ],
+    [
+     "And the exit doors lock themselves tight as the emergency sirens begin to wail."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 14",
+   "name": "The House Arrest",
+   "short_hook": "IT LOCKS YOU OUT OF LIFE",
+   "fact": "Paranoid perception disorders can make everyday shapes feel like living entities.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "By Day 14, your shadow locks you inside your house and refuses to let you leave."
+    ],
+    [
+     "You reach for the front door deadbolt on a crisp Tuesday morning commute."
+    ],
+    [
+     "Your silhouette on the hallway wall stretches across the keyhole like a shield."
+    ],
+    [
+     "When you push forward, your physical hand hits an invisible brick wall of ice."
+    ],
+    [
+     "The shadow shakes its head slowly from side to side in stubborn refusal."
+    ],
+    [
+     "You hammer your fists against the solid barrier as your phone buzzes loudly."
+    ],
+    [
+     "It is your boss asking why you missed another important morning conference call."
+    ],
+    [
+     "You look down at the floor. Your shadow is sitting down with its knees pulled up."
+    ],
+    [
+     "It refuses to let any light hit the lock mechanism, blocking the key path."
+    ],
+    [
+     "You grab a heavy brass lamp from the entry table to smash the sidelight."
+    ],
+    [
+     "The moment you lift the lamp, the shadow expands across the entire ceiling."
+    ],
+    [
+     "Every lightbulb in the house pops simultaneously with a series of tiny sparks."
+    ],
+    [
+     "You are plunged into pitch blackness with a sentient silhouette holding all the cards."
+    ],
+    [
+     "And outside your living room window, police cruisers are pulling up to the curb."
+    ],
+    [
+     "But the craziest psychological escalation is still waiting for you past the front door."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DAY 21",
+   "name": "The Separation",
+   "short_hook": "IT PEELS OFF THE FLOOR",
+   "fact": "Light photons exert real physical radiation pressure on macroscopic objects.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "By Day 21, your shadow peels itself completely off the floorboards and stands up."
+    ],
+    [
+     "You watch in sheer horror as your two-dimensional silhouette gains three-dimensional depth."
+    ],
+    [
+     "It rises from the living room rug like a thick cloud of swirling black smoke."
+    ],
+    [
+     "The patch of floor it leaves behind is blindingly white, untouched by any dust."
+    ],
+    [
+     "It stands ten feet tall against your bookshelf, towering over your living room."
+    ],
+    [
+     "You back away until your spine hits the kitchen counter, searching for an escape."
+    ],
+    [
+     "The dark entity tilts its featureless head, studying you with absolute curiosity."
+    ],
+    [
+     "It takes one heavy step forward, leaving charred footprints on the hardwood."
+    ],
+    [
+     "You grab a flashlight from the drawer and click the high-beam button on."
+    ],
+    [
+     "A searing cone of white light hits the creature directly in the chest."
+    ],
+    [
+     "Instead of shrinking away, the entity opens its mouth and inhales the beam."
+    ],
+    [
+     "The flashlight dims to a dying ember in your trembling hand within seconds."
+    ],
+    [
+     "The room grows darker as it feeds on every photon of light in the vicinity."
+    ],
+    [
+     "You are left standing in a void where shadows no longer obey the sun."
+    ],
+    [
+     "And the creature reaches out a massive, dark hand to claim your physical form."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 25",
+   "name": "The Reversal",
+   "short_hook": "YOU BECOME THE SILHOUETTE",
+   "fact": "Total internal reflection traps light inside fiber optic cables without escape.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "By Day 25, the roles flip completely and you become the flat shadow on the wall."
+    ],
+    [
+     "You wake up pressed flush against the wallpaper of your own hallway."
+    ],
+    [
+     "Your limbs feel paper-thin, weightless, and entirely devoid of internal organs."
+    ],
+    [
+     "Across the room, your former shadow is walking around in your physical clothes."
+    ],
+    [
+     "It checks its watch, adjusts your jacket collar, and smiles at the hallway mirror."
+    ],
+    [
+     "You try to scream, but no sound comes out of your two-dimensional mouth."
+    ],
+    [
+     "All you can do is twitch your dark fingers against the patterned plaster surface."
+    ],
+    [
+     "The impostor looks over at you on the wall with a look of mild amusement."
+    ],
+    [
+     "It turns off the overhead light switch, plunging the hallway into deep gloom."
+    ],
+    [
+     "Without light, your flat existence begins to dissolve into the porous drywall."
+    ],
+    [
+     "You realize that if the light goes out entirely, you will cease to exist."
+    ],
+    [
+     "You drag your silhouette along the baseboard toward the open front door."
+    ],
+    [
+     "Sunlight streams through the porch gap, offering a desperate path to freedom."
+    ],
+    [
+     "Your impostor spots your movement and casually slides a heavy wooden wardrobe over."
+    ],
+    [
+     "The furniture blocks the sunbeam permanently, trapping you in eternal darkness."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DAY 30",
+   "name": "The City Eclipse",
+   "short_hook": "YOUR SHADOW CONSUMES THE CITY",
+   "fact": "A total solar eclipse drops ambient daylight by a factor of up to ten thousand.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "By Day 30, your rogue shadow grows large enough to swallow the entire city skyline."
+    ],
+    [
+     "From your prison on the drywall, you watch through the window as it expands outside."
+    ],
+    [
+     "It stretches across downtown skyscrapers like an ocean of pure obsidian ink."
+    ],
+    [
+     "Streetlights, car headlights, and neon billboards flicker and die instantly."
+    ],
+    [
+     "Millions of citizens rush into the streets, looking up at the creeping darkness."
+    ],
+    [
+     "Their own shadows detach in unison, joining the colossal wave above."
+    ],
+    [
+     "The entire metropolis plunges into a midday eclipse that defies all astronomy."
+    ],
+    [
+     "Planes drop out of the darkened sky as guidance systems lose all optical input."
+    ],
+    [
+     "Your impostor stands on the balcony, arms crossed, watching the world go dark."
+    ],
+    [
+     "You push against the drywall with every ounce of your paper-thin strength."
+    ],
+    [
+     "If you can crack the plaster, you might slip out into the vast global shadow."
+    ],
+    [
+     "A tiny hairline fracture appears in the paint right beside the coat rack."
+    ],
+    [
+     "A single ray of sunlight pierces through the crack straight onto your face."
+    ],
+    [
+     "You feel your physical weight rush back into your limbs in a violent rush."
+    ],
+    [
+     "And as you burst through the wall, you face the ultimate choice of survival."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "CHOICE",
+   "name": "The Final Split",
+   "beat": "door",
+   "short_hook": "MAKE YOUR FINAL CHOICE NOW",
+   "fact": "Quantum superposition states particles exist in multiple states until observed.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "This is the final test before reality collapses into total permanent night."
+    ],
+    [
+     "Your runaway shadow waits outside the window with the entire city in its grasp."
+    ],
+    [
+     "You have ten seconds to choose your path before the last light vanishes."
+    ],
+    [
+     "Door A: Chase your shadow straight into the dark alleyway to fight it."
+    ],
+    [
+     "Door B: Turn off all the lights in the house to blind it forever."
+    ],
+    [
+     "Ten seconds on the clock."
+    ],
+    [
+     "Nine."
+    ],
+    [
+     "Eight."
+    ],
+    [
+     "Seven."
+    ],
+    [
+     "Six."
+    ],
+    [
+     "Five."
+    ],
+    [
+     "Four."
+    ],
+    [
+     "Three."
+    ],
+    [
+     "Two."
+    ],
+    [
+     "One."
+    ],
+    [
+     "Both endings are waiting right now in the Shorts on this channel, Door A and Door B."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Next scenario",
+   "lines": [
+    [
+     "That is how far reality bends before it finally breaks."
+    ],
+    [
+     "Next up: What If Your Daily Calorie Burn Multiplied Tenfold Every 24 Hours."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}

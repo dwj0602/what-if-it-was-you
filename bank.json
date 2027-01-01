@@ -178,5 +178,15 @@
   "asset_id": 984330309,
   "size_mb": 134.7,
   "created_at": "2027-01-01T15:05:35Z"
+ },
+ {
+  "episode": 30,
+  "slug": "shadow-acts-independently",
+  "title": "What If Your Shadow Gained Free Will and Started Mimicking Your Demise",
+  "ep_dir": "episodes/ep30-shadow-acts-independently",
+  "asset": "ep30-shadow-acts-independently.tar.gz",
+  "asset_id": 984458967,
+  "size_mb": 137.2,
+  "created_at": "2027-01-01T15:34:44Z"
  }
 ]
