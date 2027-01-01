@@ -97,5 +97,14 @@
   "publish_at_local": "Thu Dec 31 2026 03:00 PM ET",
   "duration_s": 506.8,
   "created_at": "2026-12-30T17:15:06Z"
+ },
+ {
+  "episode": 12,
+  "slug": "gravity-drops-10-percent-daily",
+  "title": "What Happens When Gravity Drops 10 Percent Every Day",
+  "publish_at": "2027-01-02T20:00:00Z",
+  "publish_at_local": "Sat Jan 02 2027 03:00 PM ET",
+  "duration_s": 763.7,
+  "created_at": "2027-01-01T17:43:06Z"
  }
 ]
