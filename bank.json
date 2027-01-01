@@ -1,15 +1,5 @@
 [
  {
-  "episode": 12,
-  "slug": "gravity-drops-10-percent-daily",
-  "title": "What Happens When Gravity Drops 10 Percent Every Day",
-  "ep_dir": "episodes/ep12-gravity-drops-10-percent-daily",
-  "asset": "ep12-gravity-drops-10-percent-daily.tar.gz",
-  "asset_id": 928166425,
-  "size_mb": 136.5,
-  "created_at": "2026-12-23T13:22:36Z"
- },
- {
   "episode": 13,
   "slug": "run-twice-as-fast-every-day",
   "title": "What If You Doubled Your Running Speed Every Single Day",
