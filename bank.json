@@ -188,5 +188,15 @@
   "asset_id": 984591434,
   "size_mb": 140.2,
   "created_at": "2027-01-01T16:04:19Z"
+ },
+ {
+  "episode": 32,
+  "slug": "weight-drops-by-half-each-midnight",
+  "title": "What If Your Body Weight Was Cut in Half Every Midnight for 30 Days",
+  "ep_dir": "episodes/ep32-weight-drops-by-half-each-midnight",
+  "asset": "ep32-weight-drops-by-half-each-midnight.tar.gz",
+  "asset_id": 989806711,
+  "size_mb": 137.8,
+  "created_at": "2027-01-02T13:23:41Z"
  }
 ]

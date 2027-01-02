@@ -1,0 +1,593 @@
+{
+ "episode": 32,
+ "slug": "weight-drops-by-half-each-midnight",
+ "topic": "What If Your Body Weight Was Cut in Half Every Single Midnight",
+ "title": "What If Your Body Weight Was Cut in Half Every Midnight for 30 Days",
+ "short_kicker": "HALF YOUR WEIGHT EVERY MIDNIGHT",
+ "next_topic": "What If The Room You Were In Dropped Ten Degrees Every Hour",
+ "shorts": [
+  "c1",
+  "c2",
+  "c4",
+  "c6"
+ ],
+ "thumb": {
+  "left": [
+   "c1",
+   6.0
+  ],
+  "right": [
+   "c7",
+   6.0
+  ],
+  "word": "FLOAT",
+  "left_label": "DAY 1",
+  "right_label": "DAY 30"
+ },
+ "doors": {
+  "A": {
+   "label": "Grab the anchor line",
+   "title": "Why Gripping a Ten Pound Weight Won't Save You From Orbit",
+   "lines": [
+    [
+     "You picked Door A: you sprint for a heavy iron kettlebell to anchor yourself to the floor."
+    ],
+    [
+     "At midnight, the bell halves in mass right alongside your shrinking biological frame."
+    ],
+    [
+     "Both of you now weigh less than a standard bag of flour combined."
+    ],
+    [
+     "You clutch the iron sphere as a rogue gust of living room air lifts you both upward."
+    ],
+    [
+     "You drift past the ceiling fan, hugging your anchor like a helium balloon passenger."
+    ],
+    [
+     "The ceiling drywall meets your forehead with a soft, helpless bonk."
+    ],
+    [
+     "You have officially run out of heavy things to grab."
+    ],
+    [
+     "The attic insulation is your new ceiling."
+    ]
+   ]
+  },
+  "B": {
+   "label": "Anchor to the foundation",
+   "title": "How BOLTING Yourself to Concrete Fails When Mass Reaches Zero",
+   "lines": [
+    [
+     "You picked Door B: you bolt your sneakers directly into the concrete subfloor with steel anchors."
+    ],
+    [
+     "At midnight, your body mass cuts in half, but the concrete remains stubbornly heavy."
+    ],
+    [
+     "For a glorious second, you feel grounded while the rest of the world feels light."
+    ],
+    [
+     "Then you stand up, and your feet tear right out of your own shoes."
+    ],
+    [
+     "Your socks leave the floor behind while your leather loafers stay bolted down forever."
+    ],
+    [
+     "You are now floating toward the rafters wearing only bare, weightless feet."
+    ],
+    [
+     "The house feels miles away below you."
+    ],
+    [
+     "Even your shoes abandoned you."
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Hook",
+   "lines": [
+    [
+     "By Day 30, you accidentally flick a city bus into orbit."
+    ],
+    [
+     "Rewind to Day 1."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "DAY 1",
+   "name": "The First Division",
+   "short_hook": "CUTTING YOUR BODY WEIGHT IN HALF",
+   "fact": "Human bone density adapts to mechanical load within 24 hours.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "When your body weight is cut in half every single midnight, Day 1 feels like instant weight loss magic."
+    ],
+    [
+     "You step on the bathroom scale at precisely 12:01 AM and watch the numbers plunge."
+    ],
+    [
+     "One hundred eighty pounds instantly collapses into ninety pounds of confused flesh."
+    ],
+    [
+     "Your skeletal muscles were built to push against gravity with twice this leverage."
+    ],
+    [
+     "You flex your bicep and accidentally punch a neat circular hole through your bedroom door."
+    ],
+    [
+     "Every step you take turns into a cartoonish ten-foot vertical bound."
+    ],
+    [
+     "Walking downstairs requires deliberate discipline so you do not launch over the banister."
+    ],
+    [
+     "Your morning jog turns into an accidental parkour session across neighborhood rooftops."
+    ],
+    [
+     "People at the coffee shop stare as you casually leap over a four-foot hedge."
+    ],
+    [
+     "You feel like an Olympic athlete with zero training or effort."
+    ],
+    [
+     "Your smartwatch pings with a notification praising your impossible resting heart rate."
+    ],
+    [
+     "Gravity is losing its grip on your daily routine."
+    ],
+    [
+     "You laugh off the strange physics as a temporary miracle."
+    ],
+    [
+     "You have no idea what happens when the math hits the single digits."
+    ],
+    [
+     "Because midnight is coming back around."
+    ],
+    [
+     "And the scale is about to drop again."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 3",
+   "name": "The Quarter Mark",
+   "short_hook": "DOWN TO TWENTY TWO POUNDS",
+   "fact": "An average house cat weighs about ten to twelve pounds.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "By Day 3, your body weight has dropped in half three times to twenty-two and a half pounds."
+    ],
+    [
+     "Gravity barely remembers you exist as you float out of bed like an untethered balloon."
+    ],
+    [
+     "Standard chairs become treacherous furniture because your center of mass is gone."
+    ],
+    [
+     "Sitting down requires velcro straps or you drift right back toward the ceiling tiles."
+    ],
+    [
+     "You eat three large pizzas hoping to pad your stats with heavy carbohydrates."
+    ],
+    [
+     "Your digestive tract processes the food, but midnight arrives before the calories can settle."
+    ],
+    [
+     "At twelve o'clock sharp, the new mass vanishes into the mathematical void."
+    ],
+    [
+     "You are now lighter than your own winter coat hanging in the hallway."
+    ],
+    [
+     "A stiff breeze from an open window picks you up and carries you down the hallway."
+    ],
+    [
+     "You grab a doorknob just to keep yourself anchored to the ground floor."
+    ],
+    [
+     "Your friends visit and watch in stunned silence as you sit cross-legged in mid-air."
+    ],
+    [
+     "You try to explain that you are not doing party tricks."
+    ],
+    [
+     "Your feet dangle three feet above the welcome mat with zero ground contact."
+    ],
+    [
+     "Walking is replaced by awkward ceiling-crawling using your fingertips."
+    ],
+    [
+     "The house feels smaller when you can access the top of every doorframe."
+    ],
+    [
+     "But the real danger starts when outdoor air enters the equation."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 7",
+   "name": "Pounds to Ounces",
+   "short_hook": "LIGHTER THAN A SINGLE LITER SODA",
+   "fact": "Atmospheric pressure drops exponentially with altitude gain.",
+   "fact_at": 5,
+   "lines": [
+    [
+     "By Day 7, your body weight is cut in half for the seventh time, landing at fourteen ounces."
+    ],
+    [
+     "You are officially lighter than a standard hardback dictionary or a bag of sugar."
+    ],
+    [
+     "Every movement generates massive acceleration relative to your microscopic mass."
+    ],
+    [
+     "When you exhale, the recoil of your breath pushes your body backward across the room."
+    ],
+    [
+     "You have to wear a heavy scuba belt filled with lead diving weights just to stay seated."
+    ],
+    [
+     "Without the belt, turning on the ceiling fan creates a domestic tornado that sweeps you away."
+    ],
+    [
+     "You spend your afternoon clinging to the kitchen island granite like a barnacle."
+    ],
+    [
+     "Your clothes hang around your emaciated frame like empty bedsheets on a ghost."
+    ],
+    [
+     "Shopping for clothes is impossible because children's doll outfits are too baggy."
+    ],
+    [
+     "You realize your internal organs are fighting for space inside a skeletal cage the size of a squirrel."
+    ],
+    [
+     "Blood pressure physics change entirely when your heart requires almost zero force to pump."
+    ],
+    [
+     "You check your pulse and barely feel the flutter against your wrist."
+    ],
+    [
+     "A delivery driver rings the doorbell and you accidentally open the door too fast."
+    ],
+    [
+     "The rushing air from the open door catches your jacket and hoists you into the porch light."
+    ],
+    [
+     "You grab the porch railing just as your feet leave the concrete forever."
+    ],
+    [
+     "And then the neighborhood cat looks at you like you are prey."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 14",
+   "name": "The Microscopic Human",
+   "short_hook": "LIGHTER THAN A FEATHER IN THE WIND",
+   "fact": "Terminal velocity for low-mass objects is virtually zero in still air.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "By Day 14, your body weight drops past the gram barrier into fractions of a single feather."
+    ],
+    [
+     "Gravity is no longer a force that pulls you down; it is a suggestion you ignore."
+    ],
+    [
+     "You sleep taped to your mattress with heavy duty industrial cargo strapping."
+    ],
+    [
+     "If the tape fails during the night, you drift upward and pin yourself against the ceiling."
+    ],
+    [
+     "Your voice sounds like a high-pitched squeak because your vocal cords weigh less than dust."
+    ],
+    [
+     "Communication requires typing messages on your phone while pressing it down with a coin."
+    ],
+    [
+     "Thermal currents inside the house become terrifying invisible roller coasters."
+    ],
+    [
+     "The heat rising from the living room radiator shoots you straight up toward the vaulted rafters."
+    ],
+    [
+     "You spend hours batting against the attic insulation like a stray dandelion seed."
+    ],
+    [
+     "Your reflection in the bathroom mirror shows a translucent figure made of gossamer light."
+    ],
+    [
+     "Eating food adds bulk temporarily, but midnight erases it with ruthless mathematical precision."
+    ],
+    [
+     "You watch dust motes dancing in the sunbeams and realize you are heavier than none of them."
+    ],
+    [
+     "The front door opens for a split second and a rogue thermal updraft catches your jacket."
+    ],
+    [
+     "You break free from the porch railing and launch over the hedges into the open sky."
+    ],
+    [
+     "You are not falling anymore."
+    ],
+    [
+     "You are rising."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "DAY 21",
+   "name": "Atmospheric Drift",
+   "short_hook": "RISING PAST THE CLOUD TOPS",
+   "fact": "The troposphere extends roughly seven miles above the Earth's surface.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "By Day 21, your body weight has halved twenty-one times, leaving you at a fraction of a milligram."
+    ],
+    [
+     "You drift silently through the lower troposphere past migrating geese and drone traffic."
+    ],
+    [
+     "Commercial pilots do not see you through their windshields until it is almost too late."
+    ],
+    [
+     "A Boeing 737 flies three hundred feet beneath you, creating a jet wash that loops you like a leaf."
+    ],
+    [
+     "Air density decreases rapidly as you ascend, slowing your upward momentum with thin oxygen."
+    ],
+    [
+     "Your lungs struggle to capture enough molecules to sustain your consciousness."
+    ],
+    [
+     "You realize your biological body is becoming more photon than physical matter."
+    ],
+    [
+     "Sunlight hits your skin and pushes you slightly higher via radiation pressure alone."
+    ],
+    [
+     "The ground below looks like a green quilt fading into the blue curve of the horizon."
+    ],
+    [
+     "Cars on the interstate are microscopic specks crawling along invisible grey threads."
+    ],
+    [
+     "You try to kick your legs to swim back down, but there is nothing to push against."
+    ],
+    [
+     "The air is too thin to provide traction for your limbs or your clothes."
+    ],
+    [
+     "Your winter jacket floats around you like an abandoned parachute in the stratosphere."
+    ],
+    [
+     "The sky above turns from bright azure into the bruised purple black of outer space."
+    ],
+    [
+     "Temperatures plummet below minus sixty degrees Fahrenheit in minutes."
+    ],
+    [
+     "And midnight is still seven days away."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 25",
+   "name": "The Stratosphere Zone",
+   "short_hook": "DRIFTING IN THE STRATOSPHERE",
+   "fact": "The ozone layer absorbs most of the Sun's harmful ultraviolet radiation.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "By Day 25, your body weight hits sub-atomic territory as the halving routine continues unchecked."
+    ],
+    [
+     "You float through the stratosphere surrounded by wispy high-altitude cirrus clouds."
+    ],
+    [
+     "Weather balloons drift past you like giant rubber planets in a silent ocean."
+    ],
+    [
+     "Solar radiation beats down without atmospheric filters to soften the ultraviolet glare."
+    ],
+    [
+     "Your skin tingles with the raw energy of unfiltered sunlight washing over your frame."
+    ],
+    [
+     "Because your mass is approaching the Planck scale, conventional physics starts to blur."
+    ],
+    [
+     "You are no longer just a person; you are a localized disturbance in the gas laws."
+    ],
+    [
+     "A high-altitude scientific research balloon hovers fifty yards to your left."
+    ],
+    [
+     "Sensors on the balloon detect a tiny rhythmic heartbeat floating through the vacuum."
+    ],
+    [
+     "Automated instruments track your ascent like an uninvited satellite in a decaying orbit."
+    ],
+    [
+     "Ground control stations in Houston and Geneva scramble to identify the anomaly."
+    ],
+    [
+     "They think you are a rogue piece of space debris bouncing off the jet stream."
+    ],
+    [
+     "You try to wave at the research camera lens, but your arm has no weight to swing."
+    ],
+    [
+     "The curvature of the Earth is now a breathtaking blue crescent beneath your toes."
+    ],
+    [
+     "Starlight shines steadily even though the noon sun is blazing overhead."
+    ],
+    [
+     "The final destination is waiting at the edge of the atmosphere."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DAY 30",
+   "name": "Zero Mass Horizon",
+   "short_hook": "TOWARD THE SPEED OF LIGHT",
+   "fact": "Objects with zero rest mass must travel at the speed of light.",
+   "fact_at": 5,
+   "lines": [
+    [
+     "By Day 30, your body weight hits zero mass as the final midnight division completes."
+    ],
+    [
+     "According to Einstein's relativity, anything with zero rest mass cannot stand still."
+    ],
+    [
+     "The moment your weight touches absolute zero, your physical anchor dissolves completely."
+    ],
+    [
+     "You do not float anymore because floating requires a medium to displace."
+    ],
+    [
+     "Instead, your remaining energy transforms instantly into pure electromagnetic radiation."
+    ],
+    [
+     "A sudden flash of ultraviolet light marks the spot where your consciousness used to be."
+    ],
+    [
+     "You are no longer a person trapped in the upper atmosphere or staring at the stars."
+    ],
+    [
+     "You are a beam of photons racing outward into the endless dark of the galaxy."
+    ],
+    [
+     "Time stops ticking for you because light experiences no duration in its own frame."
+    ],
+    [
+     "You pass the Moon in a fraction of a second, bathing its craters in a faint ghostly glow."
+    ],
+    [
+     "Mars shrinks in your rear-view mirror as you cross the asteroid belt toward Jupiter."
+    ],
+    [
+     "Saturn's rings flash by like frozen ice records spinning in the deep void."
+    ],
+    [
+     "You are traveling at the ultimate speed limit of the universe with no way to slow down."
+    ],
+    [
+     "Every memory of gravity, floors, houses, and scales feels like a distant dream."
+    ],
+    [
+     "You have become pure light exploring the cosmos without a destination."
+    ],
+    [
+     "Choose your final method of return before the countdown hits zero."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "CHOICE",
+   "name": "The Final Anchor",
+   "beat": "door",
+   "short_hook": "CHOOSE YOUR FINAL ANCHOR",
+   "fact": "Light takes just over eight minutes to travel from the Sun to Earth.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "You have reached the final threshold where mass meets absolute zero and light begins."
+    ],
+    [
+     "Two paths remain before your physical form dissolves into the cosmic background."
+    ],
+    [
+     "Door A: grab the anchor line and try to stay inside your bedroom forever."
+    ],
+    [
+     "Door B: bolt your shoes to the foundation and let your body slip upward."
+    ],
+    [
+     "You have ten seconds to make your choice before midnight strikes."
+    ],
+    [
+     "Ten."
+    ],
+    [
+     "Nine."
+    ],
+    [
+     "Eight."
+    ],
+    [
+     "Seven."
+    ],
+    [
+     "Six."
+    ],
+    [
+     "Five."
+    ],
+    [
+     "Four."
+    ],
+    [
+     "Three."
+    ],
+    [
+     "Two."
+    ],
+    [
+     "One."
+    ],
+    [
+     "Both endings are waiting for you in the Shorts on this channel, Door A and Door B."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT",
+   "name": "Next scenario",
+   "lines": [
+    [
+     "That is how far reality bends before physics breaks."
+    ],
+    [
+     "Next up: What If The Room You Were In Dropped Ten Degrees Every Hour."
+    ]
+   ]
+  }
+ ],
+ "shorts_count": 4
+}
